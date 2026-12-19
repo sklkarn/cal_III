@@ -1,0 +1,58 @@
+INFO    : Building target web
+INFO    : XSL conversion of /home/sk/Desktop/cal_III/source/main.ptx by /home/sk/.ptx/2.59.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : successful application of /home/sk/.ptx/2.59.0/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : discovering source file's directory name: /home/sk/Desktop/cal_III/source
+INFO    : verifying and expanding input directory: /home/sk/Desktop/cal_III/source/../assets
+INFO    : input directory expanded to absolute path: /home/sk/Desktop/cal_III/assets
+INFO    : Generating any needed assets.
+WARNING : Now generating latex images
+INFO    : converting latex-image pictures from /home/sk/Desktop/cal_III/source/main.ptx to svg graphics for placement in /home/sk/Desktop/cal_III/generated-assets/latex-image
+INFO    : extracting latex-image pictures from /home/sk/Desktop/cal_III/source/main.ptx
+INFO    : string parameters passed to extraction stylesheet: {'cli.version': '2.59', 'publisher': '/home/sk/Desktop/cal_III/publication/publication.ptx'}
+INFO    : discovering source file's directory name: /home/sk/Desktop/cal_III/source
+INFO    : verifying and expanding input directory: /home/sk/Desktop/cal_III/source/../assets
+INFO    : input directory expanded to absolute path: /home/sk/Desktop/cal_III/assets
+INFO    : discovering source file's directory name: /home/sk/Desktop/cal_III/source
+INFO    : XSL conversion of /home/sk/Desktop/cal_III/source/main.ptx by /home/sk/.ptx/2.59.0/core/xsl/extract-latex-image.xsl
+INFO    : successful application of /home/sk/.ptx/2.59.0/core/xsl/extract-latex-image.xsl
+INFO    : converting fig-vector_2-tikz-2.tex to fig-vector_2-tikz-2.pdf
+INFO    : cropping fig-vector_2-tikz-2.pdf to cropped-fig-vector_2-tikz-2.pdf
+INFO    : renaming cropped-fig-vector_2-tikz-2.pdf to fig-vector_2-tikz-2.pdf
+INFO    : converting fig-vector_2-tikz-2.pdf to fig-vector_2-tikz-2.svg
+INFO    : converting fig-vector_1-tikz-2.tex to fig-vector_1-tikz-2.pdf
+INFO    : cropping fig-vector_1-tikz-2.pdf to cropped-fig-vector_1-tikz-2.pdf
+INFO    : renaming cropped-fig-vector_1-tikz-2.pdf to fig-vector_1-tikz-2.pdf
+INFO    : converting fig-vector_1-tikz-2.pdf to fig-vector_1-tikz-2.svg
+INFO    : converting fig-spherical-shell-tikz-2.tex to fig-spherical-shell-tikz-2.pdf
+INFO    : cropping fig-spherical-shell-tikz-2.pdf to cropped-fig-spherical-shell-tikz-2.pdf
+INFO    : renaming cropped-fig-spherical-shell-tikz-2.pdf to fig-spherical-shell-tikz-2.pdf
+INFO    : converting fig-spherical-shell-tikz-2.pdf to fig-spherical-shell-tikz-2.svg
+INFO    : Removing temporary directory /tmp/ptx-xzonn8eb
+INFO    : Finished generating assets.
+
+INFO    : Preparing to build into /home/sk/Desktop/cal_III/output/web.
+INFO    : discovering source file's directory name: /home/sk/Desktop/cal_III/source
+INFO    : verifying and expanding input directory: /home/sk/Desktop/cal_III/source/../assets
+INFO    : input directory expanded to absolute path: /home/sk/Desktop/cal_III/assets
+INFO    : discovering source file's directory name: /home/sk/Desktop/cal_III/source
+INFO    : XSL conversion of /home/sk/Desktop/cal_III/source/main.ptx by /home/sk/.ptx/2.59.0/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : successful application of /home/sk/.ptx/2.59.0/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : Downloading rs services file from https://runestone.academy/cdn/runestone/latest/webpack_static_imports.xml.
+INFO    : Runestone Services via online CDN query: version 8.4.6
+INFO    : Downloading Runestone Services, version 8.4.6
+INFO    : Extracting Runestone Services from archive file
+INFO    : Building custom css theme: theme-default-modern
+INFO    : converting /home/sk/Desktop/cal_III/source/main.ptx to HTML in /tmp/ptx-jvq_q59t
+INFO    : XSL conversion of /home/sk/Desktop/cal_III/source/main.ptx by /home/sk/.ptx/2.59.0/core/xsl/pretext-html.xsl
+INFO    : messages from the log for XSL processing (prefaced with a *):
+INFO    : * PTX:INFO:   checking all deprecated elements.
+INFO    : successful application of /home/sk/.ptx/2.59.0/core/xsl/pretext-html.xsl
+INFO    : Removing temporary directory /tmp/ptx-jvq_q59t
+INFO    : Removing temporary directory /tmp/ptx-8w37hy4j
+INFO    : 
+Finished build for target web. Run `pretext view web` to see the results.
+
+INFO    : 
+Success!  Built requested target(s) without errors.
+
+INFO    : 

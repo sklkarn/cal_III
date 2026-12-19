@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-IV-line_integrals" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Line Integrals</title>
+
+ <introduction>
+<p>
+    A line integral is an integral in which a function is integrated along a
+    curve or path in two-dimensional or three-dimensional space.
+</p>
+  <image source="line_integral.png" width="50%"/>
+<p>
+    Unlike an ordinary integral, which is generally evaluated over an interval
+    on a straight number line, a line integral is evaluated along a specified
+    curve.
+</p>
+
+<p>
+    Line integrals are mainly classified into two types:
+    <ol>
+        <li>
+            <p>
+                Line integral of a scalar function.
+            </p>
+        </li>
+
+        <li>
+            <p>
+                Line integral of a vector field.
+            </p>
+        </li>
+    </ol>
+</p>
+ <p>
+                      Consider a curve <m>C</m> in a two-dimensional plane or three-dimensional space.
+     Suppose a scalar function <m>f(x,y)</m> or <m>f(x,y,z)</m> is defined along this curve.
+                    </p>
+          
+                    <p>
+                        The line integral of a scalar function along the curve <m>C</m> is expressed
+                        as
+                        <md>
+                            \boxed{\int_C f(x,y)\,ds}
+                        </md>
+                        where: <m>C</m> represents the curve or path of integration.
+                         <m>f(x,y)</m> is a scalar function defined along the curve.
+                         <m>ds</m> represents an infinitesimal element of arc length along the
+                        curve.
+                        The line integral essentially adds up the contributions of the function over
+                        all infinitesimal segments of the curve.
+                    </p>
+ </introduction> 
+
+                           <subsection xml:id="subsec-sign_line_integrals">
+                      <title>Physical Interpretation of Line Integrals</title>
+                      <p>
+                                                Line integrals have several important physical applications.
+                                            </p>
+                      
+                                            <p>
+                                              <ol>
+                                                <li>
+                                                  <p>
+                                                Mass of a curved wire
+                                                     </p>
+                                                     <p>
+                                                      Suppose a thin wire has a non-uniform linear mass density
+                                                <m>\lambda(x,y)</m>.
+                                                The total mass of the wire along a curve <m>C</m> is given by
+                                                <md>
+                                                    \boxed{M=\int_C \lambda(x,y)\,ds}
+                                                </md>
+                                                     </p>
+                                                </li>
+                                                <li>
+                                                  <p>
+                                                     Work done by a force
+                                                  </p>
+                                                  <p>
+                                                     Suppose an object moves along a curved path <m>C</m> under the influence of
+                                                a force field
+                                                <md>
+                                                    \vec F(x,y,z).
+                                                </md>
+                                                The work done by the force along the path is
+                                                <md>
+                                                    \boxed{W=\int_C \vec F\cdot d\vec r}
+                                                </md>
+                                                where <m>d\vec r</m> represents an infinitesimal displacement along the
+                                                path.
+                                                  </p>
+                                                </li>
+                                              </ol>
+                                                </p>
+                    </subsection>
+
+                    <subsection xml:id="subsec-type_line_integrals">
+                      <title>Types of Line Integrals</title>
+                      <p>
+                        Line integrals are generally classified into two types: 
+                        <ol marker="A.">
+                          <li>
+                            <p>
+                              Line integral of a scalar function: <md>\int_C f(x,y)\,ds</md>
+                              This is used to calculate quantities such as mass, 
+                              charge, and other scalar distributions along a curve.
+                            </p>
+                          </li>
+                          <li>
+                            <p>
+                              Line integral of a vector field: 
+                              <md>
+                               \int_C\vec F\cdot d\vec r
+                              </md>
+                              This is commonly used to calculate work done by a force along a specified path.
+                            </p>
+                          </li>
+                        </ol>
+                      </p>
+
+                     <p>
+                      <alert>Line integral of a scalar function:</alert>
+                                               If <m>f(x,y)</m> is a scalar function and <m>C</m> is a curve, its line
+                                               integral is defined as
+                                               <md>
+                                                   \boxed{\int_C f(x,y)\,ds}
+                                               </md>
+                                               where <m>ds</m> represents a small element of arc length along the curve.
+                                           </p>
+                     
+                                           <p>
+                                               For a curve parametrized by
+                                               <md>
+                                                   x=x(t),\quad y=y(t)
+                                               </md>
+                                               where <m>a\leq t\leq b</m>,
+                                               <md>
+                                                   ds=\sqrt{\left(\frac{dx}{dt}\right)^{2}+ \left(\frac{dy}{dt}\right)^{2}}\,dt
+                                               </md>
+                                               Therefore,
+                                               <md>
+                                                   \boxed{ \int_C f(x,y)\,ds= \int_a^b f(x(t),y(t)) \sqrt{(x'(t))^{2}+(y'(t))^{2}}\,dt }
+                                               </md>
+                                           </p>
+  <example>
+    <statement>
+      <p>
+        Line Integral Along a Straight Line: Evaluate
+                <md>
+                    \int_{C} (x+y)\,ds
+                </md>
+                where <m>C</m> is the straight line from <m>(0,0)</m> to <m>(2,2)</m>.
+      </p>
+    </statement>
+    <solution>
+     <p>
+               Step 1: Parametrize the curve.
+           </p>
+     
+           <p>
+               Let
+               <md>
+                   x=t,\quad y=t,\quad 0\leq t\leq 2
+               </md>
+               Step 2: Calculate the arc-length element.
+               <md>
+                   \frac{dx}{dt}=1,\qquad \frac{dy}{dt}=1
+               </md>
+               Thus,
+               <md>
+                   ds=\sqrt{1^{2}+1^{2}}\,dt
+               </md>
+               <md>
+                   ds=\sqrt{2}\,dt
+               </md>
+               Step 3: Substitute into the integral.
+               <md>
+                   \int_{C}(x+y)\,ds =\int_{0}^{2}(t+t)\sqrt{2}\,dt
+               </md>
+               <md>
+                   =2\sqrt{2}\int_{0}^{2}t\,dt
+               </md>
+               <md>
+                   =2\sqrt{2}\left[\frac{t^{2}}{2}\right]_{0}^{2}
+               </md>
+               Therefore,
+               <md>
+                   \boxed{\int_C(x+y)\,ds=4\sqrt{2}}
+               </md>
+           </p>
+    </solution>
+  </example>
+
+  <example>
+    <statement>
+      <p>
+        Line Integral Along a Circular Path: Evaluate
+               <md>
+                   \int_{C}(x^{2}+y^{2})\,ds
+               </md>
+               where <m>C</m> is the upper semicircle:
+               <md>
+                   x^{2}+y^{2}=4
+               </md>
+        </p>
+    </statement>
+    <solution>
+     <p>
+       Step 1: Parametrize the circle.
+               <md>
+                   x=2\cos t
+               </md>
+               <md>
+                   y=2\sin t
+               </md>
+               where
+               <md>
+                   0\leq t\leq\pi
+               </md>
+               Step 2: Calculate <m>ds</m>.
+               <md>
+                   \frac{dx}{dt}=-2\sin t
+               </md>
+               <md>
+                   \frac{dy}{dt}=2\cos t
+               </md>
+               Therefore,
+               <md>
+                   ds=\sqrt{4\sin^{2}t+4\cos^{2}t}\,dt
+               </md>
+               <md>
+                   ds=2\,dt
+               </md>
+               Step 3: Substitute into the integral.
+           </p>
+     
+           <p>
+               Since
+               <md>
+                   x^{2}+y^{2}=4
+               </md>
+               we obtain
+               <md>
+                   \int_{C}(x^{2}+y^{2})\,ds =\int_{0}^{\pi}4(2)\,dt
+               </md>
+               <md>
+                   =8\int_{0}^{\pi} dt
+               </md>
+               Hence,
+               <md>
+                   \boxed{\int_C(x^2+y^2)\,ds=8\pi}
+               </md>
+           </p>
+    </solution>
+  </example>
+
+  <example>
+    <statement>
+      <p>
+        Mass of a Nonuniform Wire: Suppose a thin wire lies along the straight line from <m>(0,0)</m> to
+                <m>(2,0)</m>.
+                Its linear mass density is
+                <md>
+                    \lambda(x,y)=x+1
+                </md>
+                Calculate its total mass.
+      </p>
+    </statement>
+    <solution>
+      <p>
+                The mass is given by
+                <md>
+                    M=\int_{C}\lambda(x,y)\,ds
+                </md>
+                Parametrize the line:
+                <md>
+                    x=t,\quad y=0,\quad 0\leq t\leq2
+                </md>
+                Since <m>ds=dt</m>,
+                <md>
+                    M=\int_{0}^{2}(t+1)\,dt
+                </md>
+                <md>
+                    =\left[\frac{t^{2}}{2}+t\right]_{0}^{2}
+                </md>
+                Therefore,
+                <md>
+                    \boxed{M=4\text{ units of mass}}
+                </md>
+            </p>
+    </solution>
+  </example>
+
+  <p>
+    <alert>Line integral of a vector field:</alert> 
+    A vector field in two dimensions can be expressed as
+        <md>
+            \vec F(x,y)=P(x,y)\hat i+Q(x,y)\hat j
+        </md>
+        The line integral of a vector field is defined as
+        <md>
+            \boxed{\int_C\vec F\cdot d\vec r}
+        </md>
+        Since
+        <md>
+            d\vec r=dx\hat i+dy\hat j
+        </md>
+        we get
+        <md>
+            \boxed{\int_C\vec F\cdot d\vec r =\int_C P\,dx+Q\,dy}
+        </md>
+        For a parametrized curve,
+        <md>
+            \boxed{ \int_C\vec F\cdot d\vec r =\int_a^b \left[ P\frac{dx}{dt}+Q\frac{dy}{dt} \right]dt }
+        </md>
+        This type of line integral has an important physical interpretation: it
+        represents the work done by a force field along a specified path.
+  </p>
+
+  <example>
+    <statement>
+      <p>
+        Work Done by a Force Field:  
+        A particle moves along a straight line from <m>(0,0)</m> to <m>(1,1)</m> under
+                the force field
+                <md>
+                    \vec F=x\hat i+y\hat j
+                </md>
+                Calculate the work done.
+      </p>
+    </statement>
+    <solution>
+      <p>
+                Step 1: Write the line integral.
+                <md>
+                    W=\int_{C}\vec F\cdot d\vec r
+                </md>
+                <md>
+                    W=\int_{C} x\,dx+y\,dy
+                </md>
+                Step 2: Parametrize the path.
+                <md>
+                    x=t,\quad y=t
+                </md>
+                where <m>0\leq t\leq1</m>.
+            </p>
+      
+            <p>
+                Thus,
+                <md>
+                    dx=dt,\qquad dy=dt
+                </md>
+                Step 3: Substitute.
+                <md>
+                    W=\int_{0}^{1}(t\,dt+t\,dt)
+                </md>
+                <md>
+                    =2\int_{0}^{1}t\,dt
+                </md>
+                <md>
+                    =2\left[\frac{t^{2}}{2}\right]_{0}^{1}
+                </md>
+                Therefore,
+                <md>
+                    \boxed{W=1\text{ J}}
+                </md>
+            </p>
+    </solution>
+  </example>
+
+
+  <exercise>
+    <p>
+            Evaluate
+            <md>
+                \int_{C}(x^{2}+y^{2})\,ds
+            </md>
+            where <m>C</m> is the straight line from <m>(0,0)</m> to <m>(1,1)</m>.
+        </p>
+  </exercise>
+   
+
+  <exercise>
+    <p>
+            Evaluate
+            <md>
+                \int_{C}(x+y)\,ds
+            </md>
+            where <m>C</m> is the straight line from <m>(0,0)</m> to <m>(3,4)</m>.
+        </p>
+  </exercise>
+
+
+
+  <exercise>
+    <p>
+            Evaluate the line integral
+            <md>
+                \int_{C} x\,dx+y\,dy
+            </md>
+            where <m>C</m> is the straight line from <m>(0,0)</m> to <m>(2,2)</m>.
+        </p>
+  </exercise>
+
+  <exercise>
+    <p>
+            Calculate the work done by the force field
+            <md>
+                \vec F=y\hat i+x\hat j
+            </md>
+            when a particle moves along the straight line from <m>(0,0)</m> to
+            <m>(1,2)</m>.
+        </p>
+  </exercise>
+
+  <exercise>
+    <p>
+            Evaluate
+            <md>
+                \int_{C}(x^{2}+y^{2})\,ds
+            </md>
+            where <m>C</m> is the complete circle
+            <md>
+                x^{2}+y^{2}=9.
+            </md>
+        </p>
+  </exercise>
+
+ </subsection>
+
+
+
+    
+
+   
+</section>

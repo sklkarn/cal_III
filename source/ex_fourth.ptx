@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<exercises xml:id="ex_fourth" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!-- You can ommit the title and just get the default "Exercises" -->
+  <title>Exercise IV</title>
+  
+  <exercisegroup>
+  
+    <introduction>
+      <p> <alert>Line Integral</alert> </p> 
+    </introduction>
+  
+  
+<exercise>
+  <p>
+        <md>
+            \int_{C} (x+2y)\,ds
+        </md>
+        where <m>C</m> is the straight line joining <m>(0,0)</m> and <m>(2,1)</m>.
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate
+        <md>
+            \int_{C} (x^{2}+y^{2})\,ds
+        </md>
+        where <m>C</m> is the straight line from <m>(0,0)</m> to <m>(3,4)</m>.
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate
+        <md>
+            \int_{C} (x^{2}+y^{2})\,ds
+        </md>
+        where <m>C</m> is the upper semicircle
+        <md>
+            x^{2}+y^{2}=9.
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate
+        <md>
+            \int_{C} (x+y)\,ds
+        </md>
+        where <m>C</m> is the parabola
+        <md>
+            y=x^{2}
+        </md>
+        from <m>(0,0)</m> to <m>(1,1)</m>.
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate
+        <md>
+            \int_{C} (x^{2}+y^{2})\,ds
+        </md>
+        where the curve is parametrized by
+        <md>
+            x=2\cos t,\qquad y=2\sin t
+        </md>
+        for
+        <md>
+            0\leq t\leq\frac{\pi}{2}.
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        A thin wire lies along the straight line
+        <md>
+            y=2x
+        </md>
+        from <m>(0,0)</m> to <m>(1,2)</m>.
+    </p>
+  
+    <p>
+        Its linear mass density is given by
+        <md>
+            \lambda(x,y)=x+y.
+        </md>
+        Calculate the total mass of the wire.
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate
+        <md>
+            \int_{C}(x\,dx+y\,dy)
+        </md>
+        where <m>C</m> is the straight line from <m>(0,0)</m> to <m>(2,3)</m>.
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate
+        <md>
+            \int_{C} (2x+y)\,dx+x\,dy
+        </md>
+        where <m>C</m> is the straight line from <m>(0,0)</m> to <m>(1,2)</m>.
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate
+        <md>
+            \int_{C} y\,dx+x\,dy
+        </md>
+        where <m>C</m> is the parabola
+        <md>
+            y=x^{2}
+        </md>
+        from <m>(0,0)</m> to <m>(2,4)</m>.
+    </p>
+</exercise>
+  
+<exercise>
+  <p>
+        Evaluate
+        <md>
+            \oint_{C}(-y\,dx+x\,dy)
+        </md>
+        where <m>C</m> is the circle
+        <md>
+            x^{2}+y^{2}=4
+        </md>
+        traversed counterclockwise.
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate
+        <md>
+            \int_{C} e^{x}\,dx+e^{y}\,dy
+        </md>
+        where <m>C</m> is the straight line joining <m>(0,0)</m> and <m>(1,1)</m>.
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate
+        <md>
+            \int_{C} y\,dx+x\,dy
+        </md>
+        between the points <m>(0,0)</m> and <m>(1,1)</m> using two different paths:
+    </p>
+  
+    <p>
+        Path A: Straight line
+        <md>
+            y=x
+        </md>
+        Path B: Parabolic curve
+        <md>
+            y=x^{2}
+        </md>
+        Compare the answers.
+    </p>
+</exercise>
+
+
+<exercise>
+  <p>
+        Evaluate
+        <md>
+            \int_{C} \vec F\cdot d\vec r
+        </md>
+        where
+        <md>
+            \vec F=x\hat i+y\hat j+z\hat k
+        </md>
+        and the curve is parametrized by
+        <md>
+            x=t,\quad y=t^{2},\quad z=t^{3}
+        </md>
+        for <m>0\leq t\leq1</m>.
+    </p>
+</exercise>
+
+  </exercisegroup>
+
+<exercisegroup>
+
+  <introduction>
+    <p>
+      <alert>Double Integrals</alert>
+    </p>
+  </introduction>
+
+
+
+<exercise>
+  <p>
+        Evaluate:
+        <md>
+            \int_{0}^{2}\int_{0}^{3}(x+y)\,dy\,dx
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate:
+        <md>
+            \int_{0}^{1}\int_{0}^{2}(x^{2}+y^{2})\,dy\,dx
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate:
+        <md>
+            \int_{0}^{2}\int_{0}^{1} xy\,dy\,dx
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate:
+        <md>
+            \int_{0}^{1}\int_{0}^{2}(2x+3y)\,dx\,dy
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate:
+        <md>
+            \int_{0}^{\pi}\int_{0}^{1} x\sin y\,dx\,dy
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate:
+        <md>
+            \iint_{R}(x+y)\,dA
+        </md>
+        where <m>R</m> is the triangular region bounded by
+        <md>
+            x=0,\quad y=0,\quad x+y=2.
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate:
+        <md>
+            \int_{0}^{1}\int_{0}^{1-x}(x^{2}+y^{2})\,dy\,dx
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate:
+        <md>
+            \int_{0}^{2}\int_{0}^{x^2}xy\,dy\,dx
+        </md>
+    </p>
+</exercise>
+
+
+<exercise>
+  <p>
+        Evaluate:
+        <md>
+            \iint_{R} x\,dA
+        </md>
+        where <m>R</m> is bounded by
+        <md>
+            y=x,\qquad y=x^{2},\qquad 0\leq x\leq1.
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Evaluate:
+        <md>
+            \int_{0}^{1}\int_{x}^{1}(x+y)\,dy\,dx
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Calculate the area of the region bounded by
+        <md>
+            y=x^{2},\qquad y=4.
+        </md>
+        Use a double integral.
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Find the volume under the surface
+        <md>
+            z=4-x^{2}-y^{2}
+        </md>
+        and above the <m>xy</m>-plane.
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        A circular plate occupies the region
+        <md>
+            x^{2}+y^{2}\leq4.
+        </md>
+        Its surface mass density is
+        <md>
+            \rho(x,y)=x^{2}+y^{2}.
+        </md>
+        Calculate its total mass.
+    </p>
+</exercise>
+</exercisegroup>
+
+<exercisegroup>
+
+  <introduction>
+    <p>
+     <alert>Tripple Integrals</alert>
+    </p>
+  </introduction>
+
+  <exercise>
+    <statement>
+      <p>
+        Evaluate the following integrals. 
+        <ol>
+          <li>
+            <p>
+              <md>
+                                \int_{0}^{1}\int_{0}^{2}\int_{0}^{3} (x+y+z)\,dz\,dy\,dx
+                            </md>
+            </p>
+          </li>
+          <li>
+            <p>
+              <md>
+                                \int_{0}^{2}\int_{0}^{1}\int_{0}^{2} xyz\,dz\,dy\,dx
+                            </md>
+            </p>
+          </li>
+          <li>
+            <p>
+              <md>
+                                \int_{0}^{1}\int_{0}^{1}\int_{0}^{1} (x^{2}+y^{2}+z^{2})\,dz\,dy\,dx
+                            </md>
+            </p>
+          </li>
+          <li>
+            <p>
+              <md>
+                                \int_{0}^{1}\int_{0}^{2}\int_{0}^{3} (xy+yz+zx)\,dz\,dy\,dx
+                            </md>
+            </p>
+          </li>
+        </ol>
+      </p>
+    </statement>
+  </exercise>
+
+  <exercise>
+    <p>
+            Evaluate
+            <md>
+                \iiint_{V} 1\,dV
+            </md>
+            where <m>V</m> is bounded by the coordinate planes and the plane
+            <md>
+                x+y+z=1.
+            </md>
+        </p>
+  </exercise>
+
+  <exercise>
+    <p>
+            Evaluate
+            <md>
+                \int_{0}^{1}\int_{0}^{1-x}\int_{0}^{1-x-y}1\,dz\,dy\,dx
+            </md>
+        </p>
+  </exercise>
+
+  <exercise>
+    <p>
+            Find the volume bounded by
+            <md>
+                z=4-x-y
+            </md>
+            and the coordinate planes in the first octant.
+        </p>
+  </exercise>
+
+  <exercise>
+    <p>
+            Evaluate
+            <md>
+                \iiint_{V} z\,dV
+            </md>
+            where <m>V</m> is bounded by
+            <md>
+                x^{2}+y^{2}\leq4,\qquad 0\leq z\leq3.
+            </md>
+        </p>
+  </exercise>
+
+ <exercise>
+  <p>
+        Evaluate
+        <md>
+            \iiint_{V} z\,dV
+        </md>
+        where <m>V</m> is bounded by
+        <md>
+            x^{2}+y^{2}\leq9,\qquad 0\leq z\leq2.
+        </md>
+    </p>
+ </exercise>
+
+ <exercise>
+  <p>
+        Find the volume of the solid bounded by
+        <md>
+            x^{2}+y^{2}=4
+        </md>
+        and the planes
+        <md>
+            z=0,\qquad z=5.
+        </md>
+    </p>
+ </exercise>
+
+ <exercise>
+  <p>
+        Evaluate
+        <md>
+            \iiint_{V} (x^{2}+y^{2}+z^{2})\,dV
+        </md>
+        where <m>V</m> is the cylinder
+        <md>
+            x^{2}+y^{2}\leq1,\qquad 0\leq z\leq2.
+        </md>
+    </p>
+ </exercise>
+
+ <exercise>
+  <p>
+        Evaluate
+        <md>
+            \iiint_{V} (x^{2}+y^{2}+z^{2})\,dV
+        </md>
+        where <m>V</m> is the sphere
+        <md>
+            x^{2}+y^{2}+z^{2}\leq4.
+        </md>
+    </p>
+ </exercise>
+
+
+<exercise>
+  <p>
+        A solid occupies the region
+        <md>
+            0\leq x,y,z\leq1
+        </md>
+        with uniform density.
+    </p>
+  
+    <p>
+        Calculate its centre of mass.
+    </p>
+</exercise>
+
+
+
+</exercisegroup>
+
+ </exercises>
+

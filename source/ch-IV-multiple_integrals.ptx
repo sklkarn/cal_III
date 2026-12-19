@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="ch-IV-multiple_integrals" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Multiple Integrals</title>
+
+  <introduction>
+    <p>
+      In calculus, integration is a mathematical technique used to calculate quantities such as area, 
+      volume, mass, and accumulated physical quantities. A multiple integral is an extension of ordinary 
+      integration that allows us to integrate a function involving two or more independent variables. 
+      In single-variable calculus, we integrate a function of one variable:
+            <md>
+                \int_{a}^{b} f(x)\,dx
+            </md>
+            This is commonly used to calculate the area under a curve.
+    </p>
+    <p>
+      In multiple-variable calculus, we integrate functions of two or more variables:
+      <ul>
+        <li>
+          <p>
+            Double integral: Integration over two variables (<m>x,y</m>).
+          </p>
+        </li>
+        <li>
+          <p>
+            Triple integral: Integration over three variables (<m>x,y,z</m>).
+          </p>
+        </li>
+        <li>
+          <p>
+            Higher-order integrals: Integration involving more than three variables.
+          </p>
+        </li>
+      </ul>
+            Multiple integrals are particularly useful for studying physical systems that
+            occupy two-dimensional or three-dimensional space. Double integrals (<m>\iint_{R}</m>) over
+        two-dimensional regions and triple integrals (<m>\iiint_{E}</m>) over
+        three-dimensional solids generalize definite integration to functions of
+        several variables. Their core purpose is to accumulate a quantity that varies across space by
+        breaking a region or solid into tiny elements (<m>dA</m> or <m>dV</m>),
+        multiplying the local density or value by the element size, and summing over the
+        entire domain.
+    </p>
+  <p>
+      <term>Double Integrals:</term> A double integral is used to integrate a function of two
+            independent variables over a two-dimensional region.
+        </p>
+    
+        <p>
+            It is written as:
+            <md>
+                \boxed{\iint_R f(x,y)\,dA}
+            </md>
+            Where: <m>f(x,y)</m> = function of two variables.
+            <m>R</m> = region of integration in the xy-plane.
+            <m>dA</m> = small area element.
+            <m>x,y</m> = independent variables.
+        </p>
+        <image source="di_1.png" width="40%"/>
+          
+          <p>
+            For rectangular coordinates:
+                        <md>
+                            dA=dx\,dy
+                        </md>
+                        Therefore,
+                        <md>
+                            \iint_{R} f(x,y)\,dA = \int_{a}^{b}\int_{c}^{d} f(x,y)\,dy\,dx
+                        </md>
+              A double integral can be understood as the volume under a surface
+                            <m>z=f(x,y)</m> and above a region <m>R</m> in the xy-plane.
+          </p>
+  
+
+          <p>
+            <term>Triple Integrals:</term> A triple integral is used to integrate a function involving three independent variables over a three-dimensional region.                            Triple Integrals A triple integral is used to integrate a function involving
+                            three independent variables over a three-dimensional region.
+                        </p>
+            
+                        <p>
+                            It is expressed as:
+                            <md>
+                                \boxed{\iiint_V f(x,y,z)\,dV}
+                            </md>
+                        </p>
+          <p>
+                        Where: 
+                        <m>f(x,y,z)</m> = function of three variables.
+                        <m>V</m> = three-dimensional integration region.
+                        <m>dV</m> = small volume element.
+                    </p>
+                    <p>
+                      In Cartesian coordinates:
+                                            <md>
+                                                dV=dx\,dy\,dz
+                                            </md>
+                                            A triple integral can be written as:
+                                            <md>
+                                                \iiint_{V} f(x,y,z)\,dV
+                                            </md>
+                                            For example, if we integrate a constant function <m>f(x,y,z)=1</m>, we obtain
+                                            the volume of the region:
+                                            <md>
+                                                \boxed{V=\iiint_V 1\,dV}
+                                            </md>
+                    </p>
+                            <image source="ti_1.png" width="40%"/>
+                    <p>
+                      A triple integral divides a three-dimensional object into many small volume elements and adds their contributions.
+                    </p>
+                     
+                    <p>
+                      <term>Applications of Multiple Integrals:</term> 
+                      Multiple integrals have numerous applications in mathematics, physics, and
+                                                engineering.
+                                                Some important applications include:
+                                                <ol>
+                                                    <li>
+                                                        <p>
+                                                            Area calculation: Finding the area of a two-dimensional region.
+                                                        </p>
+                                                    </li>
+                      
+                                                    <li>
+                                                        <p>
+                                                            Volume calculation: Determining the volume enclosed by a surface
+                                                            and a given region.
+                                                        </p>
+                                                    </li>
+                      
+                                                    <li>
+                                                        <p>
+                                                            Mass calculation: Finding the mass of an object with variable
+                                                            density.
+                                                        </p>
+                                                    </li>
+                      
+                                                    <li>
+                                                        <p>
+                                                            Center of mass: Determining the center of mass of
+                                                            two-dimensional and three-dimensional objects.
+                                                        </p>
+                                                    </li>
+                      
+                                                    <li>
+                                                        <p>
+                                                            Moment of inertia: Calculating the rotational inertia of a body.
+                                                        </p>
+                                                    </li>
+                      
+                                                    <li>
+                                                        <p>
+                                                            Probability theory: Finding probabilities and probability
+                                                            distributions involving multiple random variables.
+                                                        </p>
+                                                    </li>
+                      
+                                                    <li>
+                                                        <p>
+                                                            Electromagnetism: Calculating total electric charge distributed
+                                                            over a surface or throughout a volume.
+                                                        </p>
+                                                    </li>
+                                                </ol>
+                    </p>
+  </introduction>
+
+  <!-- include sections -->
+    <xi:include href="sec-IV-line_integrals.ptx" /> 
+  <xi:include href="sec-IV-surface_integrals.ptx" /> 
+  <xi:include href="sec-IV-volume_integrals.ptx" /> 
+
+    <xi:include href="./ex_fourth.ptx" /> 
+</chapter>

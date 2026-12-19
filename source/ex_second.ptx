@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<exercises xml:id="ex_second" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <!-- You can ommit the title and just get the default "Exercises" -->
+  <title>Exercise II</title>
+  
+  <exercisegroup>
+
+  <introduction>
+    <p>
+      <alert>Differentian and Integration of Vector Functions</alert>
+    </p>
+  </introduction>
+
+
+ 
+   <exercise>
+    <statement>
+      <p>
+         Differentiate the following vector functions with respect to <m>t</m>:
+        <ol marker="a.">
+          <li>
+            <p>
+                       <md>
+                                \vec r(t)=t^{2}\hat i+3t\hat j+5\hat k
+                            </md>
+              </p>
+          </li>
+          <li>
+            <p>
+             <md>
+                               \vec r(t)=\sin t\hat i+\cos t\hat j+t^{3}\hat k
+                           </md>
+            </p>
+          </li>
+          <li>
+            <p>
+              <md>
+                                \vec r(t)=e^{t}\hat i+\ln t\hat j+t^{-2}\hat k
+                            </md>
+            </p>
+          </li>
+        </ol>
+      </p>
+    </statement>
+  </exercise>
+  
+  <exercise>
+    <statement>
+      <p>
+        Find the first and second derivatives of:
+                <md>
+                    \vec r(t)=t^{3}\hat i+2t^{2}\hat j+4t\hat k
+                </md>
+      </p>
+    </statement>
+  </exercise>
+  
+  <exercise>
+    <statement>
+             <p>
+                    If
+                    <md>
+                        \vec A(t)=t\hat i+t^{2}\hat j
+                    </md>
+                    and
+                    <md>
+                        \vec B(t)=\sin t\hat i+\cos t\hat j,
+                    </md>
+                    find:
+                    <ol>
+                      <li>
+                        <p>
+                          <m>\frac{d}{dt}(\vec A\cdot\vec B)</m>
+                        </p>
+                      </li>
+                      <li>
+                        <p>
+                           <m>\frac{d}{dt}(\vec A\times\vec B)</m>
+                        </p>
+                      </li>
+                    </ol>
+                </p>
+      
+    </statement>
+  </exercise>
+
+  <exercise>
+    <statement>
+     <p>
+               Differentiation of a dot product
+           </p>
+     
+           <p>
+               Given
+               <md>
+                   \vec A(t)=t^{2}\hat i+3t\hat j+\hat k
+               </md>
+               and
+               <md>
+                   \vec B(t)=\hat i+t\hat j+t^{2}\hat k,
+               </md>
+               calculate:
+               <md>
+                   \frac{d}{dt}(\vec A\cdot\vec B)
+               </md>
+           </p>
+    </statement>
+  </exercise>
+  
+
+  <exercise>
+    <statement>
+     <p>
+               Differentiation of a cross product
+           </p>
+     
+           <p>
+               If
+               <md>
+                   \vec A(t)=t\hat i+t^{2}\hat j
+               </md>
+               and
+               <md>
+                   \vec B(t)=t^{2}\hat i+t\hat k,
+               </md>
+               find:
+               <md>
+                   \frac{d}{dt}(\vec A\times\vec B)
+               </md>
+           </p>
+    </statement>
+  </exercise>
+
+<exercise>
+  <statement>
+    <p>
+            Unit vector differentiation
+        </p>
+    
+        <p>
+            Show that:
+            <md>
+                \frac{d}{dt}(\cos t\hat i+\sin t\hat j) =-\sin t\hat i+\cos t\hat j
+            </md>
+            Also verify that the magnitude of the resulting vector is unity.
+        </p>
+  </statement>
+</exercise>
+
+
+<exercise>
+  <statement>
+   <p>
+           Evaluate the following integrals:
+           <ol>
+            <li>
+              <p>
+                 <md>
+               \int (3t^{2}\hat i+2t\hat j+4\hat k)\,dt
+           </md>
+              </p>
+            </li>
+            <li>
+              <p>
+                 <md>
+               \int (\cos t\hat i-\sin t\hat j+e^{t}\hat k)\,dt
+           </md>
+              </p>
+            </li>
+            <li>
+              <p>
+                 <md>
+               \int (e^{2t}\hat i+t^{3}\hat j+\frac{1}{t}\hat k)\,dt
+           </md>
+              </p>
+            </li>
+           </ol>
+       </p>
+     </statement>
+</exercise>
+
+<exercise>
+  <statement>
+   <p>
+           Evaluate:
+           <md>
+               \int_{0}^{2} (t^{2}\hat i+2t\hat j+3\hat k)\,dt
+           </md>
+       </p>
+  </statement>
+</exercise>
+
+<exercise>
+  <statement>
+   <p>
+           A particle has velocity:
+           <md>
+               \vec v(t)=6t\hat i+4t^{2}\hat j+3\hat k
+           </md>
+           If its initial position is:
+           <md>
+               \vec r(0)=2\hat i+\hat j+3\hat k,
+           </md>
+           find its position vector at any time <m>t</m>.
+       </p>
+  </statement>
+</exercise>
+
+<exercise>
+  <statement>
+  <p>
+          The acceleration of a particle is given by:
+          <md>
+              \vec a(t)=2\hat i+6t\hat j+12t^{2}\hat k
+          </md>
+          If its initial velocity is:
+          <md>
+              \vec v(0)=\hat i+2\hat j+3\hat k,
+          </md>
+          and initial position is:
+          <md>
+              \vec r(0)=\hat i+\hat j+\hat k,
+          </md>
+          find:
+      </p>
+  
+      <p>
+          (a) Velocity vector.
+      </p>
+  
+      <p>
+          (b) Position vector.
+      </p>
+  </statement>
+</exercise>
+
+
+<exercise>
+  <p>
+        The position vector of a particle is:
+        <md>
+            \vec r(t)=t^{2}\hat i+t^{3}\hat j
+        </md>
+        Find:
+    </p>
+  
+    <p>
+        (a) Velocity vector.
+    </p>
+  
+    <p>
+        (b) Acceleration vector.
+    </p>
+  
+    <p>
+        (c) Speed at <m>t=2</m>.
+    </p>
+  
+    <p>
+        (d) Magnitude of acceleration at <m>t=2</m>.
+    </p>
+</exercise>
+
+
+<exercise>
+  <p>
+        A curve is represented by:
+        <md>
+            \vec r(t)=\cos t\hat i+\sin t\hat j+t\hat k
+        </md>
+        Find the unit tangent vector to the curve.
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        For the position vector:
+        <md>
+            \vec r(t)=t\hat i+t^{2}\hat j
+        </md>
+        Determine whether the velocity and acceleration vectors are perpendicular at
+        <m>t=0</m>.
+    </p>
+</exercise>
+
+
+<exercise>
+  <p>
+        Given:
+        <md>
+            \vec r(t)=a\cos(\omega t)\hat i+ a\sin(\omega t)\hat j
+        </md>
+        Find:
+    </p>
+  
+    <p>
+        (a) Velocity vector.
+    </p>
+  
+    <p>
+        (b) Acceleration vector.
+    </p>
+  
+    <p>
+        (c) Show that acceleration is proportional to the position vector.
+    </p>
+  
+    <p>
+        (d) Show that the speed is constant.
+    </p>
+</exercise>
+
+</exercisegroup>
+
+<exercisegroup>
+
+  <introduction>
+    <p>
+      <alert>Tangent, Normal, and Arc Length</alert>
+    </p>
+  </introduction>
+
+
+
+      <exercise>
+        <p>
+          Find the tangent vector to the curve:
+                    <md>
+                        \vec r(t)=t^{2}\hat i+3t\hat j+2t^{3}\hat k
+                    </md>
+                    at <m>t=1</m>.
+                    </p> 
+      </exercise>
+
+
+      <exercise>
+        <p>
+          ind the unit tangent vector to the curve:
+                    <md>
+                        \vec r(t)=3t\hat i+4t\hat j+12t\hat k
+                    </md>
+                    at any point on the curve.
+        </p>
+      </exercise>
+
+      <exercise>
+        <p>
+          Find the equation of the tangent line to the curve:
+                    <md>
+                        \vec r(t)=t\hat i+t^{2}\hat j+t^{3}\hat k
+                    </md>
+                    at <m>t=1</m>.
+        </p>
+      </exercise>
+
+
+      <exercise>
+        <p>
+          Find the acceleration vector and the principal normal direction for:
+                    <md>
+                        \vec r(t)=t^{2}\hat i+t^{3}\hat j
+                    </md>
+                    at <m>t=1</m>.
+        </p>
+      </exercise>
+
+      <exercise>
+       <p>
+                   Find the unit normal vector for:
+                   <md>
+                       \vec r(t)=2\cos t\hat i+2\sin t\hat j+3t\hat k
+                   </md>
+                   at <m>t=0</m>.
+               </p>
+      </exercise>
+
+      <exercise>
+        <p>
+                    Given:
+                    <md>
+                        \vec r(t)=t\hat i+t^{2}\hat j+2t^{3}\hat k,
+                    </md>
+                    find:
+                </p>
+        
+                <p>
+                    (a) Velocity vector.
+                </p>
+        
+                <p>
+                    (b) Unit tangent vector.
+                </p>
+        
+                <p>
+                    (c) Principal unit normal vector.
+                </p>
+        
+                <p>
+                    at <m>t=1</m>.
+                </p>
+      </exercise>
+
+      <exercise>
+        <p>
+         Find parametric equations for the line of intersection of the planes <m>x + 2y + 3z = 1</m> and <m>x - y + z = 1</m>.
+        </p>
+      </exercise>
+
+  <exercise>
+   <p>
+           Show that the unit tangent vector and unit normal vector are perpendicular
+           for the curve:
+           <md>
+               \vec r(t)=a\cos t\hat i+a\sin t\hat j.
+           </md>
+       </p>
+  </exercise>
+
+  <exercise>
+   <p>
+           Find the arc length of:
+           <md>
+               \vec r(t)=3t\hat i+4t\hat j
+           </md>
+           from <m>t=0</m> to <m>t=2</m>.
+       </p>
+  </exercise>
+
+  <exercise>
+   <p>
+           Calculate the arc length of:
+           <md>
+               \vec r(t)=t\hat i+t^{2}\hat j
+           </md>
+           from <m>t=0</m> to <m>t=1</m>.
+       </p>
+  </exercise>
+
+  <exercise>
+   <p>
+           Find the arc length of:
+           <md>
+               \vec r(t)=2\cos t\hat i+2\sin t\hat j+3t\hat k
+           </md>
+           from <m>t=0</m> to <m>t=2\pi</m>.
+       </p>
+  </exercise>
+
+  <exercise>
+   <p>
+           Calculate the arc length of:
+           <md>
+               \vec r(t)=t\hat i+\frac{2}{3}t^{3/2}\hat j + \frac{1}{2}t^{2}\hat k
+           </md>
+           from <m>t=0</m> to <m>t=2</m>.
+       </p>
+  </exercise>
+
+  <exercise>
+  <p>
+          For the curve:
+          <md>
+              \vec r(t)=t^{2}\hat i+2t\hat j+t^{3}\hat k,
+          </md>
+           find:
+           </p>
+           <p>
+             1.   Velocity vector.
+                </p>
+                <p>
+                    2.    Unit tangent vector.
+                    </p>
+                    <p>
+                       3.   Acceleration vector.
+                             </p>
+                             <p>
+                               4.    Unit principal normal vector.
+                                     </p>
+                                     <p>
+                                       5. Tangent and principal normal lines at <m>t=1</m>.
+                                     </p>
+  </exercise>
+
+  <exercise>
+   <p>
+           A particle moves along the curve:
+           <md>
+               \vec r(t)=a\cos t\hat i+a\sin t\hat j+ct\hat k.
+           </md>
+           Determine:
+       </p>
+   
+       <p>
+           (a) The speed.
+       </p>
+   
+       <p>
+           (b) The unit tangent vector.
+       </p>
+   
+       <p>
+           (c) The unit principal normal vector.
+       </p>
+   
+       <p>
+           (d) The curvature of the curve.
+       </p>
+   
+       <p>
+           (e) The arc length for one complete revolution.
+       </p>
+  </exercise>
+
+ 
+</exercisegroup>
+
+
+ </exercises>
+
