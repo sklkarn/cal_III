@@ -96,7 +96,7 @@
         </md>
         The speed of the particle is the magnitude of the velocity vector:
         <md>
-          \text{speed} = ||\mathbf{v(t)}|| = \sqrt{(2t)^2 + (e^t)^2 + (e^t + te^t)^2}
+          \text{speed} = |\mathbf{v(t)}| = \sqrt{(2t)^2 + (e^t)^2 + (e^t + te^t)^2}
         </md> 
       </p>
     </solution> 
@@ -190,19 +190,19 @@
     the tangential component, which is parallel to the velocity vector, and the normal component, 
     which is perpendicular to the velocity vector. The tangential component of acceleration is given by:
     <md>
-      a_T = \frac{d||\mathbf{v}||}{dt}
+      a_T = \frac{d|\mathbf{v}|}{dt}
     </md>
     and the normal component of acceleration is given by:
     <md>
-      a_N = \frac{||\mathbf{v} \times \mathbf{a}||}{||\mathbf{v}||}
+      a_N = \frac{|\mathbf{v} \times \mathbf{a}|}{|\mathbf{v}|}
     </md> 
     where <m>\mathbf{v}</m> is the velocity vector and <m>\mathbf{a}</m> is the acceleration vector.  
   </p>
   <p>
-    In terms of curvature <m>\kappa</m> and speed <m>||\mathbf{v}||</m>, 
+    In terms of curvature <m>\kappa</m> and speed <m>|\mathbf{v}|</m>, 
     the normal component of acceleration can also be expressed as:
     <md>
-      a_N = \kappa ||\mathbf{v}||^2
+      a_N = \kappa |\mathbf{v}|^2
     </md> 
   </p>
 
@@ -225,7 +225,7 @@
         </md>
         At time <m>t = 1</m>, we have:
         <md>
-          \mathbf{v(1)} = \langle 1, 2, 3 \rangle, \quad ||\mathbf{v(1)}|| = \sqrt{1^2 + 2^2 + 3^2} = \sqrt{14}
+          \mathbf{v(1)} = \langle 1, 2, 3 \rangle, \quad |\mathbf{v(1)}| = \sqrt{1^2 + 2^2 + 3^2} = \sqrt{14}
         </md>
         <md>
           \mathbf{a(1)} = \langle 0, 2, 6 \rangle
@@ -236,7 +236,7 @@
         </md>
         The normal component of acceleration is:
         <md>
-          a_N = ||\mathbf{a} - a_T\hat{\mathbf{v}}|| = ||\langle 0, 2, 6 \rangle - 0\hat{\mathbf{v}}|| = ||\langle 0, 2, 6 \rangle|| 
+          a_N = |\mathbf{a} - a_T\hat{\mathbf{v}}| = |\langle 0, 2, 6 \rangle - 0\hat{\mathbf{v}}| = |\langle 0, 2, 6 \rangle| 
         </md> 
         <md>
           = \sqrt{0^2 + 2^2 + 6^2} = \sqrt{40}

@@ -248,11 +248,11 @@
 
     <!-- Whether a particular element is born in a knowl is set here.  -->
     <!-- Each attribute is "yes" or "no"; the defaults are shown.      -->
-      <!--<knowl
+    <!--  <knowl
         theorem="no"
         proof="yes"
         definition="no"
-        example="yes"
+        example="no"
         example-solution="yes"
         project="no"
         task="no"
@@ -267,7 +267,7 @@
         exercise-divisional="no"
         exercise-worksheet="no"
         exercise-reading="no"
-      />-->
+      />   -->
 
     <!-- The theme controls the look of the html.  Which extra attributes -->
     <!-- apply depends on the theme you choose:                           -->

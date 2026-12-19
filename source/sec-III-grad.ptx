@@ -27,9 +27,9 @@
       <p>
         Unit direction vector: Given any nonzero vector
                 <m>\mathbf{v}= \langle a, b \rangle</m>, normalize it first so
-                <m>\Vert{}\mathbf{u}\Vert{}= 1</m>:
+                <m>|\mathbf{u}|= 1</m>:
                 <md>
-                    \mathbf{u}= \frac{\mathbf{v}}{\Vert{}\mathbf{v}\Vert{}}= \left\langle \frac{a}{\sqrt{a^{2} + b^{2}}},\, \frac{b}{\sqrt{a^{2} + b^{2}}}\right\rangle
+                    \mathbf{u}= \frac{\mathbf{v}}{|\mathbf{v}|}= \left\langle \frac{a}{\sqrt{a^{2} + b^{2}}},\, \frac{b}{\sqrt{a^{2} + b^{2}}}\right\rangle
                 </md>
       </p>
     </li>
@@ -98,7 +98,7 @@
               <p>
                 Maximum rate of change:
                                 <md>
-                                    \Vert{}\nabla f(2, 1)\Vert{}= \sqrt{4^{2} + 1^{2}}= \sqrt{17}
+                                   |\nabla f(2, 1)|= \sqrt{4^{2} + 1^{2}}= \sqrt{17}
                                 </md>
               </p>
             </li>
@@ -199,15 +199,11 @@
           Step 4: Maximum Rate of Increase: The maximum rate of increase is the magnitude of the
                     gradient vector at <m>(-1, 2, 1)</m>:
                     <md>
-                        \Vert{}\nabla V(-1, 2, 1)\Vert{}= \frac{240}{169}\sqrt{3^{2} + (-2)^{2} + (-4)^{2}}= \frac{240\sqrt{29}}{169}\text{ V/m}\approx 7.65\text{ V/m}
+                       |\nabla V(-1, 2, 1)| = \frac{240}{169}\sqrt{3^{2} + (-2)^{2} + (-4)^{2}}= \frac{240\sqrt{29}}{169}\text{ V/m}\approx 7.65\text{ V/m}
                     </md>
         </p>
       </solution>
     </example>
-
-
-</introduction> 
-
 
     <exercise>
      
@@ -270,6 +266,11 @@
      </ol>
      </p>
     </exercise>
+    
+</introduction> 
+
+
+
 
 
 

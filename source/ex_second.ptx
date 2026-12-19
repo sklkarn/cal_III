@@ -321,7 +321,17 @@
     </p>
   </introduction>
 
+<exercise>
+  <p>
+    Find the curvature of <m>\mathbf{r(t)} = \langle t^2, \ln t, t \ln t \rangle</m> at the point <m>(1, 0, 0)</m>.
+  </p>
+</exercise>
 
+<exercise>
+  <p>
+    Find the curvature of <m>\mathbf{r(t)} = \langle t, t^2, t^3 \rangle</m> at the point <m>(1, 1, 1)</m>.
+  </p>  
+</exercise>
 
       <exercise>
         <p>

@@ -102,6 +102,7 @@
   <!-- include sections -->
    <xi:include href="sec-III-level_curves.ptx" /> 
     <xi:include href="sec-III-limits_cont.ptx" /> 
+    <xi:include href="sec-III-partial_deriv.ptx" /> 
     <xi:include href="sec-III-pde.ptx" /> 
      <xi:include href="sec-III-grad.ptx" /> 
      <xi:include href="sec-III-maxima-lagrange.ptx" /> 

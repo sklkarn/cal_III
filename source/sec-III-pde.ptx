@@ -14,30 +14,39 @@
                 <m>x</m> and <m>y</m>.
          A general PDE relates <m>(x, y)</m>, the function <m>u</m>, and its partial
                 derivatives such as 
-                <md>\frac{\partial u}{\partial x}=u_x</md>,
-                <md>\frac{\partial u}{\partial y} =u_y</md>,
-                <md>\frac{\partial^{2} u}{\partial x^{2}} = u_{xx}</md>,
-                <md>\frac{\partial^{2} u}{\partial x\partial y} = u_{xy}</md>, and
-                <md>\frac{\partial^{2} u}{\partial y^{2}} = u_{yy} </md>:
-                <md>
-                    F\!\left(x, y, u, \frac{\partial u}{\partial x}, \frac{\partial u}{\partial y}, \frac{\partial^{2} u}{\partial x^{2}}, \frac{\partial^{2} u}{\partial x\partial y}, \frac{\partial^{2} u}{\partial y^{2}}, \dots\right) = 0
+                <md>\frac{\partial u}{\partial x}=u_x; \quad 
+               \frac{\partial u}{\partial y} =u_y; \\
+                \frac{\partial^{2} u}{\partial x^{2}} = u_{xx}; \quad
+                \frac{\partial^{2} u}{\partial x\partial y} = u_{xy};   \quad 
+                  \text { and } \quad 
+                  \frac{\partial^{2} u}{\partial y^{2}} = u_{yy}.
                 </md>
-         </p>
+                The general form of PDE of a function <m>u=f(x,y)</m>, is
+            <md>
+       \boxed{F\left(x,y,u,\frac{\partial u}{\partial x}, \frac{\partial u}{\partial y},\frac{\partial^2 u}{\partial x^2},\frac{\partial^2 u}{\partial x \partial y},\frac{\partial^2 u}{\partial y^2}, \cdots \right) =0}
+      </md>
+              </p>
       <p>
-        <md>\dfrac{\partial u}{\partial t}+ c\dfrac{\partial u}{\partial x}= 0</md> 
-        is first order linear partial differential equation which is useful in transport mechanism. For example 
+        The first order linear partial differential equation is given as  
+        <md>\dfrac{\partial u}{\partial x}+ \dfrac{\partial u}{\partial y}= 0</md> 
+        The first order linear PDE in transport mechanism is given as 
+         <md>\dfrac{\partial u}{\partial t}+ c\dfrac{\partial u}{\partial x}= 0</md> 
+         For example 
         when quantity <m>u</m> moves along the <m>x</m>-axis at constant speed <m>c</m> without changing shape.
       </p>
       <p>
-        <md>\dfrac{\partial u}{\partial t}= \alpha \dfrac{\partial^2 u}{\partial x^2}</md> is a  second order linear PDE which is useful on analyzing heat equation. 
+       The second order linear PDE for heat equation is given as 
+        <md>\dfrac{\partial u}{\partial t}= \alpha \dfrac{\partial^2 u}{\partial x^2}</md>. 
         For example, temperature or diffusion <m>u(x, t)</m> spreading over time with thermal diffusivity <m>\alpha \gt 0</m>.
       </p>
       <p>
-        <md>\dfrac{\partial^2 u}{\partial t^2}= c^{2} \dfrac{\partial^2 u}{\partial x^2}</md> is a 2nd-order linear PDE which is a wave equation. 
+        The second-order linear PDE of a wave equation is given as
+        <md>\dfrac{\partial^2 u}{\partial t^2}= c^{2} \dfrac{\partial^2 u}{\partial x^2}</md>. 
         Vibrations or wave propagation (e.g., a string or acoustic wave) with wave speed <m>c</m>
       </p>
       <p>
-        <md>\dfrac{\partial^2 u}{\partial x^2}+ \dfrac{\partial^2 u}{\partial y^2}= 0</md> is a 2nd-order linear PDE which is Laplace's Equation. 
+        The second-order linear PDE of Laplace's equation is given as 
+        <md>\dfrac{\partial^2 u}{\partial x^2}+ \dfrac{\partial^2 u}{\partial y^2}= 0</md> 
         Steady-state temperature, electrostatic potential, or incompressible irrotational flow.
       </p>
 
@@ -221,7 +230,7 @@
       </statement>
     </theorem>
     
-   <example>
+   <exercise>
     <statement>
       <p>
         <ol>
@@ -288,10 +297,10 @@
         </ol>
          </p>
     </statement>
-   </example>
+   </exercise>
 
 
-<!-- 
+
 <exercise>
   <statement>
     <p>
@@ -423,7 +432,7 @@
   </choices>
   </exercise>
 </exercises>
--->
+
 
 </subsection>
 

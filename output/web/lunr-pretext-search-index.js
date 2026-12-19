@@ -214,7 +214,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "1.2",
   "title": "Vector Algebra",
-  "body": " Vector Algebra   A vector is a quantity that has both magnitude and direction. It is represented by an arrow and a directed line segment. The length of the arrow represents the magnitude of the physical quantity, while its direction indicates the direction of that physical quantity (say displacement) as shown in the figure below. The vector is denoted by or . Here, is the initial point and is the terminal point. Since this vector starts at the origin, it is called a position vector.  In this section, we will explore the algebra of vectors in three-dimensional space, including vector addition, subtraction, scalar multiplication, and the dot product.   A vector representation.   A vector.     Two parallel vectors have the same or opposite direction. For example, if and are parallel, then for some scalar .  A vector can be represented in component form as , or where , , and are the components of the vector along the , , and axes, respectively.  The magnitude of a vector is given by .  A unit vector is a vector with magnitude 1. The unit vector in the direction of is given by .  The sum of two vectors and is given by .  The difference of two vectors and is given by .  The scalar multiple of a vector by a scalar is given by .  The dot product of two vectors and is given by .  The cross product of two vectors and is given by .    Combination of Vectors   Suppose a vector is representing a particle that has displaced from point to point ; the vector represents the displacement from point to point , then the total displacement of the particle is given by . This is called the addition of the vectors. In addition to the vectors, a tail-to-head method can be used to find the resultant vector. Here, the tail of is placed at the head of , and the resultant vector is drawn from the tail of to the head of .   Vector addition.   Vector addition.     In the figure above, the vector is the resultant vector obtained by adding the vectors and . This demonstrates the tail-to-head method for vector addition.   Let and . Find the resultant vector .  Solution:      Let and . Find the sum of these vectors.           Let and . Find the subtraction of these vectors.         Vector addition and subtraction can be performed component-wise. For two vectors and , their sum and difference are given by:    Collinear vectors are vectors that lie on the same line or are parallel to each other.   They can point in the same direction or in opposite directions. Their magnitudes do not have to be equal.    Two vectors are collinear if one is a scalar multiple of the other.    Example: If and , they are collinear because .      Coplanar vectors are three or more vectors that lie in the same flat plane (or parallel planes).    The Rule of Two: Any two vectors in space are always coplanar because you can always pass a flat sheet of paper through any two intersecting or parallel lines. The concept of coplanarity only becomes interesting and restrictive when dealing with three or more vectors.    Three vectors , , and are coplanar if one can be expressed as a linear combination of the other two: where and are scalars. Alternatively, three vectors are coplanar if their scalar triple product is zero:        Component of a Vector  A vector can be expressed in component form as an ordered pair of its horizontal and vertical components. For example, the vector has horizontal component and vertical component in . vector algebra The horizontal component represents the projection of the vector onto the x-axis, while the vertical component represents the projection onto the y-axis.    In , a vector can be expressed in component form as an ordered triple of its horizontal, vertical, and depth components. For example, the vector has horizontal component , vertical component , and depth component . The horizontal component represents the projection of the vector onto the x-axis, the vertical component represents the projection onto the y-axis, and the depth component represents the projection onto the z-axis.    If the vector with representation has initial point and terminal point , then the vector is    Find the vector if and .  Solution:      If and , find and the vectors , , , and .               Unit Vector  A unit vector is a vector with magnitude . Unit vectors are often used to indicate direction without considering magnitude. For any nonzero vector , the unit vector in the direction of is given by . For example, if , then , and the unit vector in the direction of is . Unit vectors in the positive coordinate directions are . These unit vectors are called the standard basis vectors.    If and , express the vector in terms of , , and .            Find the unit vector in the direction of .          The tangent line to a curve at a point has slope , so a direction vector for the tangent line is . A vector perpendicular to the tangent line is or .     Find the unit vectors that are parallel to the tangent line to the parabola at the point .    The slope of the tangent line is , so a direction vector for the tangent line is . Since , the unit vectors parallel to the tangent line are .      Find the unit vectors that are parallel to the tangent line to the curve at the point . Find the unit vectors that are perpendicular to the tangent line.    The slope of the tangent line is , so a direction vector for the tangent line is . Since , the unit vectors parallel to the tangent line are .  A vector perpendicular to is . Since , the unit vectors perpendicular to the tangent line are .       Dot Product of Vectors  If and , then the dot product of and is the number given by here is the angle between and .  It is a scalar value and has the following properties:  Commutative:  Distributive:  Scalar multiplication:         If the vectors and have lengths 4 and 6, and the angle between them is , find .           If is the angle between the nonzero vectors and , then       Find the angle between the vectors and .    First, compute the dot product and the magnitudes:   Then, Therefore,       Two vectors and are orthogonal (perpendicular) if and only if .      Show that the vectors and are orthogonal.    Compute the dot product: Since the dot product is zero, the vectors are orthogonal.      Direction Angles and Direction Cosines     The direction angles of a vector are the angles it makes with the positive coordinate axes, and the direction cosines are the cosines of these angles.       or,     Projections  Scalar projection is the length of the projection of one vector onto another. Mathematically, the scalar projection of onto is given by   Vector projection is the projection of one vector onto another as a vector. Mathematically, the vector projection of onto is given by     Find the direction cosines of the vector .    First, compute the magnitude: Therefore, Thus, the direction cosines are       Find the scalar and vector projections of onto .    First, compute the dot product and the magnitude of :  Therefore, the scalar projection is The vector projection is         Find the dot product of the following vectors:  and  and  and  and           Find the angles at the vertices of a triangle at points , , and .    Find the angles at the vertices of a triangle at points , , and .         Determine whether the given vectors are orthogonal, parallel, or neither.    and      and      and      and          Find the scalar and vector projections of onto .      Determine if the given triangle is right-angled.    , , and      , , and          Find the angle between the given lines.    and      and          Find the scalar and vector projections of onto .    and      and           Cross Product of Vectors   The cross product of two vectors is a vector that is perpendicular to both of the original vectors. It is denoted by and has a magnitude equal to the area of the parallelogram formed by and . The direction of the cross product is determined by the right-hand rule. Spread your right hand fingers in the direction of , then curl them toward ; your thumb points in the direction of .  If and be the two vectors then , where is the angle between and and is a unit vector perpendicular to both and .  If and , then the cross product of and is the vector   The cross product can be easily computed using the determinant of a square matrix:     Two nonzero vectors and are parallel if and only if .           Scalar Triple Product of Vectors  The scalar triple product of three vectors , , and is the scalar . It gives the volume of the parallelepiped formed by , , and . The scalar triple product is also equal to the determinant of the matrix formed by the three vectors as its rows:     Vector Triple Product of Vectors  The vector triple product of three vectors , , and is the vector . It can be computed using the formula:     Find the cross product of the vectors and and verify that it is orthogonal to both vectors.    The cross product is Thus, . To verify orthogonality, we compute and Therefore, is orthogonal to both and .      Compute the vector triple product for the vectors , , and .    Using the vector triple product formula, we have and Therefore,       Compute the scalar triple product for the vectors , , and .    The scalar triple product is  Therefore, the vectors , , and are coplanar.      Find two unit vectors orthogonal to both and .    The cross product is Thus, . The magnitude is Therefore, the two unit vectors are       Find the area of the parallelogram with vertices , , , and .    The vectors from to the adjacent vertices are The cross product is Therefore, the area of the parallelogram is       Find the volume of the parallelepiped with vertices , , , and .    The vectors from to the adjacent vertices are The volume of the parallelepiped is the absolute value of the scalar triple product:       "
+  "body": " Vector Algebra   A vector is a quantity that has both magnitude and direction. It is represented by an arrow and a directed line segment. The length of the arrow represents the magnitude of the physical quantity, while its direction indicates the direction of that physical quantity (say displacement) as shown in the figure below. The vector is denoted by or . Here, is the initial point and is the terminal point. Since this vector starts at the origin, it is called a position vector.  In this section, we will explore the algebra of vectors in three-dimensional space, including vector addition, subtraction, scalar multiplication, and the dot product.   A vector representation.   A vector.     Two parallel vectors have the same or opposite direction. For example, if and are parallel, then for some scalar .  A vector can be represented in component form as , or where , , and are the components of the vector along the , , and axes, respectively.  The magnitude of a vector is given by .  A unit vector is a vector with magnitude 1. The unit vector in the direction of is given by .  The sum of two vectors and is given by .  The difference of two vectors and is given by .  The scalar multiple of a vector by a scalar is given by .  The dot product of two vectors and is given by .  The cross product of two vectors and is given by .    Combination of Vectors   Suppose a vector is representing a particle that has displaced from point to point ; the vector represents the displacement from point to point , then the total displacement of the particle is given by . This is called the addition of the vectors. In addition to the vectors, a tail-to-head method can be used to find the resultant vector. Here, the tail of is placed at the head of , and the resultant vector is drawn from the tail of to the head of .   Vector addition.   Vector addition.     In the figure above, the vector is the resultant vector obtained by adding the vectors and . This demonstrates the tail-to-head method for vector addition.    Let and . Find the resultant vector .            Let and . Find the sum of these vectors.           Let and . Find the subtraction of these vectors.         Vector addition and subtraction can be performed component-wise. For two vectors and , their sum and difference are given by:    Collinear vectors are vectors that lie on the same line or are parallel to each other.   They can point in the same direction or in opposite directions. Their magnitudes do not have to be equal.    Two vectors are collinear if one is a scalar multiple of the other.    Example: If and , they are collinear because .      Coplanar vectors are three or more vectors that lie in the same flat plane (or parallel planes).    The Rule of Two: Any two vectors in space are always coplanar because you can always pass a flat sheet of paper through any two intersecting or parallel lines. The concept of coplanarity only becomes interesting and restrictive when dealing with three or more vectors.    Three vectors , , and are coplanar if one can be expressed as a linear combination of the other two: where and are scalars. Alternatively, three vectors are coplanar if their scalar triple product is zero:        Component of a Vector  A vector can be expressed in component form as an ordered pair of its horizontal and vertical components. For example, the vector has horizontal component and vertical component in . vector algebra The horizontal component represents the projection of the vector onto the x-axis, while the vertical component represents the projection onto the y-axis.    In , a vector can be expressed in component form as an ordered triple of its horizontal, vertical, and depth components. For example, the vector has horizontal component , vertical component , and depth component . The horizontal component represents the projection of the vector onto the x-axis, the vertical component represents the projection onto the y-axis, and the depth component represents the projection onto the z-axis.    If the vector with representation has initial point and terminal point , then the vector is    Find the vector if and .  Solution:      If and , find and the vectors , , , and .               Unit Vector  A unit vector is a vector with magnitude . Unit vectors are often used to indicate direction without considering magnitude. For any nonzero vector , the unit vector in the direction of is given by . For example, if , then , and the unit vector in the direction of is . Unit vectors in the positive coordinate directions are . These unit vectors are called the standard basis vectors.    If and , express the vector in terms of , , and .            Find the unit vector in the direction of .          The tangent line to a curve at a point has slope , so a direction vector for the tangent line is . A vector perpendicular to the tangent line is or .     Find the unit vectors that are parallel to the tangent line to the parabola at the point .    The slope of the tangent line is , so a direction vector for the tangent line is . Since , the unit vectors parallel to the tangent line are .      Find the unit vectors that are parallel to the tangent line to the curve at the point . Find the unit vectors that are perpendicular to the tangent line.    The slope of the tangent line is , so a direction vector for the tangent line is . Since , the unit vectors parallel to the tangent line are .  A vector perpendicular to is . Since , the unit vectors perpendicular to the tangent line are .       Dot Product of Vectors  If and , then the dot product of and is the number given by here is the angle between and .  It is a scalar value and has the following properties:  Commutative:  Distributive:  Scalar multiplication:         If the vectors and have lengths 4 and 6, and the angle between them is , find .           If is the angle between the nonzero vectors and , then       Find the angle between the vectors and .    First, compute the dot product and the magnitudes:   Then, Therefore,       Two vectors and are orthogonal (perpendicular) if and only if .      Show that the vectors and are orthogonal.    Compute the dot product: Since the dot product is zero, the vectors are orthogonal.      Direction Angles and Direction Cosines     The direction angles of a vector are the angles it makes with the positive coordinate axes, and the direction cosines are the cosines of these angles.       or,     Projections  Scalar projection is the length of the projection of one vector onto another. Mathematically, the scalar projection of onto is given by   Vector projection is the projection of one vector onto another as a vector. Mathematically, the vector projection of onto is given by     Find the direction cosines of the vector .    First, compute the magnitude: Therefore, Thus, the direction cosines are       Find the scalar and vector projections of onto .    First, compute the dot product and the magnitude of :  Therefore, the scalar projection is The vector projection is        Cross Product of Vectors   The cross product of two vectors is a vector that is perpendicular to both of the original vectors. It is denoted by and has a magnitude equal to the area of the parallelogram formed by and . The direction of the cross product is determined by the right-hand rule. Spread your right hand fingers in the direction of , then curl them toward ; your thumb points in the direction of .  If and be the two vectors then , where is the angle between and and is a unit vector perpendicular to both and .  If and , then the cross product of and is the vector   The cross product can be easily computed using the determinant of a square matrix:     Two nonzero vectors and are parallel if and only if .           Scalar Triple Product of Vectors  The scalar triple product of three vectors , , and is the scalar . It gives the volume of the parallelepiped formed by , , and . The scalar triple product is also equal to the determinant of the matrix formed by the three vectors as its rows:     Vector Triple Product of Vectors  The vector triple product of three vectors , , and is the vector . It can be computed using the formula:     Find the cross product of the vectors and and verify that it is orthogonal to both vectors.    The cross product is Thus, . To verify orthogonality, we compute and Therefore, is orthogonal to both and .      Compute the vector triple product for the vectors , , and .    Using the vector triple product formula, we have and Therefore,       Compute the scalar triple product for the vectors , , and .    The scalar triple product is  Therefore, the vectors , , and are coplanar.      Find two unit vectors orthogonal to both and .    The cross product is Thus, . The magnitude is Therefore, the two unit vectors are       Find the area of the parallelogram with vertices , , , and .    The vectors from to the adjacent vertices are The cross product is Therefore, the area of the parallelogram is       Find the volume of the parallelepiped with vertices , , , and .    The vectors from to the adjacent vertices are The volume of the parallelepiped is the absolute value of the scalar triple product:       "
 },
 {
   "id": "fig-vector_1-tikz",
@@ -241,7 +241,7 @@ var ptx_lunr_docs = [
   "type": "Example",
   "number": "1.2.3",
   "title": "",
-  "body": " Let and . Find the resultant vector .  Solution:   "
+  "body": "  Let and . Find the resultant vector .         "
 },
 {
   "id": "sec-I-vector_algebra-3-2-5",
@@ -404,69 +404,6 @@ var ptx_lunr_docs = [
   "number": "1.2.19",
   "title": "",
   "body": "  Find the scalar and vector projections of onto .    First, compute the dot product and the magnitude of :  Therefore, the scalar projection is The vector projection is    "
-},
-{
-  "id": "exercises-dot_product-1",
-  "level": "2",
-  "url": "sec-I-vector_algebra.html#exercises-dot_product-1",
-  "type": "Exercise",
-  "number": "1.2.3.2.1",
-  "title": "",
-  "body": "  Find the dot product of the following vectors:  and  and  and  and     "
-},
-{
-  "id": "exercises-dot_product-2",
-  "level": "2",
-  "url": "sec-I-vector_algebra.html#exercises-dot_product-2",
-  "type": "Exercise",
-  "number": "1.2.3.2.2",
-  "title": "",
-  "body": "     Find the angles at the vertices of a triangle at points , , and .    Find the angles at the vertices of a triangle at points , , and .      "
-},
-{
-  "id": "exercises-dot_product-3",
-  "level": "2",
-  "url": "sec-I-vector_algebra.html#exercises-dot_product-3",
-  "type": "Exercise",
-  "number": "1.2.3.2.3",
-  "title": "",
-  "body": "  Determine whether the given vectors are orthogonal, parallel, or neither.    and      and      and      and       "
-},
-{
-  "id": "exercises-dot_product-4",
-  "level": "2",
-  "url": "sec-I-vector_algebra.html#exercises-dot_product-4",
-  "type": "Exercise",
-  "number": "1.2.3.2.4",
-  "title": "",
-  "body": "  Find the scalar and vector projections of onto .   "
-},
-{
-  "id": "exercises-dot_product-5",
-  "level": "2",
-  "url": "sec-I-vector_algebra.html#exercises-dot_product-5",
-  "type": "Exercise",
-  "number": "1.2.3.2.5",
-  "title": "",
-  "body": "  Determine if the given triangle is right-angled.    , , and      , , and       "
-},
-{
-  "id": "exercises-dot_product-6",
-  "level": "2",
-  "url": "sec-I-vector_algebra.html#exercises-dot_product-6",
-  "type": "Exercise",
-  "number": "1.2.3.2.6",
-  "title": "",
-  "body": "  Find the angle between the given lines.    and      and       "
-},
-{
-  "id": "exercises-dot_product-7",
-  "level": "2",
-  "url": "sec-I-vector_algebra.html#exercises-dot_product-7",
-  "type": "Exercise",
-  "number": "1.2.3.2.7",
-  "title": "",
-  "body": "  Find the scalar and vector projections of onto .    and      and       "
 },
 {
   "id": "cor-parallel_vect",
@@ -664,7 +601,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "1.4",
   "title": "Quadratic Surfaces",
-  "body": " Quadratic Surfaces  A quadric surface is the three-dimensional counterpart to a two-dimensional conic section (such as ellipses, parabolas, and hyperbolas), defined as the graph of a second-degree polynomial equation in three variables: , , and .Their general equation takes the form: Just as linear equations describe flat planes, quadric surfaces create curved, symmetric geometric shapes such as spheres, ellipsoids, paraboloids, and hyperboloids.    Quadric surfaces can be classified into several types based on their standard equations, including:   Cylinders:     Spheres:    Ellipsoids:  Paraboloids: (elliptic) or (hyperbolic)  Hyperboloids: (one-sheet) or (two-sheet)    A parabolic cylinder is a quadric surface formed by translating a parabola along a straight line perpendicular to its plane (so one variable is missing from its equation).Standard EquationsCentered\/aligned along the coordinate axes with vertex at the origin:Opening along the -axis (generator parallel to the -axis): Opening along the -axis (generator parallel to the -axis): Opening along the -axis (generator parallel to the -axis):     "
+  "body": " Quadratic Surfaces  A quadric surface is the three-dimensional counterpart to a two-dimensional conic section (such as ellipses, parabolas, and hyperbolas), defined as the graph of a second-degree polynomial equation in three variables: , , and .Their general equation takes the form: Just as linear equations describe flat planes, quadric surfaces create curved, symmetric geometric shapes such as spheres, ellipsoids, paraboloids, and hyperboloids.    Quadric surfaces can be classified into several types based on their standard equations, including:   Cylinders:     Spheres:    Ellipsoids:  Paraboloids: (elliptic) or (hyperbolic)  Hyperboloids: (one-sheet) or (two-sheet)    A parabolic cylinder is a quadric surface formed by translating a parabola along a straight line perpendicular to its plane (so one variable is missing from its equation).Standard EquationsCentered\/aligned along the coordinate axes with vertex at the origin:Opening along the -axis (generator parallel to the -axis): Opening along the -axis (generator parallel to the -axis): Opening along the -axis (generator parallel to the -axis):   "
 },
 {
   "id": "sec-I-quadratic_surfaces-5",
@@ -682,7 +619,7 @@ var ptx_lunr_docs = [
   "type": "Exercises",
   "number": "1.5",
   "title": "Exercise I",
-  "body": "  Exercise I     Coordinate system and Vector Algebra         Find an equation of the sphere that passes through the point and has center     Find the curve in which this sphere intersects the yz-plane.    Find the center and radius of the sphere          Find two unit vectors that are orthogonal to both and .      Find the angle between two diagonals of a cube.      Given the points , , , and , find the volume of the parallelepiped with adjacent edges , , and .      Find a vector perpendicular to the plane through the points , , and . Find the area of the triangle .      Find parametric equations for the line   through the point and parallel to the vector .    through the point and .    through the point and perpendicular to the plane .         Find the distance from the origin to the line       Determine whether the lines given by the symmetric equations and are parallel, skew, or intersecting. If they intersect, find the point of intersection.      Show that the planes and are neither parallel nor perpendicular.      Find the distance between the planes and .        Equation of Lines and Planes     Find the distance between the skew lines and .    Find the distance between a point to the line .    Find the distance between the point and the plane .    Find the equation of the line through the point and parallel to the vector .    Find the parametric equation of the line through the point  and parallel to the vector .    and parallel to the vector .     and parallel to the line .       Find parametric equations and symmetric equations for the line.   through the origin and the point .    through the points and perpendicular to both and .    through the point and parallel to the line .       Find parametric equations for the line of intersection of the planes and .    Is the line through the points and parallel to the line through the points and ?    Is the line through the points and perpendicular to the line through the points and ?    Find parametric equations for the line segment from to .    Find an equation of the plane through the points , , and .    Find the point of intersection of the line and the plane .    Where does the line through the points and intersect the plane ?    Find the cosine of the angle between the planes and .    Determine whether the planes are parallel, perpendicular, or neither.    and      and      and        Find an equation for the plane consisting of all points that are equidistant from the points and .    Show that the distance between the parallel planes and is .   Find a point on the first plane and use the distance formula to find its distance from the second plane. For example, you can choose a point on the first plane such that . Then use the distance formula to find the distance from this point to the second plane.     "
+  "body": "  Exercise I     Coordinate system and Vector Algebra      Solve the following questions:   Find an equation of the sphere that passes through the point and has center     Find the curve in which this sphere intersects the yz-plane.    Find the center and radius of the sphere          Find two unit vectors that are orthogonal to both and .      Find the angle between two diagonals of a cube.      Given the points , , , and , find the volume of the parallelepiped with adjacent edges , , and .      Find a vector perpendicular to the plane through the points , , and . Find the area of the triangle .      Find parametric equations for the line   through the point and parallel to the vector .    through the point and .    through the point and perpendicular to the plane .         Find the distance from the origin to the line       Determine whether the lines given by the symmetric equations and are parallel, skew, or intersecting. If they intersect, find the point of intersection.      Show that the planes and are neither parallel nor perpendicular.      Find the distance between the planes and .      Find the dot product of the following vectors:  and  and  and  and        Solve the following problems:   Find the angles at the vertices of a triangle at points , , and .    Find the angles at the vertices of a triangle at points , , and .         Determine whether the given vectors are orthogonal, parallel, or neither.    and      and      and      and          Find the scalar and vector projections of onto .      Determine if the given triangle is right-angled.    , , and      , , and          Find the angle between the given lines.    and      and          Find the scalar and vector projections of onto .    and      and            Equation of Lines and Planes     Find the distance between the skew lines and .    Find the distance between a point to the line .    Find the distance between the point and the plane .    Find the equation of the line through the point and parallel to the vector .    Find the parametric equation of the line through the point  and parallel to the vector .    and parallel to the vector .     and parallel to the line .       Find parametric equations and symmetric equations for the line.   through the origin and the point .    through the points and perpendicular to both and .    through the point and parallel to the line .       Find parametric equations for the line of intersection of the planes and .    Is the line through the points and parallel to the line through the points and ?    Is the line through the points and perpendicular to the line through the points and ?    Find parametric equations for the line segment from to .    Find an equation of the plane through the points , , and .    Find the point of intersection of the line and the plane .    Where does the line through the points and intersect the plane ?    Find the cosine of the angle between the planes and .    Determine whether the planes are parallel, perpendicular, or neither.    and      and      and        Find an equation for the plane consisting of all points that are equidistant from the points and .    Show that the distance between the parallel planes and is .   Find a point on the first plane and use the distance formula to find its distance from the second plane. For example, you can choose a point on the first plane such that . Then use the distance formula to find the distance from this point to the second plane.     "
 },
 {
   "id": "ex_first-2-2",
@@ -691,7 +628,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "1.5.1",
   "title": "",
-  "body": "     Find an equation of the sphere that passes through the point and has center     Find the curve in which this sphere intersects the yz-plane.    Find the center and radius of the sphere       "
+  "body": "  Solve the following questions:   Find an equation of the sphere that passes through the point and has center     Find the curve in which this sphere intersects the yz-plane.    Find the center and radius of the sphere       "
 },
 {
   "id": "ex_first-2-3",
@@ -775,11 +712,74 @@ var ptx_lunr_docs = [
   "body": "  Find the distance between the planes and .   "
 },
 {
+  "id": "ex_first-2-12",
+  "level": "2",
+  "url": "ex_first.html#ex_first-2-12",
+  "type": "Exercise",
+  "number": "1.5.11",
+  "title": "",
+  "body": "  Find the dot product of the following vectors:  and  and  and  and     "
+},
+{
+  "id": "ex_first-2-13",
+  "level": "2",
+  "url": "ex_first.html#ex_first-2-13",
+  "type": "Exercise",
+  "number": "1.5.12",
+  "title": "",
+  "body": "  Solve the following problems:   Find the angles at the vertices of a triangle at points , , and .    Find the angles at the vertices of a triangle at points , , and .      "
+},
+{
+  "id": "ex_first-2-14",
+  "level": "2",
+  "url": "ex_first.html#ex_first-2-14",
+  "type": "Exercise",
+  "number": "1.5.13",
+  "title": "",
+  "body": "  Determine whether the given vectors are orthogonal, parallel, or neither.    and      and      and      and       "
+},
+{
+  "id": "ex_first-2-15",
+  "level": "2",
+  "url": "ex_first.html#ex_first-2-15",
+  "type": "Exercise",
+  "number": "1.5.14",
+  "title": "",
+  "body": "  Find the scalar and vector projections of onto .   "
+},
+{
+  "id": "ex_first-2-16",
+  "level": "2",
+  "url": "ex_first.html#ex_first-2-16",
+  "type": "Exercise",
+  "number": "1.5.15",
+  "title": "",
+  "body": "  Determine if the given triangle is right-angled.    , , and      , , and       "
+},
+{
+  "id": "ex_first-2-17",
+  "level": "2",
+  "url": "ex_first.html#ex_first-2-17",
+  "type": "Exercise",
+  "number": "1.5.16",
+  "title": "",
+  "body": "  Find the angle between the given lines.    and      and       "
+},
+{
+  "id": "ex_first-2-18",
+  "level": "2",
+  "url": "ex_first.html#ex_first-2-18",
+  "type": "Exercise",
+  "number": "1.5.17",
+  "title": "",
+  "body": "  Find the scalar and vector projections of onto .    and      and       "
+},
+{
   "id": "ex_first-3-2",
   "level": "2",
   "url": "ex_first.html#ex_first-3-2",
   "type": "Exercise",
-  "number": "1.5.11",
+  "number": "1.5.18",
   "title": "",
   "body": " Find the distance between the skew lines and .  "
 },
@@ -788,7 +788,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-3",
   "type": "Exercise",
-  "number": "1.5.12",
+  "number": "1.5.19",
   "title": "",
   "body": " Find the distance between a point to the line .  "
 },
@@ -797,7 +797,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-4",
   "type": "Exercise",
-  "number": "1.5.13",
+  "number": "1.5.20",
   "title": "",
   "body": " Find the distance between the point and the plane .  "
 },
@@ -806,7 +806,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-5",
   "type": "Exercise",
-  "number": "1.5.14",
+  "number": "1.5.21",
   "title": "",
   "body": " Find the equation of the line through the point and parallel to the vector .  "
 },
@@ -815,7 +815,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-6",
   "type": "Exercise",
-  "number": "1.5.15",
+  "number": "1.5.22",
   "title": "",
   "body": " Find the parametric equation of the line through the point  and parallel to the vector .    and parallel to the vector .     and parallel to the line .     "
 },
@@ -824,7 +824,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-7",
   "type": "Exercise",
-  "number": "1.5.16",
+  "number": "1.5.23",
   "title": "",
   "body": " Find parametric equations and symmetric equations for the line.   through the origin and the point .    through the points and perpendicular to both and .    through the point and parallel to the line .     "
 },
@@ -833,7 +833,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-8",
   "type": "Exercise",
-  "number": "1.5.17",
+  "number": "1.5.24",
   "title": "",
   "body": " Find parametric equations for the line of intersection of the planes and .  "
 },
@@ -842,7 +842,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-9",
   "type": "Exercise",
-  "number": "1.5.18",
+  "number": "1.5.25",
   "title": "",
   "body": " Is the line through the points and parallel to the line through the points and ?  "
 },
@@ -851,7 +851,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-10",
   "type": "Exercise",
-  "number": "1.5.19",
+  "number": "1.5.26",
   "title": "",
   "body": " Is the line through the points and perpendicular to the line through the points and ?  "
 },
@@ -860,7 +860,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-11",
   "type": "Exercise",
-  "number": "1.5.20",
+  "number": "1.5.27",
   "title": "",
   "body": " Find parametric equations for the line segment from to .  "
 },
@@ -869,7 +869,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-12",
   "type": "Exercise",
-  "number": "1.5.21",
+  "number": "1.5.28",
   "title": "",
   "body": " Find an equation of the plane through the points , , and .  "
 },
@@ -878,7 +878,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-13",
   "type": "Exercise",
-  "number": "1.5.22",
+  "number": "1.5.29",
   "title": "",
   "body": " Find the point of intersection of the line and the plane .  "
 },
@@ -887,7 +887,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-14",
   "type": "Exercise",
-  "number": "1.5.23",
+  "number": "1.5.30",
   "title": "",
   "body": " Where does the line through the points and intersect the plane ?  "
 },
@@ -896,7 +896,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-15",
   "type": "Exercise",
-  "number": "1.5.24",
+  "number": "1.5.31",
   "title": "",
   "body": " Find the cosine of the angle between the planes and .  "
 },
@@ -905,7 +905,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-16",
   "type": "Exercise",
-  "number": "1.5.25",
+  "number": "1.5.32",
   "title": "",
   "body": " Determine whether the planes are parallel, perpendicular, or neither.    and      and      and      "
 },
@@ -914,7 +914,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-17",
   "type": "Exercise",
-  "number": "1.5.26",
+  "number": "1.5.33",
   "title": "",
   "body": " Find an equation for the plane consisting of all points that are equidistant from the points and .  "
 },
@@ -923,7 +923,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "ex_first.html#ex_first-3-18",
   "type": "Exercise",
-  "number": "1.5.27",
+  "number": "1.5.34",
   "title": "",
   "body": " Show that the distance between the parallel planes and is .   Find a point on the first plane and use the distance formula to find its distance from the second plane. For example, you can choose a point on the first plane such that . Then use the distance formula to find the distance from this point to the second plane.   "
 },
@@ -933,8 +933,8 @@ var ptx_lunr_docs = [
   "url": "sec-deriv-integ.html",
   "type": "Section",
   "number": "2.1",
-  "title": "Vector Calculus",
-  "body": " Vector Calculus   In this section, we will explore the derivatives and integrals of vector functions. Derivatives and integrals of vector functions are important concepts in vector calculus and have many applications in physics, particularly in mechanics, electromagnetism, and fluid dynamics.  A vector function is a function whose output is a vector rather than a scalar.  For example, a vector that depends on a parameter can be written as where:    is the x-component.     is the y-component.     is the z-component.     are unit vectors along the coordinate axes.   Example:  Consider This represents a vector whose components change with time.    Derivatives of Vector Functions  The derivative of a vector function is defined similar to real-valued functions: If then   As with real-valued functions, the derivative of a vector function gives us the rate of change of the vector with respect to the parameter . As , the difference quotient approaches the derivative, which is a vector that points in the direction of the instantaneous rate of change of at time . For this reason, the vector is tangent to the curve described by at the point P( , , ). The unit tangent vector is defined as the normalized derivative of : The unit tangent vector points in the direction of the curve at point P and has a magnitude of 1.    If is a vector function, then its derivative is given by: where , , and are the derivatives of the component functions of .      Let . Then the derivative of is: This means that at any point , the rate of change of the vector function is given by the vector .      Let . Then the derivative of is: This means that at any point , the rate of change of the vector function is given by the vector .      Find the unit tangent vector for the vector function .    First, we find the derivative of : Next, we find the magnitude of : Finally, we can find the unit tangent vector :       For the curve defined by , find the unit tangent vector .    First, we find the derivative of : Next, we find the magnitude of : Finally, we can find the unit tangent vector :       Show that if (a constant vector), then is orthogonal to for all .    If , then (the zero vector). The dot product of and is: Since the dot product is zero, it follows that is orthogonal to for all .      Find the derivative of the vector function .    The derivative of is given by:       Find the derivative of the vector function .    The derivative of is given by:  where is a constant vector of integration.      Find the unit tangent vector at the point with the given value of the parameter .   For at .    For at .          First, we find the derivative of : Next, we evaluate : Now, we find the magnitude of : Finally, we can find the unit tangent vector :     Next, we find the derivative of : Next, we evaluate : Now, we find the magnitude of : Finally, we can find the unit tangent vector :          Find parametric equations for the tangent line to the curve with the given parametric equations at the specified point.   For , , and at .     , , at .          First, we find the derivative of the vector function : Next, we evaluate : The point on the curve at is: Therefore, the parametric equations for the tangent line are:     First, we find the derivative of the vector function : Next, we need to find the value of that corresponds to the point . We can solve for using the first two equations: Now we evaluate : The point on the curve at is:          At what point do the curves and intersect? Find the angle between the curves at the point of intersection.    To find the intersection point, we set : This gives us the system of equations:     From the second equation, we have . Substituting this into the first equation gives us , which has solutions or . Substituting into the third equation gives us , which is true. Substituting into the third equation gives us , which is false. Therefore, the curves intersect at and . The intersection point is .  To find the angle between the curves at the point of intersection, we need to find the tangent vectors of the curves at and :    Compute the angle using the dot product:         Integration of Vector Functions  The integral of a vector function is defined similarly to the integral of a real-valued function. If is a vector function, then its integral is given by: where is the antiderivative of and is a constant vector of integration. The integral represents the accumulation of the vector function over the interval of integration, and it can be used to find the position vector of a particle given its velocity vector, or to compute the area under a curve in three-dimensional space.  The definite integral of a vector function from to is given by:  where is the antiderivative of . This represents the net change in the vector function over the interval .    Find the integral of the vector function .    The integral of is given by: where is a constant vector of integration.      Compute the definite integral of the vector function from to .    The definite integral is given by: This represents the net change in the vector function over the interval .      Find the integral of the vector function . If , find .    The integral of is given by: where is a constant vector of integration.  To find , we use the initial condition : This gives us . Therefore, the vector function is:       Evaluate the definite integral of the vector function from to .    The definite integral is given by: This represents the net change in the vector function over the interval .      Find the integral of the vector function . If , find .    The integral of is given by: where is a constant vector of integration.  To find , we use the initial condition : This gives us . Therefore, the vector function is:       Evaluate the definite integral of the vector function from to .    The definite integral is given by: This represents the net change in the vector function over the interval .      Find . If and .    The integral of is given by: where is a constant vector of integration.  To find , we use the initial condition : This gives us . Therefore, the vector function is:       If and , find .    The derivative of the dot product is given by:   First, we find the derivatives:    Then, we compute the dot products:      Adding these together:        "
+  "title": "Derivatives &amp; Integration",
+  "body": " Derivatives & Integration   Vector functions have many applications in physics, particularly in mechanics, electromagnetism, and fluid dynamics.  A vector function is a function whose output is a vector rather than a scalar.  For example, a vector that depends on a parameter can be written as where:    is the x-component.     is the y-component.     is the z-component.     are unit vectors along the coordinate axes.   Example:  Consider This represents a vector whose components change with time.    Derivatives of Vector Functions  The derivative of a vector function is defined similar to real-valued functions: If then   As with real-valued functions, the derivative of a vector function gives us the rate of change of the vector with respect to the parameter . As , the difference quotient approaches the derivative, which is a vector that points in the direction of the instantaneous rate of change of at time . For this reason, the vector is tangent to the curve described by at the point P( , , ). The unit tangent vector is defined as the normalized derivative of : The unit tangent vector points in the direction of the curve at point P and has a magnitude of 1.    If is a vector function, then its derivative is given by: where , , and are the derivatives of the component functions of .    Let . Then the derivative of is: This means that at any point , the rate of change of the vector function is given by the vector .  Let . Then the derivative of is: This means that at any point , the rate of change of the vector function is given by the vector .    Find the unit tangent vector for the vector function .    First, we find the derivative of : Next, we find the magnitude of : Finally, we can find the unit tangent vector :       For the curve defined by , find the unit tangent vector .    First, we find the derivative of : Next, we find the magnitude of : Finally, we can find the unit tangent vector :       Show that if (a constant vector), then is orthogonal to for all .    If , then (the zero vector). The dot product of and is: Since the dot product is zero, it follows that is orthogonal to for all .      Find the derivative of the vector function .    The derivative of is given by:       Find the derivative and integration of the vector function .    The derivative of is given by: where is a constant vector of integration.      Find the unit tangent vector at the point with the given value of the parameter .   For at .    For at .          First, we find the derivative of : Next, we evaluate : Now, we find the magnitude of : Finally, we can find the unit tangent vector :     Next, we find the derivative of : Next, we evaluate : Now, we find the magnitude of : Finally, we can find the unit tangent vector :          Find parametric equations for the tangent line to the curve with the given parametric equations at the specified point.   For , , and at .     , , at .          First, we find the derivative of the vector function : Next, we evaluate : The point on the curve at is: Therefore, the parametric equations for the tangent line are:     First, we find the derivative of the vector function : Next, we need to find the value of that corresponds to the point . We can solve for using the first two equations: Now we evaluate : The point on the curve at is:          At what point do the curves and intersect? Find the angle between the curves at the point of intersection.    To find the intersection point, we set : This gives us the system of equations:     From the second equation, we have . Substituting this into the first equation gives us , which has solutions or . Substituting into the third equation gives us , which is true. Substituting into the third equation gives us , which is false. Therefore, the curves intersect at and . The intersection point is .  To find the angle between the curves at the point of intersection, we need to find the tangent vectors of the curves at and :    Compute the angle using the dot product:         Integration of Vector Functions  The integral of a vector function is defined similarly to the integral of a real-valued function. If is a vector function, then its integral is given by: where is the antiderivative of and is a constant vector of integration. The integral represents the accumulation of the vector function over the interval of integration, and it can be used to find the position vector of a particle given its velocity vector, or to compute the area under a curve in three-dimensional space.  The definite integral of a vector function from to is given by:  where is the antiderivative of . This represents the net change in the vector function over the interval .    Find the integral of the vector function .    The integral of is given by: where is a constant vector of integration.      Compute the definite integral of the vector function from to .    The definite integral is given by: This represents the net change in the vector function over the interval .      Find the integral of the vector function . If , find .    The integral of is given by: where is a constant vector of integration.  To find , we use the initial condition : This gives us . Therefore, the vector function is:       Evaluate the definite integral of the vector function from to .    The definite integral is given by: This represents the net change in the vector function over the interval .      Find the integral of the vector function . If , find .    The integral of is given by: where is a constant vector of integration.  To find , we use the initial condition : This gives us . Therefore, the vector function is:       Evaluate the definite integral of the vector function from to .    The definite integral is given by: This represents the net change in the vector function over the interval .      Find . If and .    The integral of is given by: where is a constant vector of integration.  To find , we use the initial condition : This gives us . Therefore, the vector function is:       If and , find .    The derivative of the dot product is given by:   First, we find the derivatives:    Then, we compute the dot products:      Adding these together:        "
 },
 {
   "id": "sec-deriv-integ-2-2",
@@ -955,29 +955,11 @@ var ptx_lunr_docs = [
   "body": "  If is a vector function, then its derivative is given by: where , , and are the derivatives of the component functions of .   "
 },
 {
-  "id": "subsec-deriv-5",
-  "level": "2",
-  "url": "sec-deriv-integ.html#subsec-deriv-5",
-  "type": "Example",
-  "number": "2.1.2",
-  "title": "",
-  "body": "  Let . Then the derivative of is: This means that at any point , the rate of change of the vector function is given by the vector .   "
-},
-{
-  "id": "subsec-deriv-6",
-  "level": "2",
-  "url": "sec-deriv-integ.html#subsec-deriv-6",
-  "type": "Example",
-  "number": "2.1.3",
-  "title": "",
-  "body": "  Let . Then the derivative of is: This means that at any point , the rate of change of the vector function is given by the vector .   "
-},
-{
   "id": "subsec-deriv-7",
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-deriv-7",
   "type": "Example",
-  "number": "2.1.4",
+  "number": "2.1.2",
   "title": "",
   "body": "  Find the unit tangent vector for the vector function .    First, we find the derivative of : Next, we find the magnitude of : Finally, we can find the unit tangent vector :    "
 },
@@ -986,7 +968,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-deriv-8",
   "type": "Example",
-  "number": "2.1.5",
+  "number": "2.1.3",
   "title": "",
   "body": "  For the curve defined by , find the unit tangent vector .    First, we find the derivative of : Next, we find the magnitude of : Finally, we can find the unit tangent vector :    "
 },
@@ -995,7 +977,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-deriv-9",
   "type": "Example",
-  "number": "2.1.6",
+  "number": "2.1.4",
   "title": "",
   "body": "  Show that if (a constant vector), then is orthogonal to for all .    If , then (the zero vector). The dot product of and is: Since the dot product is zero, it follows that is orthogonal to for all .   "
 },
@@ -1004,7 +986,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-deriv-10",
   "type": "Example",
-  "number": "2.1.7",
+  "number": "2.1.5",
   "title": "",
   "body": "  Find the derivative of the vector function .    The derivative of is given by:    "
 },
@@ -1013,16 +995,16 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-deriv-11",
   "type": "Example",
-  "number": "2.1.8",
+  "number": "2.1.6",
   "title": "",
-  "body": "  Find the derivative of the vector function .    The derivative of is given by:  where is a constant vector of integration.   "
+  "body": "  Find the derivative and integration of the vector function .    The derivative of is given by: where is a constant vector of integration.   "
 },
 {
   "id": "subsec-deriv-12",
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-deriv-12",
   "type": "Example",
-  "number": "2.1.9",
+  "number": "2.1.7",
   "title": "",
   "body": "  Find the unit tangent vector at the point with the given value of the parameter .   For at .    For at .          First, we find the derivative of : Next, we evaluate : Now, we find the magnitude of : Finally, we can find the unit tangent vector :     Next, we find the derivative of : Next, we evaluate : Now, we find the magnitude of : Finally, we can find the unit tangent vector :       "
 },
@@ -1031,7 +1013,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-deriv-13",
   "type": "Example",
-  "number": "2.1.10",
+  "number": "2.1.8",
   "title": "",
   "body": "  Find parametric equations for the tangent line to the curve with the given parametric equations at the specified point.   For , , and at .     , , at .          First, we find the derivative of the vector function : Next, we evaluate : The point on the curve at is: Therefore, the parametric equations for the tangent line are:     First, we find the derivative of the vector function : Next, we need to find the value of that corresponds to the point . We can solve for using the first two equations: Now we evaluate : The point on the curve at is:       "
 },
@@ -1040,7 +1022,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-deriv-14",
   "type": "Example",
-  "number": "2.1.11",
+  "number": "2.1.9",
   "title": "",
   "body": "  At what point do the curves and intersect? Find the angle between the curves at the point of intersection.    To find the intersection point, we set : This gives us the system of equations:     From the second equation, we have . Substituting this into the first equation gives us , which has solutions or . Substituting into the third equation gives us , which is true. Substituting into the third equation gives us , which is false. Therefore, the curves intersect at and . The intersection point is .  To find the angle between the curves at the point of intersection, we need to find the tangent vectors of the curves at and :    Compute the angle using the dot product:      "
 },
@@ -1049,7 +1031,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-integ-4",
   "type": "Example",
-  "number": "2.1.12",
+  "number": "2.1.10",
   "title": "",
   "body": "  Find the integral of the vector function .    The integral of is given by: where is a constant vector of integration.   "
 },
@@ -1058,7 +1040,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-integ-5",
   "type": "Example",
-  "number": "2.1.13",
+  "number": "2.1.11",
   "title": "",
   "body": "  Compute the definite integral of the vector function from to .    The definite integral is given by: This represents the net change in the vector function over the interval .   "
 },
@@ -1067,7 +1049,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-integ-6",
   "type": "Example",
-  "number": "2.1.14",
+  "number": "2.1.12",
   "title": "",
   "body": "  Find the integral of the vector function . If , find .    The integral of is given by: where is a constant vector of integration.  To find , we use the initial condition : This gives us . Therefore, the vector function is:    "
 },
@@ -1076,7 +1058,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-integ-7",
   "type": "Example",
-  "number": "2.1.15",
+  "number": "2.1.13",
   "title": "",
   "body": "  Evaluate the definite integral of the vector function from to .    The definite integral is given by: This represents the net change in the vector function over the interval .   "
 },
@@ -1085,7 +1067,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-integ-8",
   "type": "Example",
-  "number": "2.1.16",
+  "number": "2.1.14",
   "title": "",
   "body": "  Find the integral of the vector function . If , find .    The integral of is given by: where is a constant vector of integration.  To find , we use the initial condition : This gives us . Therefore, the vector function is:    "
 },
@@ -1094,7 +1076,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-integ-9",
   "type": "Example",
-  "number": "2.1.17",
+  "number": "2.1.15",
   "title": "",
   "body": "  Evaluate the definite integral of the vector function from to .    The definite integral is given by: This represents the net change in the vector function over the interval .   "
 },
@@ -1103,7 +1085,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-integ-10",
   "type": "Example",
-  "number": "2.1.18",
+  "number": "2.1.16",
   "title": "",
   "body": "  Find . If and .    The integral of is given by: where is a constant vector of integration.  To find , we use the initial condition : This gives us . Therefore, the vector function is:    "
 },
@@ -1112,7 +1094,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-deriv-integ.html#subsec-integ-11",
   "type": "Example",
-  "number": "2.1.19",
+  "number": "2.1.17",
   "title": "",
   "body": "  If and , find .    The derivative of the dot product is given by:   First, we find the derivatives:    Then, we compute the dot products:      Adding these together:      "
 },
@@ -1123,7 +1105,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "2.2",
   "title": "Arc Length and Curvature",
-  "body": " Arc Length and Curvature    In this section, we will explore the concept of arc length and curvature for curves in three-dimensional space.  The arc length of a curve defined by a vector function from to is given by the integral:   The curvature of a curve at a point is a measure of how quickly the curve is changing direction at that point. It can be calculated using the formula: where is the unit tangent vector and is the arc length parameter.  It is easier to compute the curvature using the formula: or, when the curve is given in parametric form.    Find the curvature of the curve defined by at the point where .    First, we compute the first and second derivatives of :  Next, we evaluate these derivatives at :  Now, we compute the cross product :  The magnitude of this cross product is: The magnitude of is: Finally, we can compute the curvature at :       Find the curvature of the curve defined by at the point where .    First, we compute the first and second derivatives of :  Next, we evaluate these derivatives at :  Now, we compute the cross product :  The magnitude of this cross product is: The magnitude of is: Finally, we can compute the curvature at :       Find the curvature of the parabola at the points , , and .    The parabola can be represented parametrically as . The first derivative is and the second derivative is . The curvature formula for a plane curve is given by: Substituting the derivatives, we have: Now we can evaluate the curvature at the specified points:  At , :   At , :   At , :      or, by substituting these into the planar curvature formula gives: Curvature is highest at the vertex ( ) and decreases toward as increases.      The Normal and Binormal Vectors   At a given point on a curve, the unit tangent vector points in the direction of the curve's motion. The unit normal vector is perpendicular to and points towards the center of curvature. The binormal vector is defined as the cross product of and , and it is perpendicular to both. The Unit Normal Vector is defined as: The Binormal Vector is defined as:     Find the unit normal and binormal vectors for the circular helix at the point where .    First, we compute the first derivative of : Next, we evaluate this derivative at : The magnitude of this vector is: The unit tangent vector is: Next, we compute the second derivative of : Evaluating at gives: Now we compute the derivative of the unit tangent vector: Evaluating at gives:   Therefore the unit normal vector is: and the binormal vector is:       Find the length of the curve.    for      for           The length of the curve is given by the integral: First, we compute the first derivative of : Next, we compute the magnitude of this derivative:  Therefore, the length of the curve is:     The length of the curve is given by the integral: First, we compute the first derivative of : Next, we compute the magnitude of this derivative:  Therefore, the length of the curve is:          Find the curvature of the curve defined by at the point where .    First, we compute the first and second derivatives of :  Next, we evaluate these derivatives at :  Now, we compute the cross product :  The magnitude of this cross product is: The magnitude of is: Finally, we can compute the curvature at :       Find the unit tangent and unit normal vectors and .    for      for      for           The unit tangent vector is given by: First, we compute the first derivative of : Next, we compute the magnitude of this derivative:  Therefore, the unit tangent vector is:     The unit tangent vector is given by: First, we compute the first derivative of : Next, we compute the magnitude of this derivative:  Therefore, the unit tangent vector is:          Find the curvature of at the point .    Find the curvature of at the point .   "
+  "body": " Arc Length and Curvature    In this section, we will explore the concept of arc length and curvature for curves in three-dimensional space.  The arc length of a curve defined by a vector function from to is given by the integral:   The curvature of a curve at a point is a measure of how quickly the curve is changing direction at that point. It can be calculated using the formula: where is the unit tangent vector and is the arc length parameter.  It is easier to compute the curvature using the formula: or, when the curve is given in parametric form.    Find the curvature of the curve defined by at the point where .    First, we compute the first and second derivatives of :  Next, we evaluate these derivatives at :  Now, we compute the cross product :  The magnitude of this cross product is: The magnitude of is: Finally, we can compute the curvature at :       Find the curvature of the curve defined by at the point where .    First, we compute the first and second derivatives of :  Next, we evaluate these derivatives at :  Now, we compute the cross product :  The magnitude of this cross product is: The magnitude of is: Finally, we can compute the curvature at :       Find the curvature of the parabola at the points , , and .    The parabola can be represented parametrically as . The first derivative is and the second derivative is . The curvature formula for a plane curve is given by: Substituting the derivatives, we have: Now we can evaluate the curvature at the specified points:  At , :   At , :   At , :      or, by substituting these into the planar curvature formula gives: Curvature is highest at the vertex ( ) and decreases toward as increases.      The Normal and Binormal Vectors   At a given point on a curve, the unit tangent vector points in the direction of the curve's motion. The unit normal vector is perpendicular to and points towards the center of curvature. The binormal vector is defined as the cross product of and , and it is perpendicular to both. The Unit Normal Vector is defined as: The Binormal Vector is defined as:     Find the unit normal and binormal vectors for the circular helix at the point where .    First, we compute the first derivative of : Next, we evaluate this derivative at : The magnitude of this vector is: The unit tangent vector is: Next, we compute the second derivative of : Evaluating at gives: Now we compute the derivative of the unit tangent vector: Evaluating at gives:   Therefore the unit normal vector is: and the binormal vector is:       Find the length of the curve.    for      for           The length of the curve is given by the integral: First, we compute the first derivative of : Next, we compute the magnitude of this derivative:  Therefore, the length of the curve is:     The length of the curve is given by the integral: First, we compute the first derivative of : Next, we compute the magnitude of this derivative:  Therefore, the length of the curve is:          Find the curvature of the curve defined by at the point where .    First, we compute the first and second derivatives of :  Next, we evaluate these derivatives at :  Now, we compute the cross product :  The magnitude of this cross product is: The magnitude of is: Finally, we can compute the curvature at :       Find the unit tangent and unit normal vectors and .    for      for      for           The unit tangent vector is given by: First, we compute the first derivative of : Next, we compute the magnitude of this derivative:  Therefore, the unit tangent vector is:     The unit tangent vector is given by: First, we compute the first derivative of : Next, we compute the magnitude of this derivative:  Therefore, the unit tangent vector is:         "
 },
 {
   "id": "sec-II-arc-2-6",
@@ -1196,24 +1178,6 @@ var ptx_lunr_docs = [
   "number": "2.2.7",
   "title": "",
   "body": "  Find the unit tangent and unit normal vectors and .    for      for      for           The unit tangent vector is given by: First, we compute the first derivative of : Next, we compute the magnitude of this derivative:  Therefore, the unit tangent vector is:     The unit tangent vector is given by: First, we compute the first derivative of : Next, we compute the magnitude of this derivative:  Therefore, the unit tangent vector is:       "
-},
-{
-  "id": "sec-II-arc-4",
-  "level": "2",
-  "url": "sec-II-arc.html#sec-II-arc-4",
-  "type": "Checkpoint",
-  "number": "2.2.8",
-  "title": "",
-  "body": " Find the curvature of at the point .  "
-},
-{
-  "id": "sec-II-arc-5",
-  "level": "2",
-  "url": "sec-II-arc.html#sec-II-arc-5",
-  "type": "Checkpoint",
-  "number": "2.2.9",
-  "title": "",
-  "body": " Find the curvature of at the point .  "
 },
 {
   "id": "sec-motion",
@@ -1294,7 +1258,7 @@ var ptx_lunr_docs = [
   "type": "Exercises",
   "number": "2.4",
   "title": "Exercise II",
-  "body": "  Exercise II     Differentian and Integration of Vector Functions      Differentiate the following vector functions with respect to :                       Find the first and second derivatives of:       If and find:                  Differentiation of a dot product  Given and calculate:       Differentiation of a cross product  If and find:       Unit vector differentiation  Show that: Also verify that the magnitude of the resulting vector is unity.      Evaluate the following integrals:                       Evaluate:       A particle has velocity: If its initial position is: find its position vector at any time .      The acceleration of a particle is given by: If its initial velocity is: and initial position is: find:  (a) Velocity vector.  (b) Position vector.     The position vector of a particle is: Find:  (a) Velocity vector.  (b) Acceleration vector.  (c) Speed at .  (d) Magnitude of acceleration at .    A curve is represented by: Find the unit tangent vector to the curve.    For the position vector: Determine whether the velocity and acceleration vectors are perpendicular at .    Given: Find:  (a) Velocity vector.  (b) Acceleration vector.  (c) Show that acceleration is proportional to the position vector.  (d) Show that the speed is constant.       Tangent, Normal, and Arc Length     Find the tangent vector to the curve: at .    ind the unit tangent vector to the curve: at any point on the curve.    Find the equation of the tangent line to the curve: at .    Find the acceleration vector and the principal normal direction for: at .    Find the unit normal vector for: at .    Given: find:  (a) Velocity vector.  (b) Unit tangent vector.  (c) Principal unit normal vector.  at .    Find parametric equations for the line of intersection of the planes and .    Show that the unit tangent vector and unit normal vector are perpendicular for the curve:     Find the arc length of: from to .    Calculate the arc length of: from to .    Find the arc length of: from to .    Calculate the arc length of: from to .    For the curve: find:  1. Velocity vector.  2. Unit tangent vector.  3. Acceleration vector.  4. Unit principal normal vector.  5. Tangent and principal normal lines at .    A particle moves along the curve: Determine:  (a) The speed.  (b) The unit tangent vector.  (c) The unit principal normal vector.  (d) The curvature of the curve.  (e) The arc length for one complete revolution.    "
+  "body": "  Exercise II     Differentian and Integration of Vector Functions      Differentiate the following vector functions with respect to :                       Find the first and second derivatives of:       If and find:                  Differentiation of a dot product  Given and calculate:       Differentiation of a cross product  If and find:       Unit vector differentiation  Show that: Also verify that the magnitude of the resulting vector is unity.      Evaluate the following integrals:                       Evaluate:       A particle has velocity: If its initial position is: find its position vector at any time .      The acceleration of a particle is given by: If its initial velocity is: and initial position is: find:  (a) Velocity vector.  (b) Position vector.     The position vector of a particle is: Find:  (a) Velocity vector.  (b) Acceleration vector.  (c) Speed at .  (d) Magnitude of acceleration at .    A curve is represented by: Find the unit tangent vector to the curve.    For the position vector: Determine whether the velocity and acceleration vectors are perpendicular at .    Given: Find:  (a) Velocity vector.  (b) Acceleration vector.  (c) Show that acceleration is proportional to the position vector.  (d) Show that the speed is constant.       Tangent, Normal, and Arc Length     Find the curvature of at the point .    Find the curvature of at the point .    Find the tangent vector to the curve: at .    ind the unit tangent vector to the curve: at any point on the curve.    Find the equation of the tangent line to the curve: at .    Find the acceleration vector and the principal normal direction for: at .    Find the unit normal vector for: at .    Given: find:  (a) Velocity vector.  (b) Unit tangent vector.  (c) Principal unit normal vector.  at .    Find parametric equations for the line of intersection of the planes and .    Show that the unit tangent vector and unit normal vector are perpendicular for the curve:     Find the arc length of: from to .    Calculate the arc length of: from to .    Find the arc length of: from to .    Calculate the arc length of: from to .    For the curve: find:  1. Velocity vector.  2. Unit tangent vector.  3. Acceleration vector.  4. Unit principal normal vector.  5. Tangent and principal normal lines at .    A particle moves along the curve: Determine:  (a) The speed.  (b) The unit tangent vector.  (c) The unit principal normal vector.  (d) The curvature of the curve.  (e) The arc length for one complete revolution.    "
 },
 {
   "id": "ex_second-2-2",
@@ -1429,7 +1393,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "2.4.15",
   "title": "",
-  "body": " Find the tangent vector to the curve: at .  "
+  "body": " Find the curvature of at the point .  "
 },
 {
   "id": "ex_second-3-3",
@@ -1438,7 +1402,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "2.4.16",
   "title": "",
-  "body": " ind the unit tangent vector to the curve: at any point on the curve.  "
+  "body": " Find the curvature of at the point .  "
 },
 {
   "id": "ex_second-3-4",
@@ -1447,7 +1411,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "2.4.17",
   "title": "",
-  "body": " Find the equation of the tangent line to the curve: at .  "
+  "body": " Find the tangent vector to the curve: at .  "
 },
 {
   "id": "ex_second-3-5",
@@ -1456,7 +1420,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "2.4.18",
   "title": "",
-  "body": " Find the acceleration vector and the principal normal direction for: at .  "
+  "body": " ind the unit tangent vector to the curve: at any point on the curve.  "
 },
 {
   "id": "ex_second-3-6",
@@ -1465,7 +1429,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "2.4.19",
   "title": "",
-  "body": " Find the unit normal vector for: at .  "
+  "body": " Find the equation of the tangent line to the curve: at .  "
 },
 {
   "id": "ex_second-3-7",
@@ -1474,7 +1438,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "2.4.20",
   "title": "",
-  "body": " Given: find:  (a) Velocity vector.  (b) Unit tangent vector.  (c) Principal unit normal vector.  at .  "
+  "body": " Find the acceleration vector and the principal normal direction for: at .  "
 },
 {
   "id": "ex_second-3-8",
@@ -1483,7 +1447,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "2.4.21",
   "title": "",
-  "body": " Find parametric equations for the line of intersection of the planes and .  "
+  "body": " Find the unit normal vector for: at .  "
 },
 {
   "id": "ex_second-3-9",
@@ -1492,7 +1456,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "2.4.22",
   "title": "",
-  "body": " Show that the unit tangent vector and unit normal vector are perpendicular for the curve:   "
+  "body": " Given: find:  (a) Velocity vector.  (b) Unit tangent vector.  (c) Principal unit normal vector.  at .  "
 },
 {
   "id": "ex_second-3-10",
@@ -1501,7 +1465,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "2.4.23",
   "title": "",
-  "body": " Find the arc length of: from to .  "
+  "body": " Find parametric equations for the line of intersection of the planes and .  "
 },
 {
   "id": "ex_second-3-11",
@@ -1510,7 +1474,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "2.4.24",
   "title": "",
-  "body": " Calculate the arc length of: from to .  "
+  "body": " Show that the unit tangent vector and unit normal vector are perpendicular for the curve:   "
 },
 {
   "id": "ex_second-3-12",
@@ -1537,7 +1501,7 @@ var ptx_lunr_docs = [
   "type": "Exercise",
   "number": "2.4.27",
   "title": "",
-  "body": " For the curve: find:  1. Velocity vector.  2. Unit tangent vector.  3. Acceleration vector.  4. Unit principal normal vector.  5. Tangent and principal normal lines at .  "
+  "body": " Find the arc length of: from to .  "
 },
 {
   "id": "ex_second-3-15",
@@ -1545,6 +1509,24 @@ var ptx_lunr_docs = [
   "url": "ex_second.html#ex_second-3-15",
   "type": "Exercise",
   "number": "2.4.28",
+  "title": "",
+  "body": " Calculate the arc length of: from to .  "
+},
+{
+  "id": "ex_second-3-16",
+  "level": "2",
+  "url": "ex_second.html#ex_second-3-16",
+  "type": "Exercise",
+  "number": "2.4.29",
+  "title": "",
+  "body": " For the curve: find:  1. Velocity vector.  2. Unit tangent vector.  3. Acceleration vector.  4. Unit principal normal vector.  5. Tangent and principal normal lines at .  "
+},
+{
+  "id": "ex_second-3-17",
+  "level": "2",
+  "url": "ex_second.html#ex_second-3-17",
+  "type": "Exercise",
+  "number": "2.4.30",
   "title": "",
   "body": " A particle moves along the curve: Determine:  (a) The speed.  (b) The unit tangent vector.  (c) The unit principal normal vector.  (d) The curvature of the curve.  (e) The arc length for one complete revolution.  "
 },
@@ -1555,7 +1537,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "3.1",
   "title": "Level Curves",
-  "body": " Level Curves   In this section, we will explore level curves of functions of two variables. A level curve of a function is the set of all points in the domain of such that for some constant . Level curves are useful for visualizing the behavior of a function in two dimensions.     Find the level curves of the function for .    For a given constant , the level curve is defined by: This represents a circle centered at the origin with radius . Therefore:  For , the level curve is a circle with radius 1.  For , the level curve is a circle with radius 2.  For , the level curve is a circle with radius 3.        Find the level curves of the function for .    For a given constant , the level curve is defined by: This represents a hyperbola. Therefore:  For , the level curve is a hyperbola opening along the x-axis.  For , the level curve is the pair of lines .  For , the level curve is a hyperbola opening along the y-axis.        Sketch the level curves of the function for .     For a given constant , the level curve is defined by: This represents a circle centered at the origin with radius . Therefore:  For , the level curve is a circle with radius 3.  For , the level curve is a circle with radius \\sqrt{8}.  For , the level curve is a circle with radius \\sqrt{5}.  For , the level curve is a circle with radius 0.       "
+  "body": " Level Curves   A level curve of a function is the set of all points in the domain of such that for some constant . Level curves are useful for visualizing the behavior of a function in two dimensions.     Find the level curves of the function for .    For a given constant , the level curve is defined by: This represents a circle centered at the origin with radius . Therefore:  For , the level curve is a circle with radius 1.  For , the level curve is a circle with radius 2.  For , the level curve is a circle with radius 3.        Find the level curves of the function for .    For a given constant , the level curve is defined by: This represents a hyperbola. Therefore:  For , the level curve is a hyperbola opening along the x-axis.  For , the level curve is the pair of lines .  For , the level curve is a hyperbola opening along the y-axis.        Sketch the level curves of the function for .     For a given constant , the level curve is defined by: This represents a circle centered at the origin with radius . Therefore:  For , the level curve is a circle with radius 3.  For , the level curve is a circle with radius \\sqrt{8}.  For , the level curve is a circle with radius \\sqrt{5}.  For , the level curve is a circle with radius 0.       "
 },
 {
   "id": "sec-III-level_curves-2-1",
@@ -1600,7 +1582,7 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "3.2",
   "title": "Limits and Continuity",
-  "body": " Limits and Continuity   In this section, we will explore the concepts of limits and continuity for functions of two variables. We will discuss how to evaluate limits, determine the existence of limits, and analyze the continuity of functions in two dimensions.  Let be a function of two variables whose domain includes points arbitrarily close to . Then we say that the limit of as approaches is and we write if for every number there exists a number such that whenever is in the domain of .        Find the limit of as approaches .    As approaches , the numerator approaches 0, and the denominator approaches 1. Therefore,       Determine if the function has a limit as approaches .    To check if the limit exists, we can approach along different paths. For example, along the line , we have: As approaches 0, this expression approaches , which depends on the slope . Since the limit depends on the path taken, the limit does not exist.      Show that does not exist.    We can approach along the line and the line . Along , we have: Along , we have: However, if we approach along the line , we have: Since the limit depends on the path taken, the limit does not exist.      If , does exist?    To determine if the limit exists, we can approach along different paths. For example, along the line , we have: As approaches 0, this expression approaches , which depends on the slope . Since the limit depends on the path taken, the limit does not exist.      Find the limit of as .    To find the limit, we can approach along different paths. For example, along the line , we have: As approaches 0, this expression approaches 0. Since the limit is the same regardless of the path taken, the limit exists and equals 0.      Continuity  A function of two variables is called continuous at if     Determine if the function is continuous at .    To check continuity at , we need to verify that: We have: Now, we compute the limit: Since the limit equals the function value at , the function is continuous at that point.      Evaluate     Since the function is a polynomial in and , it is continuous everywhere. Therefore, we can directly substitute into the function: Thus, the limit is:       Determine if the function is continuous at .    To check continuity at , we need to verify that: However, the function is not defined at since the denominator becomes zero. Therefore, the function is not continuous at that point.      Where is the function continuous?    The function is continuous everywhere except at the origin , where it is not defined.      Partial Derivatives   In this section, we will explore the concept of partial derivatives for functions of two variables. We will discuss how to compute partial derivatives, interpret their meaning, and apply them to various problems in multivariable calculus. If , we write      Find the partial derivatives of .    To find the partial derivative with respect to , we treat as a constant: To find the partial derivative with respect to , we treat as a constant:       Find the partial derivatives of .    To find the partial derivative with respect to , we treat as a constant: To find the partial derivative with respect to , we treat as a constant:       Find the partial derivatives of .    To find the partial derivative with respect to , we treat as a constant: To find the partial derivative with respect to , we treat as a constant:       If , find and .    To find the partial derivative with respect to , we treat as a constant: also, we can evaluate : To find the partial derivative with respect to , we treat as a constant: and we can evaluate :       If , find and and interpret these numbers as slopes.    To find the partial derivative with respect to , we treat as a constant: also, we can evaluate : To find the partial derivative with respect to , we treat as a constant: and we can evaluate :   The graph of is a downward-opening paraboloid. The value represents the slope of the tangent line to the curve obtained by intersecting the surface with the plane at the point . The value represents the slope of the tangent line to the curve obtained by intersecting the surface with the plane at the point . Both slopes are negative, indicating that the surface is decreasing in both the and directions at the point .      Find the second partial derivatives of            The mixed partial derivatives and are equal for most functions.     "
+  "body": " Limits and Continuity   We will discuss how to evaluate limits, determine the existence of limits, and analyze the continuity of functions in two dimensions.  Let be a function of two variables whose domain includes points arbitrarily close to . Then we say that the limit of as approaches is and we write if for every number there exists a number such that whenever is in the domain of .        Find the limit of as approaches .    As approaches , the numerator approaches 0, and the denominator approaches 1. Therefore,       Determine if the function has a limit as approaches .    To check if the limit exists, we can approach along different paths. For example, along the line , we have: As approaches 0, this expression approaches , which depends on the slope . Since the limit depends on the path taken, the limit does not exist.      Show that does not exist.    We can approach along the line and the line . Along , we have: Along , we have: However, if we approach along the line , we have: Since the limit depends on the path taken, the limit does not exist.      If , does exist?    To determine if the limit exists, we can approach along different paths. For example, along the line , we have: As approaches 0, this expression approaches , which depends on the slope . Since the limit depends on the path taken, the limit does not exist.      Find the limit of as .    To find the limit, we can approach along different paths. For example, along the line , we have: As approaches 0, this expression approaches 0. Since the limit is the same regardless of the path taken, the limit exists and equals 0.      Continuity  A function of two variables is called continuous at if     Determine if the function is continuous at .    To check continuity at , we need to verify that: We have: Now, we compute the limit: Since the limit equals the function value at , the function is continuous at that point.      Evaluate     Since the function is a polynomial in and , it is continuous everywhere. Therefore, we can directly substitute into the function: Thus, the limit is:       Determine if the function is continuous at .    To check continuity at , we need to verify that: However, the function is not defined at since the denominator becomes zero. Therefore, the function is not continuous at that point.      Where is the function continuous?    The function is continuous everywhere except at the origin , where it is not defined.     "
 },
 {
   "id": "sec-III-limits_cont-2-4",
@@ -1684,56 +1666,65 @@ var ptx_lunr_docs = [
   "body": "  Where is the function continuous?    The function is continuous everywhere except at the origin , where it is not defined.   "
 },
 {
-  "id": "subsec-partial_deriv-4",
+  "id": "sec-III_partial_deriv",
+  "level": "1",
+  "url": "sec-III_partial_deriv.html",
+  "type": "Section",
+  "number": "3.3",
+  "title": "Partial Derivatives",
+  "body": " Partial Derivatives   Here we will discuss how to compute partial derivatives, interpret their meaning, and apply them to various problems in multivariable calculus. If , we write      Find the partial derivatives of .    To find the partial derivative with respect to , we treat as a constant: To find the partial derivative with respect to , we treat as a constant:       Find the partial derivatives of .    To find the partial derivative with respect to , we treat as a constant: To find the partial derivative with respect to , we treat as a constant:       Find the partial derivatives of .    To find the partial derivative with respect to , we treat as a constant: To find the partial derivative with respect to , we treat as a constant:       If , find and .    To find the partial derivative with respect to , we treat as a constant: also, we can evaluate : To find the partial derivative with respect to , we treat as a constant: and we can evaluate :       If , find and and interpret these numbers as slopes.    To find the partial derivative with respect to , we treat as a constant: also, we can evaluate : To find the partial derivative with respect to , we treat as a constant: and we can evaluate :   The graph of is a downward-opening paraboloid. The value represents the slope of the tangent line to the curve obtained by intersecting the surface with the plane at the point . The value represents the slope of the tangent line to the curve obtained by intersecting the surface with the plane at the point . Both slopes are negative, indicating that the surface is decreasing in both the and directions at the point .      Find the second partial derivatives of            The mixed partial derivatives and are equal for most functions.    "
+},
+{
+  "id": "sec-III_partial_deriv-4",
   "level": "2",
-  "url": "sec-III-limits_cont.html#subsec-partial_deriv-4",
+  "url": "sec-III_partial_deriv.html#sec-III_partial_deriv-4",
   "type": "Example",
-  "number": "3.2.10",
+  "number": "3.3.1",
   "title": "",
   "body": "  Find the partial derivatives of .    To find the partial derivative with respect to , we treat as a constant: To find the partial derivative with respect to , we treat as a constant:    "
 },
 {
-  "id": "subsec-partial_deriv-5",
+  "id": "sec-III_partial_deriv-5",
   "level": "2",
-  "url": "sec-III-limits_cont.html#subsec-partial_deriv-5",
+  "url": "sec-III_partial_deriv.html#sec-III_partial_deriv-5",
   "type": "Example",
-  "number": "3.2.11",
+  "number": "3.3.2",
   "title": "",
   "body": "  Find the partial derivatives of .    To find the partial derivative with respect to , we treat as a constant: To find the partial derivative with respect to , we treat as a constant:    "
 },
 {
-  "id": "subsec-partial_deriv-6",
+  "id": "sec-III_partial_deriv-6",
   "level": "2",
-  "url": "sec-III-limits_cont.html#subsec-partial_deriv-6",
+  "url": "sec-III_partial_deriv.html#sec-III_partial_deriv-6",
   "type": "Example",
-  "number": "3.2.12",
+  "number": "3.3.3",
   "title": "",
   "body": "  Find the partial derivatives of .    To find the partial derivative with respect to , we treat as a constant: To find the partial derivative with respect to , we treat as a constant:    "
 },
 {
-  "id": "subsec-partial_deriv-7",
+  "id": "sec-III_partial_deriv-7",
   "level": "2",
-  "url": "sec-III-limits_cont.html#subsec-partial_deriv-7",
+  "url": "sec-III_partial_deriv.html#sec-III_partial_deriv-7",
   "type": "Example",
-  "number": "3.2.13",
+  "number": "3.3.4",
   "title": "",
   "body": "  If , find and .    To find the partial derivative with respect to , we treat as a constant: also, we can evaluate : To find the partial derivative with respect to , we treat as a constant: and we can evaluate :    "
 },
 {
-  "id": "subsec-partial_deriv-8",
+  "id": "sec-III_partial_deriv-8",
   "level": "2",
-  "url": "sec-III-limits_cont.html#subsec-partial_deriv-8",
+  "url": "sec-III_partial_deriv.html#sec-III_partial_deriv-8",
   "type": "Example",
-  "number": "3.2.14",
+  "number": "3.3.5",
   "title": "",
   "body": "  If , find and and interpret these numbers as slopes.    To find the partial derivative with respect to , we treat as a constant: also, we can evaluate : To find the partial derivative with respect to , we treat as a constant: and we can evaluate :   The graph of is a downward-opening paraboloid. The value represents the slope of the tangent line to the curve obtained by intersecting the surface with the plane at the point . The value represents the slope of the tangent line to the curve obtained by intersecting the surface with the plane at the point . Both slopes are negative, indicating that the surface is decreasing in both the and directions at the point .   "
 },
 {
-  "id": "subsec-partial_deriv-9",
+  "id": "sec-III_partial_deriv-9",
   "level": "2",
-  "url": "sec-III-limits_cont.html#subsec-partial_deriv-9",
+  "url": "sec-III_partial_deriv.html#sec-III_partial_deriv-9",
   "type": "Example",
-  "number": "3.2.15",
+  "number": "3.3.6",
   "title": "",
   "body": "  Find the second partial derivatives of            The mixed partial derivatives and are equal for most functions.   "
 },
@@ -1742,16 +1733,16 @@ var ptx_lunr_docs = [
   "level": "1",
   "url": "sec-III-pde.html",
   "type": "Section",
-  "number": "3.3",
+  "number": "3.4",
   "title": "Partial Differential Equations",
-  "body": " Partial Differential Equations   A partial differential equation (PDE) is an equation involving an unknown multivariable function and its partial derivatives with respect to two or more independent variables.  Suppose is an unknown function of two independent variables and . A general PDE relates , the function , and its partial derivatives such as , , , , and :    is first order linear partial differential equation which is useful in transport mechanism. For example when quantity moves along the -axis at constant speed without changing shape.   is a second order linear PDE which is useful on analyzing heat equation. For example, temperature or diffusion spreading over time with thermal diffusivity .   is a 2nd-order linear PDE which is a wave equation. Vibrations or wave propagation (e.g., a string or acoustic wave) with wave speed    is a 2nd-order linear PDE which is Laplace's Equation. Steady-state temperature, electrostatic potential, or incompressible irrotational flow.    Show that the function is a solution of Laplace's equation.    We first compute the second-order partial derivatives: , , , , so, Therefore satisfies Laplace's equation.      Verify that the function satisfies the wave equation.             Tangent Planes and Linear Approximations  In single-variable calculus, a differentiable function has a tangent line at that approximates the curve locally: In multivariable calculus, a differentiable function of two variables defines a surface in . At a point on , the best flat approximation to the surface is the tangent plane.    Equation of the Tangent Plane: Using the normal vector and point , the general scalar equation of a plane is: Substituting , , and , and solving for , yields the tangent plane equation for at :    Linear Approximation and Differentials: Rewriting the right-hand side defines the linearization (tangent plane approximation) of at : For close to , we write . Setting and , the total differential is: which estimates the change along the tangent plane.   Level Surfaces and the Gradient: When a surface is defined implicitly as a level surface rather than explicitly as , the gradient vector is normal to the surface at (provided ).The tangent plane equation in implicit form is: Setting recovers , matching the explicit formula above.    Find the equation of the tangent plane to the paraboloid at the point , and use it to approximate .       Compute partial derivatives:     Evaluate at :     Write the tangent plane equation: Simplifying gives .    Approximate : (Exact value: .)         If then is differentiable at if can be expressed in the form Where and  as       If the partial derivatives and exist near and are continuous at , then is differentiable at .         Find the equation of the tangent plane to the surface at the point     Let be the linear approximation of at . What is ?    A surface is defined implicitly by . What is a normal vector to the tangent plane at ?    If has continuous first partial derivatives with , , and , what is the differential at ?    The radius and height of a right circular cylinder are measured as and , with possible errors of and . What is the differential estimate of the change in volume ?    At what point is the tangent plane to horizontal (parallel to the -plane)?    Use the linear approximation of at to estimate .    If the tangent plane to at has equation , what is the directional derivative in the direction of ?    Find the linearization of at .          Implicit Differentiation  Implicit differentiation finds the derivative of an equation relating and without solving for first. You treat as an implicit function of and apply the chain rule whenever you differentiate a term containing with respect to .    Why Use Implicit Differentiation? Many curves fail the vertical line test for , such as circles, ellipses, or mixed expressions like .    Explicit form:  is isolated on one side, such as for the top half of a circle.     Implicit form:  and appear together in an equation, such as , which describes the entire circle at once.   Notice how the circle diagram above illustrates this cleanly: at , there are two points: and with opposite tangent slopes ( and ). The derivative captures both using both coordinates.  Because depends on , differentiating with respect to requires the chain rule: When differentiating mixed products like , apply the product rule along with :    The Implicit Function Formula If defines implicitly as a differentiable function of , and has continuous first partial derivatives with , then applying the multivariable chain rule to where gives: Since , solving for yields the shortcut formula:    Geometric Meaning: The equation represents a level curve of the two-variable surface at height .The gradient vector is always perpendicular (normal) to the level curve .A tangent vector along the curve has direction .Because the gradient and tangent vectors are perpendicular, their dot product is zero:     Find for using partial derivatives.       Set :     Find and :     Apply the formula:        If When an equation defines implicitly as a function of and , the same chain rule argument gives both partial derivatives of :     Find and if .    Define Move all terms to the left side:   For :   For :      "
+  "body": " Partial Differential Equations   A partial differential equation (PDE) is an equation involving an unknown multivariable function and its partial derivatives with respect to two or more independent variables.  Suppose is an unknown function of two independent variables and . A general PDE relates , the function , and its partial derivatives such as The general form of PDE of a function , is   The first order linear partial differential equation is given as The first order linear PDE in transport mechanism is given as For example when quantity moves along the -axis at constant speed without changing shape.  The second order linear PDE for heat equation is given as . For example, temperature or diffusion spreading over time with thermal diffusivity .  The second-order linear PDE of a wave equation is given as . Vibrations or wave propagation (e.g., a string or acoustic wave) with wave speed   The second-order linear PDE of Laplace's equation is given as Steady-state temperature, electrostatic potential, or incompressible irrotational flow.    Show that the function is a solution of Laplace's equation.    We first compute the second-order partial derivatives: , , , , so, Therefore satisfies Laplace's equation.      Verify that the function satisfies the wave equation.             Tangent Planes and Linear Approximations  In single-variable calculus, a differentiable function has a tangent line at that approximates the curve locally: In multivariable calculus, a differentiable function of two variables defines a surface in . At a point on , the best flat approximation to the surface is the tangent plane.    Equation of the Tangent Plane: Using the normal vector and point , the general scalar equation of a plane is: Substituting , , and , and solving for , yields the tangent plane equation for at :    Linear Approximation and Differentials: Rewriting the right-hand side defines the linearization (tangent plane approximation) of at : For close to , we write . Setting and , the total differential is: which estimates the change along the tangent plane.   Level Surfaces and the Gradient: When a surface is defined implicitly as a level surface rather than explicitly as , the gradient vector is normal to the surface at (provided ).The tangent plane equation in implicit form is: Setting recovers , matching the explicit formula above.    Find the equation of the tangent plane to the paraboloid at the point , and use it to approximate .       Compute partial derivatives:     Evaluate at :     Write the tangent plane equation: Simplifying gives .    Approximate : (Exact value: .)         If then is differentiable at if can be expressed in the form Where and  as       If the partial derivatives and exist near and are continuous at , then is differentiable at .         Find the equation of the tangent plane to the surface at the point     Let be the linear approximation of at . What is ?    A surface is defined implicitly by . What is a normal vector to the tangent plane at ?    If has continuous first partial derivatives with , , and , what is the differential at ?    The radius and height of a right circular cylinder are measured as and , with possible errors of and . What is the differential estimate of the change in volume ?    At what point is the tangent plane to horizontal (parallel to the -plane)?    Use the linear approximation of at to estimate .    If the tangent plane to at has equation , what is the directional derivative in the direction of ?    Find the linearization of at .         What is the equation of the tangent plane to at ?           Correct! This uses the first partial derivatives at to build the linear approximation of the surface.           Check the signs inside the parentheses: displacements from are and .           Don't forget to include the base height at the point of tangency.           A tangent plane is a linear (first-degree) approximation, so it uses first partial derivatives rather than second-order terms.       Tangent Plane Quiz    Find the equation of the tangent plane to the surface at the point                              Let be the linear approximation of at . What is ?                              Implicit Differentiation  Implicit differentiation finds the derivative of an equation relating and without solving for first. You treat as an implicit function of and apply the chain rule whenever you differentiate a term containing with respect to .    Why Use Implicit Differentiation? Many curves fail the vertical line test for , such as circles, ellipses, or mixed expressions like .    Explicit form:  is isolated on one side, such as for the top half of a circle.     Implicit form:  and appear together in an equation, such as , which describes the entire circle at once.   Notice how the circle diagram above illustrates this cleanly: at , there are two points: and with opposite tangent slopes ( and ). The derivative captures both using both coordinates.  Because depends on , differentiating with respect to requires the chain rule: When differentiating mixed products like , apply the product rule along with :    The Implicit Function Formula If defines implicitly as a differentiable function of , and has continuous first partial derivatives with , then applying the multivariable chain rule to where gives: Since , solving for yields the shortcut formula:    Geometric Meaning: The equation represents a level curve of the two-variable surface at height .The gradient vector is always perpendicular (normal) to the level curve .A tangent vector along the curve has direction .Because the gradient and tangent vectors are perpendicular, their dot product is zero:     Find for using partial derivatives.       Set :     Find and :     Apply the formula:        If When an equation defines implicitly as a function of and , the same chain rule argument gives both partial derivatives of :     Find and if .    Define Move all terms to the left side:   For :   For :      "
 },
 {
   "id": "sec-III-pde-2-7",
   "level": "2",
   "url": "sec-III-pde.html#sec-III-pde-2-7",
   "type": "Example",
-  "number": "3.3.1",
+  "number": "3.4.1",
   "title": "",
   "body": "  Show that the function is a solution of Laplace's equation.    We first compute the second-order partial derivatives: , , , , so, Therefore satisfies Laplace's equation.   "
 },
@@ -1760,7 +1751,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-III-pde.html#sec-III-pde-2-8",
   "type": "Example",
-  "number": "3.3.2",
+  "number": "3.4.2",
   "title": "",
   "body": "  Verify that the function satisfies the wave equation.          "
 },
@@ -1796,7 +1787,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-III-pde.html#subsec-tangnt_plane-7",
   "type": "Example",
-  "number": "3.3.3",
+  "number": "3.4.3",
   "title": "",
   "body": "  Find the equation of the tangent plane to the paraboloid at the point , and use it to approximate .       Compute partial derivatives:     Evaluate at :     Write the tangent plane equation: Simplifying gives .    Approximate : (Exact value: .)      "
 },
@@ -1805,7 +1796,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-III-pde.html#def-linear-approx",
   "type": "Definition",
-  "number": "3.3.4",
+  "number": "3.4.4",
   "title": "",
   "body": "  If then is differentiable at if can be expressed in the form Where and  as    "
 },
@@ -1814,7 +1805,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-III-pde.html#thm-diff-function",
   "type": "Theorem",
-  "number": "3.3.5",
+  "number": "3.4.5",
   "title": "",
   "body": "  If the partial derivatives and exist near and are continuous at , then is differentiable at .   "
 },
@@ -1822,10 +1813,37 @@ var ptx_lunr_docs = [
   "id": "subsec-tangnt_plane-10",
   "level": "2",
   "url": "sec-III-pde.html#subsec-tangnt_plane-10",
-  "type": "Example",
-  "number": "3.3.6",
+  "type": "Checkpoint",
+  "number": "3.4.6",
   "title": "",
   "body": "     Find the equation of the tangent plane to the surface at the point     Let be the linear approximation of at . What is ?    A surface is defined implicitly by . What is a normal vector to the tangent plane at ?    If has continuous first partial derivatives with , , and , what is the differential at ?    The radius and height of a right circular cylinder are measured as and , with possible errors of and . What is the differential estimate of the change in volume ?    At what point is the tangent plane to horizontal (parallel to the -plane)?    Use the linear approximation of at to estimate .    If the tangent plane to at has equation , what is the directional derivative in the direction of ?    Find the linearization of at .      "
+},
+{
+  "id": "subsec-tangnt_plane-11",
+  "level": "2",
+  "url": "sec-III-pde.html#subsec-tangnt_plane-11",
+  "type": "Checkpoint",
+  "number": "3.4.7",
+  "title": "",
+  "body": "  What is the equation of the tangent plane to at ?           Correct! This uses the first partial derivatives at to build the linear approximation of the surface.           Check the signs inside the parentheses: displacements from are and .           Don't forget to include the base height at the point of tangency.           A tangent plane is a linear (first-degree) approximation, so it uses first partial derivatives rather than second-order terms.     "
+},
+{
+  "id": "subsec-tangnt_plane-12-2",
+  "level": "2",
+  "url": "sec-III-pde.html#subsec-tangnt_plane-12-2",
+  "type": "Exercise",
+  "number": "3.4.1.1",
+  "title": "",
+  "body": "  Find the equation of the tangent plane to the surface at the point                           "
+},
+{
+  "id": "subsec-tangnt_plane-12-3",
+  "level": "2",
+  "url": "sec-III-pde.html#subsec-tangnt_plane-12-3",
+  "type": "Exercise",
+  "number": "3.4.1.2",
+  "title": "",
+  "body": "  Let be the linear approximation of at . What is ?                          "
 },
 {
   "id": "subsec-implicit-diff-6",
@@ -1850,7 +1868,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-III-pde.html#subsec-implicit-diff-8",
   "type": "Example",
-  "number": "3.3.7",
+  "number": "3.4.8",
   "title": "",
   "body": "  Find for using partial derivatives.       Set :     Find and :     Apply the formula:       "
 },
@@ -1859,7 +1877,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-III-pde.html#subsec-implicit-diff-10",
   "type": "Example",
-  "number": "3.3.8",
+  "number": "3.4.9",
   "title": "",
   "body": "  Find and if .    Define Move all terms to the left side:   For :   For :    "
 },
@@ -1868,16 +1886,16 @@ var ptx_lunr_docs = [
   "level": "1",
   "url": "sec-III-grad.html",
   "type": "Section",
-  "number": "3.4",
+  "number": "3.5",
   "title": "Gradient Vector",
-  "body": " Gradient Vector   The gradient vector points in the direction of fastest increase of a multivariable function , and its magnitude gives that maximum rate of change. The directional derivative gives the rate of change of in any chosen unit direction .   For a differentiable function :   Gradient vector:     Unit direction vector: Given any nonzero vector , normalize it first so :     Directional derivative:    For a three-variable function , add the -component: and with a unit vector in .  Because is perpendicular to any tangent vector along a level curve , the gradient vector is always normal (perpendicular) to level curves (and normal to level surfaces in 3D).    Find the directional derivative of at in the direction of , and find the maximum rate of change at .       Compute the gradient at :       Normalize :     ake the dot product for :     Maximum rate of change:          Suppose the electric potential (in volts) at a point in space is given by: where are measured in meters. In which direction does the electric potential increase fastest at the point ? What is the maximum rate of increase?    Step 1: Compute the Gradient Vector   Rewrite with a negative exponent: Differentiate with respect to each variable using the chain rule:                   Step 2: Evaluate at   First evaluate the inner expression at :   Squaring gives . Substitute into each partial derivative:                 Factoring out simplifies the gradient vector:   Step 3: Direction of Fastest Increase: The electric potential increases fastest in the direction of . Dividing by the positive scalar gives the direction vector , and normalizing gives the unit direction vector:   Step 4: Maximum Rate of Increase: The maximum rate of increase is the magnitude of the gradient vector at :          What is the gradient vector of ?    Find the directional derivative of in the direction of .    What is the maximum rate of change of at the point ?    In which unit direction does decrease most rapidly at the point ?    If , what is the directional derivative of at in the direction of the vector ?    Suppose where , and where . What is ?    For at the point , what is a vector tangent to the level curve passing through ?    What is the directional derivative of at in the direction making an angle with the positive -axis?       Tangent Planes to Level Surfaces   Equations of the Tangent Plane and Normal Line: Let be a point on , and let be any point on the tangent plane. Since the displacement vector is perpendicular to :   Tangent Plane Equation:     Normal Line Equations (passing through in the direction of ):      Explicit Surface Every explicit graph can be written as a level surface by setting: Computing the partial derivatives gives , , and , so: Rearranging for recovers the familiar explicit tangent plane formula:     Find the equation of the tangent plane and symmetric equations of the normal line to the ellipsoid at the point .       Identify and verify the point: At : .    Compute :        Write the tangent plane: Dividing through by gives:     Write the normal line:         "
+  "body": " Gradient Vector   The gradient vector points in the direction of fastest increase of a multivariable function , and its magnitude gives that maximum rate of change. The directional derivative gives the rate of change of in any chosen unit direction .   For a differentiable function :   Gradient vector:     Unit direction vector: Given any nonzero vector , normalize it first so :     Directional derivative:    For a three-variable function , add the -component: and with a unit vector in .  Because is perpendicular to any tangent vector along a level curve , the gradient vector is always normal (perpendicular) to level curves (and normal to level surfaces in 3D).    Find the directional derivative of at in the direction of , and find the maximum rate of change at .       Compute the gradient at :       Normalize :     ake the dot product for :     Maximum rate of change:          Suppose the electric potential (in volts) at a point in space is given by: where are measured in meters. In which direction does the electric potential increase fastest at the point ? What is the maximum rate of increase?    Step 1: Compute the Gradient Vector   Rewrite with a negative exponent: Differentiate with respect to each variable using the chain rule:                   Step 2: Evaluate at   First evaluate the inner expression at :   Squaring gives . Substitute into each partial derivative:                 Factoring out simplifies the gradient vector:   Step 3: Direction of Fastest Increase: The electric potential increases fastest in the direction of . Dividing by the positive scalar gives the direction vector , and normalizing gives the unit direction vector:   Step 4: Maximum Rate of Increase: The maximum rate of increase is the magnitude of the gradient vector at :         What is the gradient vector of ?    Find the directional derivative of in the direction of .    What is the maximum rate of change of at the point ?    In which unit direction does decrease most rapidly at the point ?    If , what is the directional derivative of at in the direction of the vector ?    Suppose where , and where . What is ?    For at the point , what is a vector tangent to the level curve passing through ?    What is the directional derivative of at in the direction making an angle with the positive -axis?        Tangent Planes to Level Surfaces   Equations of the Tangent Plane and Normal Line: Let be a point on , and let be any point on the tangent plane. Since the displacement vector is perpendicular to :   Tangent Plane Equation:     Normal Line Equations (passing through in the direction of ):      Explicit Surface Every explicit graph can be written as a level surface by setting: Computing the partial derivatives gives , , and , so: Rearranging for recovers the familiar explicit tangent plane formula:     Find the equation of the tangent plane and symmetric equations of the normal line to the ellipsoid at the point .       Identify and verify the point: At : .    Compute :        Write the tangent plane: Dividing through by gives:     Write the normal line:         "
 },
 {
   "id": "sec-III-grad-2-5",
   "level": "2",
   "url": "sec-III-grad.html#sec-III-grad-2-5",
   "type": "Example",
-  "number": "3.4.1",
+  "number": "3.5.1",
   "title": "",
   "body": "  Find the directional derivative of at in the direction of , and find the maximum rate of change at .       Compute the gradient at :       Normalize :     ake the dot product for :     Maximum rate of change:       "
 },
@@ -1886,16 +1904,16 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-III-grad.html#sec-III-grad-2-6",
   "type": "Example",
-  "number": "3.4.2",
+  "number": "3.5.2",
   "title": "",
   "body": "  Suppose the electric potential (in volts) at a point in space is given by: where are measured in meters. In which direction does the electric potential increase fastest at the point ? What is the maximum rate of increase?    Step 1: Compute the Gradient Vector   Rewrite with a negative exponent: Differentiate with respect to each variable using the chain rule:                   Step 2: Evaluate at   First evaluate the inner expression at :   Squaring gives . Substitute into each partial derivative:                 Factoring out simplifies the gradient vector:   Step 3: Direction of Fastest Increase: The electric potential increases fastest in the direction of . Dividing by the positive scalar gives the direction vector , and normalizing gives the unit direction vector:   Step 4: Maximum Rate of Increase: The maximum rate of increase is the magnitude of the gradient vector at :    "
 },
 {
-  "id": "sec-III-grad-3",
+  "id": "sec-III-grad-2-7",
   "level": "2",
-  "url": "sec-III-grad.html#sec-III-grad-3",
+  "url": "sec-III-grad.html#sec-III-grad-2-7",
   "type": "Checkpoint",
-  "number": "3.4.3",
+  "number": "",
   "title": "",
   "body": "    What is the gradient vector of ?    Find the directional derivative of in the direction of .    What is the maximum rate of change of at the point ?    In which unit direction does decrease most rapidly at the point ?    If , what is the directional derivative of at in the direction of the vector ?    Suppose where , and where . What is ?    For at the point , what is a vector tangent to the level curve passing through ?    What is the directional derivative of at in the direction making an angle with the positive -axis?     "
 },
@@ -1904,7 +1922,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-III-grad.html#subsec-tangent-to-level-5",
   "type": "Example",
-  "number": "3.4.4",
+  "number": "3.5.3",
   "title": "",
   "body": "  Find the equation of the tangent plane and symmetric equations of the normal line to the ellipsoid at the point .       Identify and verify the point: At : .    Compute :        Write the tangent plane: Dividing through by gives:     Write the normal line:       "
 },
@@ -1913,7 +1931,7 @@ var ptx_lunr_docs = [
   "level": "1",
   "url": "sec-III-maxima-lagrange.html",
   "type": "Section",
-  "number": "3.5",
+  "number": "3.6",
   "title": "Maxima and Minima",
   "body": " Maxima and Minima   Local maxima and minima of a two-variable function occur at critical points where the tangent plane is horizontal (or does not exist). To classify whether a critical point is a local maximum, local minimum, or saddle point, we use the Second Derivative Test.     Finding Critical Points: A point in the domain of is a critical point if either:Both first partial derivatives equal zero simultaneously (making and the tangent plane horizontal): At least one of or fails to exist.Note: Every local maximum or minimum at an interior point occurs at a critical point, though not every critical point is an extremum.    The Second Derivative Test: Suppose the second partial derivatives of are continuous near a critical point where and . Compute the discriminant (or Hessian determinant) at :    If and gives point as Local minimum (bowl opening upward).  If and gives point as Local maxima (Dome opening downward).  If then it gives point as Saddle point (Curves up in one direction, down in another).  If then it is inconclusive (Higher-order or direct behavior check needed).    Find and classify all critical points of:      Step 1: Find the critical points: Set both first partial derivatives equal to :  Substitute into the second equation: This yields or . Using gives two critical points: and .   Step 2: Compute second partial derivatives and :      Step 3: Classify each critical point: At : Since , is a saddle point (with ).At : Since and , has a local minimum at with value .   Absolute Extrema on Closed, Bounded Regions: To find the absolute maximum and minimum of a continuous function on a closed, bounded region (analogous to the closed interval method in single-variable calculus): Find all critical points of in the interior of and evaluate at each one.Find the extreme values of along the boundary of (by parameterizing boundary curves or substituting boundary equations into ).Compare all values from Steps 1 and 2: the largest value is the absolute maximum, and the smallest is the absolute minimum.      Lagrange Multipliers  The method of Lagrange multipliers finds local maxima and minima of a smooth objective function (or ) subject to an equality constraint (or ). Rather than solving the constraint equation explicitly for one variable and substituting, which is often messy or impossible. You introduce an auxiliary scalar (the Lagrange multiplier) to locate points where the gradient vectors and are parallel, enforcing tangency between the level sets of and the constraint.      Geometric Intuition: Consider maximizing or minimizing along a constraint curve : The illustration above visualizes this concept both in 3D and 2D: The Objective Function : The curved surface represents the function you want to optimize. The Constraint Curve : The blue circle represents the constraint, which restricts the possible values of and . The Geometry of Tangency: At the optimal point (the maximum, ), the level curves of the objective function are tangent to the constraint curve . Gradient Vectors: At this point of tangency, the gradient of the objective function ( , in red) and the gradient of the constraint function ( , in blue) must be parallel. This means one is a scalar multiple of the other, represented by the Lagrange multiplier equation: . This geometric relationship allows us to convert a constrained optimization problem into a system of equations that can be solved algebraically, making it an indispensable tool in fields like economics, physics, and engineering.  At an interior extreme point along the smooth constraint (where ), the level curve reaches its highest or lowest accessible value by touching tangentially. Because gradients are perpendicular to level curves\/surfaces, a tangency point forces and to be parallel: In scalar component form for two variables, this gives a system of three equations in three unknowns :   (For three variables , add , giving four equations in four unknowns.)   Step-by-Step Solution Procedure    Identify , , and : Rewrite the constraint cleanly as (or ).    Compute gradients: Find and .    Set up the system of equations: Write component-by-component alongside the constraint equation .    Solve for candidate points: Avoid dividing by expressions containing variables if they could equal zero instead, factor equations so you don't lose valid solutions. Substitute relationships between , , and back into the constraint to find all candidate points .    Evaluate and compare: Plug every candidate point into to identify the largest value (maximum) and smallest value (minimum) on the constraint set. (When the constraint set is closed and bounded and $f$ is continuous, the Extreme Value Theorem guarantees global extrema exist among the candidates.)       Maximize and minimize subject to the circular constraint .     Gradients and System Objective: Constraint: The system is:     Solve for Candidates Substitute from (1) into (2): Thus either or :   Case 1: From (1), . Substituting into (3) gives , which is false. No candidates here.    Case 2: From (1), . Substituting into (3): Since , this yields candidate points and .    Case 3: From (1), . Substituting into (3):    Since , this yields candidate points and .  Evaluate    For gives Maximum point.    For gives Maximum point.    For gives Minimum point.    For gives Minimum point.        Practical Tips & Edge Cases:    Where : Lagrange's theorem assumes along the constraint. Points on where (such as cusps or self-intersections) must be checked separately.    Multiple constraints: For two constraints and , the condition generalizes to along with both constraint equations.    Meaning of : In applications like economics, measures the sensitivity of the optimal objective value to a small relaxation of the constraint ( ).      "
 },
@@ -1922,7 +1940,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-III-maxima-lagrange.html#sec-III-maxima-lagrange-2-6",
   "type": "Example",
-  "number": "3.5.1",
+  "number": "3.6.1",
   "title": "",
   "body": "  Find and classify all critical points of:      Step 1: Find the critical points: Set both first partial derivatives equal to :  Substitute into the second equation: This yields or . Using gives two critical points: and .   Step 2: Compute second partial derivatives and :      Step 3: Classify each critical point: At : Since , is a saddle point (with ).At : Since and , has a local minimum at with value .   Absolute Extrema on Closed, Bounded Regions: To find the absolute maximum and minimum of a continuous function on a closed, bounded region (analogous to the closed interval method in single-variable calculus): Find all critical points of in the interior of and evaluate at each one.Find the extreme values of along the boundary of (by parameterizing boundary curves or substituting boundary equations into ).Compare all values from Steps 1 and 2: the largest value is the absolute maximum, and the smallest is the absolute minimum.   "
 },
@@ -1931,7 +1949,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "sec-III-maxima-lagrange.html#subsec-lagrange-mult-7",
   "type": "Example",
-  "number": "3.5.2",
+  "number": "3.6.2",
   "title": "",
   "body": "  Maximize and minimize subject to the circular constraint .     Gradients and System Objective: Constraint: The system is:     Solve for Candidates Substitute from (1) into (2): Thus either or :   Case 1: From (1), . Substituting into (3) gives , which is false. No candidates here.    Case 2: From (1), . Substituting into (3): Since , this yields candidate points and .    Case 3: From (1), . Substituting into (3):    Since , this yields candidate points and .  Evaluate    For gives Maximum point.    For gives Maximum point.    For gives Minimum point.    For gives Minimum point.      "
 },

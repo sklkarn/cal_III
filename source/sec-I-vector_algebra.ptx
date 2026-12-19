@@ -123,15 +123,19 @@
 </p>
 
 <example>
-  <p>
+  <statement>
+   <p>
     Let <m>\vec{OA} = \langle 3, 4 \rangle</m> and <m>\vec{AB} = \langle -1, 2 \rangle</m>. Find the resultant vector <m>\vec{OB}</m>.
   </p>
-  <p>
-    Solution:
-    <md>
+  </statement>
+    <solution>
+        <image source="vec_q1.png" width="50%"/>
+        <p>
+       <md>
       \vec{OB} = \vec{OA} + \vec{AB} = \langle 3, 4 \rangle + \langle -1, 2 \rangle = \langle 2, 6 \rangle.
     </md>
-  </p>  
+  </p>
+    </solution>
 </example>
 
 <example>
@@ -336,7 +340,7 @@
     <solution>
       <p>
         <md>
-           \vert \vec{v} \vert  = \sqrt{2^2 + 3^2 + (-6)^2} = 7 
+           \vert \vec{v} \vert  = \sqrt{2^2 + 3^2 + (-6)^2} = 7 \\
           \hat{v}= \frac{1}{7}(2\hat{i} + 3\hat{j} - 6\hat{k}) = \frac{2}{7}\hat{i} + \frac{3}{7}\hat{j} - \frac{6}{7}\hat{k} 
         </md>
       </p>
@@ -345,21 +349,26 @@
 
   <note>
   <p>
-    The tangent line to a curve at a point has slope <m>m</m>, so a direction vector for the tangent line is <m>\vec{v} = \langle 1, m \rangle</m>.
-    A vector perpendicular to the tangent line is <m>\vec{w} = \langle 1, -1/m \rangle</m> or <m>\vec{w} = \langle -m, 1 \rangle</m>.
+    The tangent line to a curve at a point has slope <m>m</m>, so a direction vector for the tangent 
+    line is <md>\vec{v} = \langle 1, m \rangle</md>.
+    A vector perpendicular to the tangent line is <md>\vec{w} = \langle 1, -1/m \rangle</md> 
+    or <md>\vec{w} = \langle -m, 1 \rangle</md>.
   </p>
 </note>
 
 <example>
   <statement>
     <p>
-      Find the unit vectors that are parallel to the tangent line to the parabola <m>y = x^2</m> at the point <m>(3, 9)</m>.
+      Find the unit vectors that are parallel to the tangent line to the parabola 
+      <md>y = x^2</md> at the point <m>(3, 9)</m>.
     </p>
   </statement>
   <solution>
     <p>
-      The slope of the tangent line is <m>m=y'(3) = 6</m>, so a direction vector for the tangent line is <m>\vec{v} = \langle 1, 6 \rangle</m>.
-      Since <m>\vert \vec{v} \vert = \sqrt{1^2 + 6^2} = \sqrt{37}</m>, the unit vectors parallel to the tangent line are
+      The slope of the tangent line is <md>m=y'(3) = 6</md>, so a direction vector for the tangent 
+      line is <md>\vec{v} = \langle 1, 6 \rangle</md>.
+      Since <md>\vert \vec{v} \vert = \sqrt{1^2 + 6^2} = \sqrt{37}</md>, 
+      the unit vectors parallel to the tangent line are
       <md>\pm \hat{v} = \pm \frac{1}{\sqrt{37}}\langle 1, 6 \rangle = \left\langle \pm \frac{1}{\sqrt{37}}, \pm \frac{6}{\sqrt{37}} \right\rangle</md>.
     </p>
   </solution>
@@ -368,18 +377,25 @@
 <example>
   <statement>
     <p>
-      Find the unit vectors that are parallel to the tangent line to the curve <m>y = 2\sin x</m> at the point <m>(\pi/6, 1)</m>. Find the unit vectors that are perpendicular to the tangent line.
+      Find the unit vectors that are parallel to the tangent line to the curve 
+      <md>y = 2\sin x</md> at the point <m>(\pi/6, 1)</m>. Find the unit vectors that are 
+      perpendicular to the tangent line.
     </p>
   </statement>
   <solution>
     <p>
-      The slope of the tangent line is <m>m=y'(\pi/6) = \sqrt{3}</m>, so a direction vector for the tangent line is <m>\vec{v} = \langle 1, m \rangle=  \langle 1, \sqrt{3} \rangle</m>.
-      Since <m>\vert \vec{v} \vert = \sqrt{1^2 + (\sqrt{3})^2} = 2</m>, the unit vectors parallel to the tangent line are
+      The slope of the tangent line is <md>m=y'(\pi/6) = \sqrt{3}</md>, 
+      so a direction vector for the tangent line is 
+      <md>\vec{v} = \langle 1, m \rangle=  \langle 1, \sqrt{3} \rangle</md>.
+      Since <md>\vert \vec{v} \vert = \sqrt{1^2 + (\sqrt{3})^2} = 2</md>, 
+      the unit vectors parallel to the tangent line are
       <md>\pm \hat{v} = \pm \frac{1}{2}\langle 1, \sqrt{3} \rangle = \left\langle \pm \frac{1}{2}, \pm \frac{\sqrt{3}}{2} \right\rangle</md>.
      </p>
      <p>
-      A vector perpendicular to <m>\vec{v}</m> is <m>\vec{w} =\langle 1, -1/m \rangle= \langle 1, -1/\sqrt{3} \rangle</m>.
-      Since <m>\vert \vec{w} \vert = \sqrt{1^2 + (-1/\sqrt{3})^2} = 2/\sqrt{3}</m>, the unit vectors perpendicular to the tangent line are
+      A vector perpendicular to <m>\vec{v}</m> is 
+      <md>\vec{w} =\langle 1, -1/m \rangle= \langle 1, -1/\sqrt{3} \rangle</md>.
+      Since <md>\vert \vec{w} \vert = \sqrt{1^2 + (-1/\sqrt{3})^2} = 2/\sqrt{3}</md>, 
+      the unit vectors perpendicular to the tangent line are
       <md>\pm \hat{w} = \pm \frac{\sqrt{3}}{2}\langle 1, -1/\sqrt{3} \rangle = \left\langle \pm \frac{\sqrt{3}}{2}, \mp \frac{1}{2} \right\rangle</md>.
     </p>
   </solution> 
@@ -393,7 +409,7 @@
 <subsection xml:id="subsec-dot_product">
   <title>Dot Product of Vectors</title>
   <p>
-    If <md>a = \langle a_1, a_2, a_3 \rangle</md> and <md>b = \langle b_1, b_2, b_3 \rangle</md>, then the dot product of <m>a</m>
+    If <m>a = \langle a_1, a_2, a_3 \rangle</m> and <m>b = \langle b_1, b_2, b_3 \rangle</m>, then the dot product of <m>a</m>
 and <m>b</m> is the number <m>a \cdot b</m> given by 
 <md>a \cdot b = \vert a \vert \vert b \vert \cos \theta = a_1b_1 + a_2b_2 + a_3b_3</md>
 here <m>\theta</m> is the angle between <m>a</m> and <m>b</m>.
@@ -509,12 +525,13 @@ here <m>\theta</m> is the angle between <m>a</m> and <m>b</m>.
     <p>
       Scalar projection is the length of the projection of one vector onto another.
       Mathematically, the scalar projection of <m>\vec{a}</m> onto <m>\vec{b}</m> is given by
-      <md>\text{comp}_{\vec{b}} \vec{a} = \frac{\vec{a} \cdot \vec{b}}{\vert \vec{b} \vert}</md>
+      <md>\text{comp}_{\mathbf{b}} \mathbf{a} = \frac{\vec{a} \cdot \vec{b}}{\vert \vec{b} \vert}</md>
     </p>
     <p>
        Vector projection is the projection of one vector onto another as a vector.
        Mathematically, the vector projection of <m>\vec{a}</m> onto <m>\vec{b}</m> is given by
-       <md>\text{proj}_{\vec{b}} \vec{a} = \frac{\vec{a} \cdot \vec{b}}{\vert \vec{b} \vert^2} \vec{b} \quad \text{or equivalently} \quad \text{proj}_{\vec{b}} \vec{a} = \left(\text{comp}_{\vec{b}} \vec{a}\right) \hat{b}</md>
+       <md>\text{proj}_{\mathbf{b}} \mathbf{a} = \frac{\vec{a} \cdot \vec{b}}{\vert \vec{b} \vert^2} \vec{b}  \\
+        \text{ or equivalently } \quad \text{proj}_{\mathbf{b}} \mathbf{a} = \left(\text{comp}_{\mathbf{b}} \mathbf{a}\right) \hat{b}</md>
        </p>
 
   <example>
@@ -550,149 +567,14 @@ here <m>\theta</m> is the angle between <m>a</m> and <m>b</m>.
             <md>\vec{a} \cdot \vec{b} = 1 \cdot 4 + 2 \cdot 5 + 3 \cdot 6 = 32</md>
             <md>\vert \vec{b} \vert = \sqrt{4^2 + 5^2 + 6^2} = \sqrt{77}</md>
             Therefore, the scalar projection is
-            <md>\text{comp}_{\vec{b}} \vec{a} = \frac{\vec{a} \cdot \vec{b}}{\vert \vec{b} \vert} = \frac{32}{\sqrt{77}}</md>
+            <md>\text{comp}_{\mathbf{b}} \mathbf{a} = \frac{\vec{a} \cdot \vec{b}}{\vert \vec{b} \vert} = \frac{32}{\sqrt{77}}</md>
             The vector projection is
-            <md>\text{proj}_{\vec{b}} \vec{a} = \frac{\vec{a} \cdot \vec{b}}{\vert \vec{b} \vert^2} \vec{b} = \frac{32}{77} \langle 4, 5, 6 \rangle = \left\langle \frac{128}{77}, \frac{160}{77}, \frac{192}{77} \right\rangle</md>
+            <md>\text{proj}_{\mathbf{b}} \mathbf{a} = \frac{\vec{a} \cdot \vec{b}}{\vert \vec{b} \vert^2} \vec{b} = \frac{32}{77} \langle 4, 5, 6 \rangle = \left\langle \frac{128}{77}, \frac{160}{77}, \frac{192}{77} \right\rangle</md>
           </p>
         </solution>
        </example>
   </subsubsection>
 
-
-
-
- <exercises xml:id="exercises-dot_product">
-        <exercise>
-          <statement>
-            <p>
-              Find the dot product of the following vectors:
-              <ol>
-                <li><m>\vec{a} = \langle -2, 3 \rangle</m> and <m>\vec{b} = \langle 2, 5 \rangle</m></li>
-                <li><m>\vec{a} = \langle 1, 2, 3 \rangle</m> and <m>\vec{b} = \langle 4, 5, 6 \rangle</m></li>
-                <li><m>\vec{a} = \langle 2, 3, 4 \rangle</m> and <m>\vec{b} = \langle 5, 6, 7 \rangle</m></li>
-                  <li><m>\vec{a} = 3\hat {i} + 4\hat {j} + 5\hat {k}</m> and <m>\vec{b} = 2\hat {i} + 3\hat {j} + 4\hat {k}</m></li>
-              </ol>
-            </p>
-          </statement>
-        </exercise>
-
-        <exercise>
-          <statement>
-            <p>
-              <ol>
-                <li>
-                  <p>
-                     Find the angles at the vertices of a triangle at points <m>A = (1, 2, 3)</m>, <m>B = (4, 5, 6)</m>, and <m>C = (7, 8, 9)</m>.
-                  </p>
-                </li>
-                <li>
-                  <p>
-                    Find the angles at the vertices of a triangle at points <m>A = (1, 2)</m>, <m>B = (4, 5)</m>, and <m>C = (7, 8)</m>.
-                  </p>
-                </li>
-              </ol>
-              </p>
-          </statement>
-        </exercise>
-
-        <exercise>
-          <statement>
-            <p>
-              Determine whether the given vectors are orthogonal, parallel, or neither.
-              <ol>
-                <li>
-                  <p>
-                    <m>\vec{a} = \langle 1, 2, 3 \rangle</m> and <m>\vec{b} = \langle 4, 5, 6 \rangle</m>
-                  </p>
-                </li>
-                <li>
-                  <p>
-                    <m>\vec{a} = \langle -2, 3, -4 \rangle</m> and <m>\vec{b} = \langle 5, -6, 7 \rangle</m>
-                  </p>
-                </li>
-                <li>
-                  <p>
-                    <m>\vec{a} = \langle 4, 6 \rangle</m> and <m>\vec{b} = \langle -3, 2 \rangle</m>
-                  </p>
-                </li>
-                <li>
-                  <p>
-                    <m>\vec{a} = - 2\hat{i} + 3\hat{j} + 4\hat{k}</m> and <m>\vec{b} = 4\hat{i} - 6\hat{j} + 8\hat{k}</m>
-                  </p>
-                </li>
-              </ol>
-            </p>
-          </statement>
-        </exercise>
-
-        <exercise>
-          <statement>
-            <p>
-              Find the scalar and vector projections of <m>\vec{a} = \langle 2, 3, 4 \rangle</m> onto <m>\vec{b} = \langle 5, 6, 7 \rangle</m>.
-            </p>
-          </statement>
-        </exercise>
-
-        <exercise>
-          <statement>
-            <p>
-              Determine if the given triangle is right-angled.  
-              <ol>
-                <li>
-                  <p>
-                    <m>A = (1, 2, 3)</m>, <m>B = (4, 5, 6)</m>, and <m>C = (7, 8, 9)</m>
-                  </p>
-                </li>
-                <li>
-                  <p>
-                    <m>A = (1, 2)</m>, <m>B = (4, 5)</m>, and <m>C = (7, 8)</m>
-                  </p>
-                </li>
-              </ol>
-            </p>
-          </statement>
-        </exercise>
-
-        <exercise>
-          <statement> 
-            <p>
-              Find the angle between the given lines. 
-              <ol>
-                <li>
-                  <p>
-                    <m>L_1: \frac{x-1}{2} = \frac{y-2}{3} = \frac{z-3}{4}</m> and <m>L_2: \frac{x-4}{5} = \frac{y-5}{6} = \frac{z-6}{7}</m>
-                  </p>
-                </li>
-                <li>
-                  <p>
-                    <m>x+2y=7</m> and <m>2x-y=3</m>
-                  </p>
-                </li>
-              </ol>
-            </p>
-          </statement>
-        </exercise>
-
-        <exercise>
-          <statement>
-            <p>
-              Find the scalar and vector projections of <m>\vec{a}</m> onto <m>\vec{b}</m>.
-              <ol>
-                <li>
-                  <p>
-                    <m>\vec{a} = \langle 3, 6, -2 \rangle</m> and <m>\vec{b} = \langle 4, 5, 6 \rangle</m>
-                  </p>
-                </li>
-                <li>
-                  <p>
-                    <m>\vec{a} = \langle -2, 3, -4 \rangle</m> and <m>\vec{b} = \langle 5, -6, 7 \rangle</m>
-                  </p>
-                </li>
-              </ol>
-            </p>
-          </statement>
-        </exercise>
-       </exercises>
 </subsection>
 
 
@@ -924,7 +806,7 @@ here <m>\theta</m> is the angle between <m>a</m> and <m>b</m>.
       </md>
       Therefore, the area of the parallelogram is
       <md>
-        \left\|\vec{AB} \times \vec{AD}\right\| = 16
+        \left|\vec{AB} \times \vec{AD}\right| = 16
       </md>
     </p>
   </solution>
@@ -948,11 +830,11 @@ here <m>\theta</m> is the angle between <m>a</m> and <m>b</m>.
       The volume of the parallelepiped is the absolute value of the scalar triple product:
       <md>
         \left| \vec{AB} \cdot (\vec{AC} \times \vec{AD}) \right| =
-        \left| \begin{vmatrix}
+        \begin{vmatrix}
           1 &amp; 0 &amp; 0 \\
           0 &amp; 1 &amp; 0 \\
           0 &amp; 0 &amp; 1
-        \end{vmatrix} \right| = 1
+        \end{vmatrix}  = 1
       </md>
     </p>
   </solution> 

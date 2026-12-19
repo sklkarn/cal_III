@@ -1,14 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-deriv-integ" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Vector Calculus</title>
+  <title>Derivatives &amp; Integration</title>
 
 <introduction>
   <p>
-    In this section, we will explore the derivatives and integrals of vector functions.  
-    
-    Derivatives and integrals of vector functions are important concepts in vector calculus 
-    and have many applications in physics, particularly in mechanics, electromagnetism, and 
+    Vector functions have many applications in physics, particularly in mechanics, electromagnetism, and 
     fluid dynamics.
   </p>
 
@@ -89,26 +86,22 @@
     </statement>
   </theorem>
   
-  <example>
-    <statement>
-      <p>
-        Let <m>\mathbf{r(t)} = \langle t^2, \sin(t), e^t \rangle</m>. Then the derivative of <m>\mathbf{r}</m> is:
-        <md> \mathbf{r'(t)} = \langle 2t, \cos(t), e^t \rangle </md>
-        This means that at any point <m>t</m>, the rate of change of the vector function is given by the vector <m>\langle 2t, \cos(t), e^t \rangle</m>.  
-      </p>
-    </statement>
-  </example>
 
-  <example>
-    <statement>
-      <p>
+  <p>
+      Let <m>\mathbf{r(t)} = \langle t^2, \sin(t), e^t \rangle</m>. 
+      Then the derivative of <m>\mathbf{r}</m> is:
+        <md> \mathbf{r'(t)} = \langle 2t, \cos(t), e^t \rangle </md>
+        This means that at any point <m>t</m>, the rate of change of the vector function 
+        is given by the vector <m>\langle 2t, \cos(t), e^t \rangle</m>.  
+  </p>
+
+<p>
         Let <m>\mathbf{r(t)} = \langle t^3, \ln(t), \sqrt{t} \rangle</m>. Then the derivative of <m>\mathbf{r}</m> is:
         <md> \mathbf{r'(t)} = \langle 3t^2, \frac{1}{t}, \frac{1}{2\sqrt{t}} \rangle </md>
         This means that at any point <m>t</m>, the rate of change of the vector function is given by the vector <m>\langle 3t^2, \frac{1}{t}, \frac{1}{2\sqrt{t}} \rangle</m>.  
       </p>
-    </statement>
-  </example>
 
+ 
   <example>
     <statement>
       <p>
@@ -163,7 +156,8 @@
     <example>
     <statement>
       <p>
-       Find the derivative of the vector function <m>\mathbf{r(t)} = \langle t^2+1, \sin(t), e^t \rangle</m>.
+       Find the derivative of the vector function 
+       <md>\mathbf{r(t)} = \langle t^2+1, \sin(t), e^t \rangle</md>.
       </p>
     </statement>
     <solution>
@@ -177,14 +171,17 @@
   <example>
     <statement>
       <p>
-        Find the derivative of the vector function <m>\mathbf{r(t)} = (1+\cos(t))\mathbf{i} + (2+\sin(t))\mathbf{j} + t^2\mathbf{k}</m>.
+        Find the derivative and integration of the vector function 
+        <md>\mathbf{r(t)} = (1+\cos(t))\mathbf{i} + (2+\sin(t))\mathbf{j} + t^2\mathbf{k}</md>.
       </p>
     </statement>
     <solution>
       <p>
         The derivative of <m>\mathbf{r(t)}</m> is given by:
-        <md> \mathbf{r'(t)} = \frac{d}{dt} \langle 1+\cos(t), 2+\sin(t), t^2 \rangle = \langle -\sin(t), \cos(t), 2t \rangle </md>
-          <md> \int \mathbf{r(t)} dt = \int \langle t^2, \sin(t), e^t \rangle dt = \langle \frac{t^3}{3}, -\cos(t), e^t \rangle + \mathbf{C} </md>
+        <md> 
+          \mathbf{r'(t)} = \frac{d}{dt} \langle 1+\cos(t), 2+\sin(t), t^2 \rangle = \langle -\sin(t), \cos(t), 2t \rangle \\
+        \text{ or, } \quad \int \mathbf{r(t)} dt = \int \langle t^2, \sin(t), e^t \rangle dt = \langle \frac{t^3}{3}, -\cos(t), e^t \rangle + \mathbf{C} 
+          </md>
         where <m>\mathbf{C}</m> is a constant vector of integration.
       </p>
       

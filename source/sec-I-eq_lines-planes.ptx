@@ -191,7 +191,7 @@
               The normal vectors to the planes are <m>\vec{n}_1 = \langle 2, -1, 4 \rangle</m> and <m>\vec{n}_2 = \langle 1, 2, -2 \rangle</m>.
               Therefore, the angle between the planes is 
               <md>
-              <mrow>  \theta \amp  = \arccos\left(\frac{\vec{n}_1 \cdot \vec{n}_2}{\|\vec{n}_1\|\|\vec{n}_2\|}\right)</mrow>
+              <mrow>  \theta \amp  = \arccos\left(\frac{\vec{n}_1 \cdot \vec{n}_2}{|\vec{n}_1 | |\vec{n}_2|}\right)</mrow>
               <mrow> \amp = \arccos\left(\frac{2 - 2 - 8}{\sqrt{21}\sqrt{9}}\right)</mrow> 
               <mrow> \amp = \arccos\left(\frac{8}{3\sqrt{21}}\right) \approx 0.835 \text{ radians}</mrow>
              </md>

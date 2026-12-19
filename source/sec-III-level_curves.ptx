@@ -5,9 +5,8 @@
 
 <introduction>
   <p>
-    In this section, we will explore level curves of functions of two variables. 
-    A <term>level curve</term> of a function <m>f(x, y)</m> is the set of all points <m>(x, y)</m> 
-    in the domain of <m>f</m> such that <m>f(x, y) = k</m> for some constant <m>k</m>. 
+   A <term>level curve</term> of a function <m>f(x, y)</m> is the set of all points <m>(x, y)</m> 
+    in the domain of <m>f</m> such that <md>f(x, y) = k</md> for some constant <m>k</m>. 
     Level curves are useful for visualizing the behavior of a function in two dimensions.
   </p>
       <image source="level_curve.png" width="30%"/>
