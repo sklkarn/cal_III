@@ -9,10 +9,8 @@
     and apply them to various problems in multivariable calculus.  
     If <m>z = f(x, y)</m>, we write 
     <md>
-      fx(x, y) = fx = \frac{\partial f}{\partial x} =  \frac{\partial z}{\partial x} 
-    </md>
-    <md>
-      \text{and} \quad  fy(x, y) = fy = \frac{\partial f}{\partial y} =  \frac{\partial z}{\partial y} 
+      fx(x, y) =  \frac{\partial f}{\partial x} =  \frac{\partial z}{\partial x} =fx  \\
+        \text{and} \quad  fy(x, y)  = \frac{\partial f}{\partial y} =  \frac{\partial z}{\partial y} = fy
     </md>
      </p>
 

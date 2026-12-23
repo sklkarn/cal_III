@@ -4,52 +4,298 @@
  <title>Maxima and Minima </title>
 
  <introduction>
+  
   <p>
-     Local maxima and minima of a two-variable function <m>f(x, y)</m> occur at critical points where the tangent 
-     plane is horizontal (or does not exist). To classify whether a critical point is a local maximum, 
-     local minimum, or saddle point, we use the Second Derivative Test.
+    Maxima and minima refer to the highest and lowest values attained by a 
+    function of two or more independent variables within a given domain or region. 
+    Consider a function of two variables:
+        <md>
+            z=f(x,y)
+        </md>
+        The maximum and minimum values describe the highest and lowest points on the
+        surface represented by this function.
   </p>
   <p>
-    <ul>
+    Local maxima and minima of a two-variable function <m>f(x, y)</m> occur at critical points 
+    where the tangent plane is horizontal (or does not exist). To classify whether a critical 
+    point is a local maximum, local minimum, or saddle point, we use the Second Derivative Test.
+  </p>
+
+  <p>
+    <ol>
       <li>
-        <p>
-          Finding Critical Points: 
-          A point <m>(a, b)</m> in the domain of <m>f</m> is a
-                    critical point if either:Both first partial derivatives equal zero
-                    simultaneously (making <m>\nabla f(a, b) = \langle 0, 0 \rangle</m> and the
-                    tangent plane horizontal):
-                    <md>
-                        f_{x}(a, b) = 0 \qquad \text{and}\qquad f_{y}(a, b) = 0
-                    </md>
-          At least one of <m>f_{x}(a, b)</m> or <m>f_{y}(a, b)</m> fails to exist.Note:
-                    Every local maximum or minimum at an interior point occurs at a critical point,
-                    though not every critical point is an extremum.
+        <title>Local Maximum</title>      
+            <p>
+      A function <m>f(x,y)</m> is said to have a local maximum at the point <m>(a,b)</m> if
+                        <md>
+                            \boxed{f(a,b)\geq f(x,y)}
+                        </md>
+                        for all points <m>(x,y)</m> in some neighborhood of <m>(a,b)</m>.
+                    </p>
+          
+                    <p>
+                        In simple words, a function has a local maximum at a point if its value is
+                        greater than or equal to the values at all nearby points.
+                    </p>
+                    <p>
+                     For example:  Consider
+                                            <md>
+                                                f(x,y)=10-x^{2}-y^{2}
+                                            </md>
+                                            At the point <m>(0,0)</m>,
+                                            <md>
+                                                f(0,0)=10
+                                            </md>
+                                            Since <m>x^{2}+y^{2}\geq 0</m>,
+                                            <md>
+                                                10-x^{2}-y^{2}\leq 10
+                                            </md>
+                                            Therefore, the function has a local maximum at <m>(0,0)</m>, with maximum value
+                                            <md>
+                                                \boxed{f(0,0)=10}
+                                            </md>
+                    </p>
+           </li>
+           <li>
+            <title>Local Minimum</title>
+                          <p>
+                                A function <m>f(x,y)</m> is said to have a local minimum at the point
+                                <m>(a,b)</m> if
+                                <md>
+                                    \boxed{f(a,b)\leq f(x,y)}
+                                </md>
+                                for all points <m>(x,y)</m> in some neighborhood of <m>(a,b)</m>.
+                            </p>
+              
+                            <p>
+                                In simple words, a function has a local minimum at a point if its value is
+                                smaller than or equal to the values at all nearby points.
+                            </p>
+    <p>
+      For example: Consider
+            <md>
+                f(x,y)=x^{2}+y^{2}+5
+            </md>
+            At the point <m>(0,0)</m>,
+            <md>
+                f(0,0)=5
+            </md>
+            Since <m>x^{2}+y^{2}\geq 0</m>,
+            <md>
+                x^{2}+y^{2}+5\geq 5
+            </md>
+            Therefore, the function has a local minimum at <m>(0,0)</m>, with minimum value
+            <md>
+                \boxed{f(0,0)=5}
+            </md>
+    </p>
+           </li>
+           <li>
+            <title>Absolute (Global) Maximum</title>
+                     <p>
+                                A function <m>f(x,y)</m> has an absolute maximum at <m>(a,b)</m> if
+                                <md>
+                                    \boxed{f(a,b)\geq f(x,y)}
+                                </md>
+                                for every point <m>(x,y)</m> in the entire domain of the function.
+                            </p>
+              
+                            <p>
+                                In other words, the function value at <m>(a,b)</m> is the greatest value
+                                over the entire domain.
+                            </p>
+               </li>
+               <li>
+                <title>Absolute (Global) Minimum</title>
+                    <p>
+                                              A function <m>f(x,y)</m> has an absolute minimum at <m>(a,b)</m> if
+                                              <md>
+                                                  \boxed{f(a,b)\leq f(x,y)}
+                                              </md>
+                                              for every point <m>(x,y)</m> in the entire domain of the function.
+                                          </p>
+                    
+                                          <p>
+                                              In other words, the function value at <m>(a,b)</m> is the smallest value
+                                              over the entire domain.
+                                          </p>
+               </li>
+               <li>
+               <title>Saddle Point</title>
+               <p>
+                A saddle point is a stationary point where the function increases 
+               in some directions and decreases in other directions. 
+               It is neither a local maximum nor a local minimum.
+               </p>
+             
+                <p>
+                                For example:    Consider
+                                    <md>
+                                        f(x,y)=x^{2}-y^{2}
+                                    </md>
+                                    The first-order partial derivatives are
+                                    <md>
+                                        f_{x}=2x,\qquad f_{y}=-2y
+                                    </md>
+                                    At <m>(0,0)</m>,
+                                    <md>
+                                        f_{x}(0,0)=0,\qquad f_{y}(0,0)=0
+                                    </md>
+                                    However, along the <m>x</m>-axis (<m>y=0</m>):
+                                    <md>
+                                        f(x,0)=x^{2}\geq 0
+                                    </md>
+                                    Along the <m>y</m>-axis (<m>x=0</m>):
+                                    <md>
+                                        f(0,y)=-y^{2}\leq 0
+                                    </md>
+                                    Thus, the function increases in one direction and decreases in another.
+                                </p>
+                
+                                <p>
+                                    Therefore, <m>(0,0)</m> is a saddle point.
+                                </p>
+                       </li>
+                       <li>
+                        <title>Critical Points</title>
+                                           <p>
+                                                    To find the possible locations of maxima, minima, and saddle points, we
+                                                    first determine the critical points of the function.
+                                                </p>
+                        
+                                                <p>
+                                                    For a differentiable function of two variables,
+                                                    <md>
+                                                        z=f(x,y)
+                                                    </md>
+                                                    the critical points occur where
+                                                    <md>
+                                                        \boxed{f_x(x,y)=0}
+                                                    </md>
+                                                    and
+                                                    <md>
+                                                        \boxed{f_y(x,y)=0}
+                                                    </md>
+                                                    Alternatively, critical points may occur where one or both partial
+                                                    derivatives do not exist.
+                                                </p>
+                        
+                                                <p>
+                                                    The equations
+                                                    <md>
+                                                        f_{x}=0,\qquad f_{y}=0
+                                                    </md>
+                                                    are called the <term>first-order conditions</term> for finding stationary points.
+                                                </p>
+                       </li>
+                       <li>
+                        <title>Second Derivative Test</title>
+                                             <p>
+                          After finding the critical points, we use the second derivative test to
+                         determine whether a critical point is a local maximum, local minimum, or
+                           saddle point.
+                          </p>
+                          
+                          <p>
+               For a function <m>f(x,y)</m>, define
+                   <md>
+                      \boxed{D=f_{xx}f_{yy}-(f_{xy})^2}
+                      </md>
+                   where <m>f_{xx}</m> is the second partial derivative with respect to
+                     <m>x</m>.
+                      <m>f_{yy}</m> is the second partial derivative with respect to <m>y</m>.
+                         <m>f_{xy}</m> is the mixed partial derivative.
+                  At a critical point <m>(a,b)</m>, the following conditions apply:
+                </p>
+             <p>
+  <md>
+    <mrow>
+      \text{ Condition } \amp \amp \text{ Result } 
+    </mrow>
+    <mrow>
+      D \gt 0 \text{ and } f_{xx}\gt 0 \amp \amp \text{ Local minimum (bowl opening upward) } 
+    </mrow>
+    <mrow>
+      D &gt; 0 \text{ and }  f_{xx}&lt;0 \amp \amp \text{ Local maxima (Dome opening downward) } 
+    </mrow>
+     <mrow>
+     D &lt; 0 \amp \amp \text{ Saddle point (Curves up in one direction, down in another) } 
+    </mrow>
+    <mrow>
+     D=0 \amp \amp \text{ Test is inconclusive (Higher-order or direct behavior check needed) } 
+    </mrow>
+  </md>
+</p>
+     </li>
+    </ol>
+  </p>
+
+<example>
+  <statement>
+    <p>
+            Find and classify the critical points of
+            <md>
+                f(x,y)=x^{2}+y^{2}-4x-6y+13
+            </md>
         </p>
-      </li>
-      <li>
-        <p>
-          The Second Derivative Test: 
-          Suppose the second partial derivatives of <m>f</m> are
-                    continuous near a critical point <m>(a, b)</m> where <m>f_{x}(a, b) = 0</m> and
-                    <m>f_{y}(a, b) = 0</m>.
-                    Compute the discriminant (or Hessian determinant) <m>D</m> at <m>(a, b)</m>:
-                    <md>
-                        D = D(a, b) = f_{xx}(a, b)\,f_{yy}(a, b) - \bigl[f_{xy}(a, b)\bigr]^{2}
-                    </md>
+  </statement>
+  <solution>
+    <p>
+            Step 1: Calculate first-order partial derivatives.
+            <md>
+                f_{x}=2x-4 \\
+                  f_{y}=2y-6
+            </md>
+            Step 2: Find critical points.
         </p>
-      </li>
-    </ul>
-    If <m>D \gt 0 </m> and <m>f_{xx}(a, b) \gt 0</m> gives point <m>(a,b)</m> as Local minimum (bowl opening upward). 
-  </p>
-  <p>
-     If <m>D \gt 0 </m> and <m>f_{xx}(a, b) \lt 0</m> gives point <m>(a,b)</m> as Local maxima (Dome opening downward).
-  </p>
-  <p>
-     If <m>D \lt 0 </m> then it gives point <m>(a,b)</m> as Saddle point (Curves up in one direction, down in another).
-  </p>
-   <p>
-     If <m>D = 0 </m> then it is inconclusive (Higher-order or direct behavior check needed).
-  </p>
+    
+        <p>
+            Setting both derivatives equal to zero:
+            <md>
+                2x-4=0\Rightarrow x=2 \\
+                  2y-6=0\Rightarrow y=3
+            </md>
+             Therefore, the critical point is
+            <md>
+                (2,3)
+            </md>
+            Step 3: Calculate second-order partial derivatives.
+            <md>
+                f_{xx}=2,\qquad f_{yy}=2
+            </md>
+            <md>
+                f_{xy}=0
+            </md>
+            Step 4: Calculate the discriminant.
+            <md>
+                D=f_{xx}f_{yy}-(f_{xy})^{2} \\
+                   D=(2)(2)-0^{2}=4
+            </md>
+             Since
+            <md>
+                D &gt; 0\quad\text{ and }\quad f_{xx} &gt; 0
+            </md>
+            the function has a local minimum at <m>(2,3)</m>.
+        </p>
+    
+        <p>
+            Step 5: Calculate the minimum value.
+            <md>
+                f(2,3)=2^{2}+3^{2}-4(2)-6(3)+13   =4+9-8-18+13
+            </md>
+                       <md>
+                \boxed{f(2,3)=0}
+            </md>
+            Therefore, the function has a minimum value of 0 at the point (2, 3).
+            In this example, it is also an absolute minimum.
+        </p>
+  </solution>
+</example>
+
+
+
+
+
 
   <example>
     <statement>
@@ -102,7 +348,12 @@
                 Since <m>D \gt 0</m> and <m>f_{xx} \gt 0</m>, <m>f</m> has a local minimum at
                 <m>(1, 1)</m> with value <m>f(1, 1) = 1 + 1 - 3 = -1</m>.
       </p>
-      <p>
+     
+    </solution>
+  </example>
+
+  <note>
+     <p>
         <alert>Absolute Extrema on Closed, Bounded Regions:</alert> 
         To find the absolute maximum and minimum of a continuous function 
         <m>f(x, y)</m> on a closed, bounded region <m>R</m> (analogous to the closed interval method 
@@ -111,102 +362,416 @@
         curves or substituting boundary equations into <m>f</m>).Compare all values from Steps 1 and 2: 
         the largest value is the absolute maximum, and the smallest is the absolute minimum.
       </p>
-    </solution>
-  </example>
+  </note>
+  <theorem xml:id="thm-">
+    <statement>
+     <p>
+               If a function <m>f(x,y)</m> has a local maximum or minimum at an interior
+               point <m>(a,b)</m>, and its first-order partial derivatives exist there,
+               then
+               <md>
+                   \boxed{f_x(a,b)=0,\qquad f_y(a,b)=0}
+               </md>
+               This is known as the First Derivative Test Condition (necessary condition).
+           </p>
+     
+           <p>
+               However, satisfying these equations does not guarantee a maximum or minimum.
+               The second derivative test helps classify the critical points.
+           </p>
+    </statement>
+  </theorem>
+  
  </introduction>
     
 
     <subsection xml:id="subsec-lagrange-mult">
       <title>Lagrange Multipliers</title>
       <p>
-                 The method of Lagrange multipliers finds local maxima and minima of a smooth objective function <m>f(x, y)</m> 
-            (or <m>f(x, y, z)</m>) subject to an equality constraint <m>g(x, y) = k</m> (or <m>g(x, y, z) = k</m>). 
-            Rather than solving the constraint equation explicitly for one variable and substituting, which is 
-            often messy or impossible. You introduce an auxiliary scalar <m>\lambda</m> (the Lagrange multiplier) 
-            to locate points where the gradient vectors <m>\nabla f</m> and <m>\nabla g</m>
-                        are parallel, enforcing tangency between the level sets of <m>f</m> and the
-                        constraint. 
-          </p>
-          
+                In multivariable calculus, many optimization problems involve finding the
+                maximum or minimum value of a function subject to certain restrictions or
+                conditions. These restrictions are called constraints.
+            </p>
+      
+            <p>
+                For example, we may want to find the maximum area of a rectangle when its
+                perimeter is fixed or the maximum volume of a box subject to a fixed surface
+                area.
+            </p>
+      
+            <p>
+                The Method of Lagrange Multipliers is a systematic technique used to solve
+                such constrained optimization problems without explicitly solving the
+                constraint equation for one variable.
+            </p>
+      
+            <p>
+                Suppose we want to maximize or minimize an objective function
+                <md>
+                    f(x,y)
+                </md>
+                subject to the constraint
+                <md>
+                    g(x,y)=k,
+                </md>
+                where <m>k</m> is a constant.
+            </p>
+      
+            <p>
+                The method introduces an auxiliary variable called the Lagrange multiplier,
+                denoted by <m>\lambda</m>, and uses the condition
+                <md>
+                    \boxed{\nabla f=\lambda\nabla g}
+                </md>
+                This equation indicates that, at a constrained maximum or minimum (under
+                suitable regularity conditions), the gradient vectors of the objective
+                function and the constraint function are parallel.
+            </p>
+      
+            <p>
+                Geometrically, this means that the level curve of the objective function is
+                tangent to the constraint curve at the point of optimization.
+            </p>
+      
+            <p>
+                For functions of three variables, the same method applies:
+                <md>
+                    f(x,y,z)
+                </md>
+                subject to
+                <md>
+                    g(x,y,z)=k.
+                </md>
+                The Lagrange multiplier condition remains
+                <md>
+                    \boxed{\nabla f=\lambda\nabla g}
+                </md>
+                Thus, the method provides a powerful approach to solving optimization
+                problems involving two or more independent variables.
+            </p>
+      
+            <p>
+                In summary: The method of Lagrange multipliers helps us find constrained
+                maximum and minimum values by using gradients and an auxiliary variable
+                <m>\lambda</m>, rather than reducing a multivariable problem to a
+                single-variable problem.
+            </p>   
 
       <sidebyside widths="45% 45%">
          <image source="lagrang-multi.png" />
           <image source="lagrang-multi_2.png" />
       </sidebyside> 
    
-      <p>
-        Geometric Intuition: Consider maximizing or minimizing <m>f(x, y)</m> along a constraint curve <m>g(x, y) = c</m>: 
-        The illustration above visualizes this concept both in 3D and 2D: The Objective Function <m>(z=f(x,y))</m>: 
-        The curved surface represents the function you want to optimize. The Constraint Curve <m>(g(x,y)=c)</m>: 
-        The blue circle represents the constraint, which restricts the possible values of <m>x</m> and <m>y</m>. 
-        The Geometry of Tangency: At the optimal point (the maximum, <m>P</m>), the level curves of the objective function 
-        <m>(f)</m> are tangent to the constraint curve <m>(g)</m>. Gradient Vectors: At this point of tangency, 
-        the gradient of the objective function (<m>\nabla f</m>, in red) and the gradient of the constraint function 
-        (<m>\nabla g</m>, in blue) must be parallel. This means one is a scalar multiple of the other, represented by the 
-        Lagrange multiplier equation: <m>\nabla f = \lambda \nabla g</m>. This geometric relationship allows us to convert 
-        a constrained optimization problem into a system of equations that can be solved algebraically, 
-        making it an indispensable tool in fields like economics, physics, and engineering.
-          </p>
+     <p>
+              Suppose we want to find the maximum or minimum value of an objective
+              function
+              <md>
+                  f(x,y)
+              </md>
+              subject to an equality constraint
+              <md>
+                  g(x,y)=k
+              </md>
+                 </p>
+<p>
+   where: <m>f(x,y)</m> is the objective function to be maximized or
+              minimized.
+               <m>g(x,y)=k</m> is the constraint equation.
+               <m>\lambda</m> is called the Lagrange multiplier.
+</p>
+<p>
+  Instead of solving the constraint equation for one variable and substituting
+              it into the objective function, we use the following condition:
+              <md>
+                  \boxed{\nabla f=\lambda\nabla g}
+              </md>
+              This means that the gradient vectors of the objective function and the
+              constraint function are parallel at a constrained extremum, under the usual
+              regularity conditions.
+</p>
 
+                
         <p>
-          At an interior extreme point along the smooth constraint <m>g(x, y) = c</m>
-                    (where <m>\nabla g \neq \mathbf{0}</m>), the level curve <m>f(x, y) = k</m>
-                    reaches its highest or lowest accessible value by touching <m>g(x, y) = c</m>
-                    tangentially.
-                    Because gradients are perpendicular to level curves/surfaces, a tangency point
-                    forces <m>\nabla f</m> and <m>\nabla g</m> to be parallel:
+          <term>Mathematical Formulation: </term> 
+         For two variables, let
                     <md>
-                        \nabla f(x, y) = \lambda \nabla g(x, y), \qquad g(x, y) = c
+                        f(x,y)=\text{Objective function}
                     </md>
-                    In scalar component form for two variables, this gives a system of three
-                                        equations in three unknowns <m>(x, y, \lambda)</m>:
-                                        <md>f_{x}(x, y) = \lambda g_{x}(x, y)</md>
-                                        <md>f_{y}(x, y) = \lambda g_{y}(x, y)</md> 
-                                        <md>g(x, y) = c</md> 
-                  (For three variables  <m>x, y, z</m>, add <m>f_{z} = \lambda g_{z}</m>, giving four equations in four
-                                        unknowns.)
+                    subject to
+                    <md>
+                        g(x,y)=k
+                    </md>
+                    The gradients are
+                    <md>
+                        \nabla f= \left\langle \frac{\partial f}{\partial x}, \frac{\partial f}{\partial y}\right\rangle
+                    </md>
+                    and
+                    <md>
+                        \nabla g= \left\langle \frac{\partial g}{\partial x}, \frac{\partial g}{\partial y}\right\rangle
+                    </md>
+                    Using the Lagrange multiplier condition,
+                    <md>
+                        \nabla f=\lambda\nabla g
+                    </md>
+                    we obtain
+                    <md>
+                        \boxed{\frac{\partial f}{\partial x} =\lambda\frac{\partial g}{\partial x}}
+                    </md>
+                    <md>
+                        \boxed{\frac{\partial f}{\partial y} =\lambda\frac{\partial g}{\partial y}}
+                    </md>
+                    Together with the constraint,
+                    <md>
+                        \boxed{g(x,y)=k}
+                    </md>
+                    we have three equations with three unknowns: <m>x,y,\lambda</m>.
         </p>
 
         <p>
-          <alert>Step-by-Step Solution Procedure</alert> 
-          <ul>
-            <li>
-              <p>
-                Identify <m>f</m>, <m>g</m>, and <m>c</m>: Rewrite the constraint cleanly as
-                                <m>g(x, y) = c</m> (or <m>g(x, y, z) = c</m>).
-              </p>
-            </li>
-            <li>
-              <p>
-                Compute gradients: Find <m>\nabla f = \langle f_{x}, f_{y} \rangle</m> and
-                                <m>\nabla g = \langle g_{x}, g_{y} \rangle</m>.
-              </p>
-            </li>
-            <li>
-              <p>
-                Set up the system of equations: Write <m>\nabla f = \lambda \nabla g</m>
-                                component-by-component alongside the constraint equation <m>g = c</m>.
-              </p>
-            </li>
-            <li>
-              <p>
-                Solve for candidate points: Avoid dividing by expressions containing variables if
-                                they could equal zero instead, factor equations so you don't lose valid
-                                solutions. Substitute relationships between <m>x</m>, <m>y</m>, and
-                                <m>\lambda</m> back into the constraint <m>g = c</m> to find all candidate
-                                points <m>(x, y)</m>.
-              </p>
-            </li>
-            <li>
-              <p>
-                Evaluate and compare: Plug every candidate point into <m>f(x, y)</m> to identify the largest value 
-                (maximum) and smallest value (minimum) on the constraint set. (When the constraint set is closed and bounded 
-                and $f$ is continuous, the Extreme Value Theorem guarantees global extrema exist among the candidates.)
-              </p>
-            </li>
-          </ul>
+          <term>Lagrange Multiplier Method in Three Variables:</term>  Suppose we want to optimize
+                    <md>
+                        f(x,y,z)
+                    </md>
+                    subject to
+                    <md>
+                        g(x,y,z)=k
+                    </md>
+                    The Lagrange multiplier condition becomes
+                    <md>
+                        \boxed{\nabla f=\lambda\nabla g}
+                    </md>
+                    Expanding,
+                    <md>
+                        \frac{\partial f}{\partial x}=\lambda\frac{\partial g}{\partial x}
+                    </md>
+                    <md>
+                        \frac{\partial f}{\partial y}=\lambda\frac{\partial g}{\partial y}
+                    </md>
+                    <md>
+                        \frac{\partial f}{\partial z}=\lambda\frac{\partial g}{\partial z}
+                    </md>
+                    Together with the constraint,
+                    <md>
+                        g(x,y,z)=k
+                    </md>
+                    These four equations can be solved to determine <m>x,y,z</m>, and
+                    <m>\lambda</m>.
         </p>
-          
+<p>
+  <term>Geometrical Interpretation: </term> Why do we use the condition
+    <md>
+        \nabla f=\lambda\nabla g?
+    </md>
+    Consider the following: 1.
+    The equation <m>f(x,y)=c</m> represents a family of level curves of the
+    objective function.
+    2.
+    The equation <m>g(x,y)=k</m> represents the constraint curve.
+    3.
+    At a constrained maximum or minimum, the relevant level curve of <m>f</m> is
+    tangent to the constraint curve.
+    4.
+    Since the gradient is perpendicular to a level curve, the two gradient vectors
+    must be parallel.
+    Therefore,
+    <md>
+        \boxed{\nabla f=\lambda\nabla g}
+    </md>
+    is the mathematical condition for tangency.
+</p>
+
+  <p>
+        <term>Step-by-Step Procedure: </term> To solve optimization problems using Lagrange
+        multipliers:
+    </p>
+  
+    <p>
+        Step 1: Identify the objective function.
+        <md>
+            f(x,y)
+        </md>
+        Step 2: Identify the constraint equation.
+        <md>
+            g(x,y)=k
+        </md>
+        Step 3: Calculate the gradient vectors.
+        <md>
+            \nabla f,\qquad \nabla g
+        </md>
+        Step 4: Apply the Lagrange multiplier condition.
+        <md>
+            \nabla f=\lambda\nabla g
+        </md>
+        Step 5: Expand into partial derivative equations.
+    </p>
+  
+    <p>
+        Step 6: Solve the equations simultaneously with the constraint equation.
+    </p>
+  
+    <p>
+        Step 7: Substitute the critical points into the objective function to
+        determine the corresponding values.
+    </p>
+  
+    <p>
+        Finally, compare the values to identify the maximum and minimum, when they
+        exist.
+    </p>
+
+<note>
+  <p>
+    The Lagrange multiplier method assumes suitable smoothness and a nonzero constraint 
+    gradient at the candidate point. It identifies candidate constrained extrema, 
+    but these must still be compared or classified. For example, if the constraint 
+    set is closed and bounded, continuous objective functions attain absolute maximum and 
+    minimum values on it.
+  </p>
+</note>
+
+
+
+
+<example>
+  <statement>
+   <p>
+           Find the maximum and minimum values of
+           <md>
+               f(x,y)=xy
+           </md>
+           subject to the constraint
+           <md>
+               x^{2}+y^{2}=8
+           </md>
+       </p>
+  </statement>
+  <solution>
+  <p>
+          Step 1: Identify the objective function and constraint.
+          Objective function:
+          <md>
+              f(x,y)=xy
+          </md>
+          Constraint:
+          <md>
+              g(x,y)=x^{2}+y^{2}=8
+          </md>
+          Step 2: Calculate the gradients.
+          For the objective function,
+          <md>
+              \nabla f= \left\langle y,x\right\rangle
+          </md>
+          For the constraint function,
+          <md>
+              \nabla g= \left\langle 2x,2y\right\rangle
+          </md>
+          Step 3: Apply the Lagrange multiplier condition.
+          <md>
+              \nabla f=\lambda\nabla g
+          </md>
+          Therefore,
+          <md>
+              \langle y,x\rangle =\lambda\langle 2x,2y\rangle
+          </md>
+          Equating the corresponding components:
+          <md>
+              y=2\lambda x \tag{1}
+          </md>
+          <md>
+              x=2\lambda y \tag{2}
+          </md>
+          The constraint equation is
+          <md>
+              x^{2}+y^{2}=8 \tag{3}
+          </md>
+          Step 4: Solve the equations.
+          Multiplying equations (1) and (2),
+          <md>
+              xy=4\lambda^{2}xy
+          </md>
+          For <m>xy\neq 0</m>,
+          <md>
+              1=4\lambda^{2}
+          </md>
+          Thus,
+          <md>
+              \lambda=\pm\frac{1}{2}
+          </md>
+          Case 1:
+      </p>
+  
+      <p>
+          For <m>\lambda=\frac{1}{2}</m>,
+          <md>
+              y=x
+          </md>
+          Substituting into the constraint:
+          <md>
+              x^{2}+x^{2}=8
+          </md>
+          <md>
+              2x^{2}=8
+          </md>
+          <md>
+              x=\pm2
+          </md>
+          Therefore, the critical points are
+          <md>
+              (2,2),\quad (-2,-2)
+          </md>
+          Case 2:
+      </p>
+  
+      <p>
+          For <m>\lambda=-\frac{1}{2}</m>,
+          <md>
+              y=-x
+          </md>
+          Substituting into the constraint:
+          <md>
+              x^{2}+(-x)^{2}=8
+          </md>
+          <md>
+              2x^{2}=8
+          </md>
+          <md>
+              x=\pm2
+          </md>
+          Therefore, the critical points are
+          <md>
+              (2,-2),\quad (-2,2)
+          </md>
+          Step 5: Calculate the maximum and minimum values.
+          Recall that
+          <md>
+              f(x,y)=xy
+          </md>
+          At <m>(2,2)</m>:
+          <md>
+              f(2,2)=2(2)=4
+          </md>
+          At <m>(-2,-2)</m>:
+          <md>
+              f(-2,-2)=(-2)(-2)=4
+          </md>
+          At <m>(2,-2)</m>:
+          <md>
+              f(2,-2)=2(-2)=-4
+          </md>
+          At <m>(-2,2)</m>:
+          <md>
+              f(-2,2)=(-2)(2)=-4
+          </md>
+          Therefore,
+          <md>
+              \boxed{\text{Maximum value}=4}
+          </md>
+          <md>
+              \boxed{\text{Minimum value}=-4}
+          </md>
+      </p>
+  </solution>
+</example>
 
           <example>
             <statement>
@@ -329,6 +894,58 @@
               </li>
             </ul>          
             </p>
+
+            <exercise>
+              <p>
+                                Find the maximum and minimum values of
+                                <md>
+                                    f(x,y)=x+y
+                                </md>
+                                subject to
+                                <md>
+                                    x^{2}+y^{2}=16.
+                                </md>
+                            </p>
+            </exercise>
+
+            <exercise>
+              <p>
+                                Find the maximum and minimum values of
+                                <md>
+                                    f(x,y)=x^{2}y
+                                </md>
+                                subject to
+                                <md>
+                                    x^{2}+y^{2}=12.
+                                </md>
+                            </p>
+            </exercise>
+
+            <exercise>
+              <p>
+                                Find the maximum and minimum values of
+                                <md>
+                                    f(x,y,z)=xyz
+                                </md>
+                                subject to
+                                <md>
+                                    x^{2}+y^{2}+z^{2}=12.
+                                </md>
+                            </p>
+            </exercise>
+
+            <exercise>
+              <p>
+                                Find the maximum value of
+                                <md>
+                                    f(x,y)=xy
+                                </md>
+                                subject to
+                                <md>
+                                    2x+3y=12.
+                                </md>
+                            </p>
+            </exercise>
     </subsection>
 
 

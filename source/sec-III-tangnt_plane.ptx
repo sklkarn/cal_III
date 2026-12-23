@@ -1,0 +1,514 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-III-tangnt_plane" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Tangent Plane and Linear Approximations</title>
+
+  <p>
+        A tangent plane is a plane that locally touches and approximates a surface
+        at a given point.
+    </p>
+  
+    <p>
+        Consider a surface:
+        <md>
+            z=f(x,y).
+        </md>
+        Suppose we want to find the tangent plane at the point
+        <md>
+            P(a,b,f(a,b)).
+        </md>
+        The equation of the tangent plane is
+        <md>
+            \boxed{ z-f(a,b)=f_x(a,b)(x-a)+f_y(a,b)(y-b) }
+        </md>
+        where: <m>f_{x}(a,b)</m> is the partial derivative with respect to
+        <m>x</m>, 
+         <m>f_{y}(a,b)</m> is the partial derivative with respect to <m>y</m>, and 
+         <m>(a,b,f(a,b))</m> is the point of tangency.
+    </p>
+
+  <p>
+    In single-variable calculus, a differentiable function <m>y = f(x)</m> has a
+        tangent line at <m>x_{0}</m> that approximates the curve locally:
+        <md>
+            L(x) = f(x_{0}) + f'(x_{0})(x - x_{0})
+        </md>
+        In multivariable calculus, a differentiable function of two variables
+        <m>z = f(x, y)</m> defines a surface <m>S</m> in <m>\mathbb{R}^{3}</m>.
+        At a point <m>P_{0}(x_{0}, y_{0}, z_{0})</m> on <m>S</m>, the best flat
+        approximation to the surface is the tangent plane.
+  </p>
+  <image source="tangent-plane.jpeg" width="50%"/>
+    <p>
+      <term>Equation of the Tangent Plane:</term>  Using the normal vector
+            <m>\mathbf{n}= \langle a, b, c \rangle</m> and point
+            <m>P_{0}(x_{0}, y_{0}, z_{0})</m>, the general scalar equation of a plane is:
+            <md>
+               \boxed{ a(x - x_{0}) + b(y - y_{0}) + c(z - z_{0}) = 0 }
+            </md>
+            Substituting <m>a = f_{x}(x_{0}, y_{0})</m>, <m>b = f_{y}(x_{0}, y_{0})</m>, and
+            <m>c = -1</m>, and solving for <m>z</m>, yields the tangent plane equation for
+            <m>z = f(x, y)</m> at <m>(x_{0}, y_{0})</m>:
+            <md>
+               \boxed{ z - z_{0} = f_{x}(x_{0}, y_{0})(x - x_{0}) + f_{y}(x_{0}, y_{0})(y - y_{0}) }
+            </md>
+    </p>
+    <p>
+      <term>Linear Approximation and Differentials:</term>
+      Rewriting the right-hand side defines the linearization (tangent plane approximation) of 
+      <m>f</m> at <m>(x_{0}, y_{0})</m>:
+            <md>
+              \boxed{ L(x, y) = f(x_{0}, y_{0}) + f_{x}(x_{0}, y_{0})(x - x_{0}) + f_{y}(x_{0}, y_{0})(y - y_{0}) }
+            </md>
+            For <m>(x, y)</m> close to <m>(x_{0}, y_{0})</m>, we write
+            <m>f(x, y) \approx L(x, y)</m>.
+            Setting <m>\Delta x = x - x_{0}</m> and <m>\Delta y = y - y_{0}</m>, the total
+            differential is:
+            <md>
+               \boxed{ dz = f_{x}(x_{0}, y_{0})\,dx + f_{y}(x_{0}, y_{0})\,dy }
+            </md>
+            which estimates the change
+            <m>\Delta z = f(x_{0} + \Delta x, y_{0} + \Delta y) - f(x_{0}, y_{0})</m> along
+            the tangent plane.
+    </p>
+    <p>
+      <term>Level Surfaces and the Gradient:</term> When a surface is defined implicitly as a level
+            surface <m>F(x, y, z) = k</m> rather than explicitly as <m>z = f(x, y)</m>, the
+            gradient vector
+            <m>\nabla F(x_{0}, y_{0}, z_{0}) = \langle F_{x}, F_{y}, F_{z} \rangle</m> is
+            normal to the surface at <m>P_{0}(x_{0}, y_{0}, z_{0})</m> (provided
+            <m>\nabla F \neq \mathbf{0}</m>).The tangent plane equation in implicit form is:
+            <md>
+                F_{x}(x_{0}, y_{0}, z_{0})(x - x_{0}) + F_{y}(x_{0}, y_{0}, z_{0})(y - y_{0}) + F_{z}(x_{0}, y_{0}, z_{0})(z - z_{0}) = 0
+            </md>
+            Setting <m>F(x, y, z) = f(x, y) - z = 0</m> recovers
+            <m>\nabla F = \langle f_{x}, f_{y}, -1 \rangle</m>, matching the explicit
+            formula above.
+    </p>
+
+
+
+<example>
+  <statement>
+    <p>
+            Find the equation of the tangent plane to the surface
+            <md>
+                z=x^{2}+y^{2}
+            </md>
+            at the point <m>(1,2,5)</m>.
+        </p>
+  </statement>
+  <solution>
+    <p>
+            Step 1: Find the partial derivatives.
+        </p>
+    
+        <p>
+            Differentiating with respect to <m>x</m>,
+            <md>
+                f_{x}=2x.
+            </md>
+            Differentiating with respect to <m>y</m>,
+            <md>
+                f_{y}=2y.
+            </md>
+            Step 2: Evaluate the partial derivatives at <m>(1,2)</m>.
+            <md>
+                f_{x}(1,2)=2(1)=2
+            </md>
+            <md>
+                f_{y}(1,2)=2(2)=4.
+            </md>
+            Step 3: Apply the tangent plane formula.
+            <md>
+                z-f(a,b)=f_{x}(a,b)(x-a)+f_{y}(a,b)(y-b)
+            </md>
+            Substituting,
+            <md>
+                z-5=2(x-1)+4(y-2).
+            </md>
+            Expanding,
+            <md>
+                z-5=2x-2+4y-8.
+            </md>
+            Therefore,
+            <md>
+                \boxed{z=2x+4y-5}
+            </md>
+            This is the required tangent plane.
+        </p>
+  </solution>
+</example>
+
+
+<example>
+  <statement>
+  <p>
+          Find the tangent plane to
+          <md>
+              z=x^{2}+xy+y^{2}
+          </md>
+          at the point <m>(1,1,3)</m>.
+      </p>
+  </statement>
+  <solution>
+    <p>
+            Step 1: Find the partial derivatives.
+            <md>
+                f_{x}=2x+y
+            </md>
+            <md>
+                f_{y}=x+2y.
+            </md>
+            Step 2: Evaluate at <m>(1,1)</m>.
+            <md>
+                f_{x}(1,1)=2(1)+1=3
+            </md>
+            <md>
+                f_{y}(1,1)=1+2(1)=3.
+            </md>
+            Step 3: Apply the formula.
+            <md>
+                z-3=3(x-1)+3(y-1).
+            </md>
+            Simplifying,
+            <md>
+                z-3=3x+3y-6.
+            </md>
+            Hence,
+            <md>
+                \boxed{z=3x+3y-3}
+            </md>
+        </p>
+  </solution>
+</example>
+
+
+<p> <term>Linear Approximation</term>
+    Linear approximation is a method of estimating the value of a function near
+    a known point using its tangent plane.
+</p>
+
+<p>
+    For a function
+    <md>
+        z=f(x,y),
+    </md>
+    the linear approximation near <m>(a,b)</m> is
+    <md>
+        \boxed{ L(x,y)=f(a,b)+f_x(a,b)(x-a)+f_y(a,b)(y-b) }
+    </md>
+    Notice that this is the same expression as the tangent plane equation.
+</p>
+
+<p>
+    The difference is in interpretation: 
+    <ul>
+      <li>
+        <p>
+          Tangent plane: Geometrical interpretation.
+        </p>
+      </li>
+      <li>
+        <p>
+           Linear approximation: Numerical estimation of function values.
+        </p>
+      </li>
+    </ul>   
+</p>
+
+<example>
+  <statement>
+   <p>
+           Use linear approximation to estimate
+           <md>
+               f(1.1,2.1)
+           </md>
+           for the function
+           <md>
+               f(x,y)=x^{2}+y^{2}.
+           </md>
+           Choose the nearby point <m>(1,2)</m>.
+       </p>
+  </statement>
+  <solution>
+   <p>
+           Step 1: Calculate the function value.
+           <md>
+               f(1,2)=1^{2}+2^{2}=5.
+           </md>
+           Step 2: Calculate the partial derivatives.
+           <md>
+               f_{x}=2x,\qquad f_{y}=2y.
+           </md>
+           At <m>(1,2)</m>,
+           <md>
+               f_{x}(1,2)=2
+           </md>
+           <md>
+               f_{y}(1,2)=4.
+           </md>
+           Step 3: Write the linear approximation.
+           <md>
+               L(x,y)=f(a,b)+f_{x}(a,b)(x-a)+f_{y}(a,b)(y-b).
+           </md>
+           Substituting,
+           <md>
+               L(x,y)=5+2(x-1)+4(y-2).
+           </md>
+           Step 4: Estimate <m>f(1.1,2.1)</m>.
+           <md>
+               L(1.1,2.1) =5+2(1.1-1)+4(2.1-2) \\
+               =5+2(0.1)+4(0.1)   = 5+0.2+0.4.
+           </md>
+         
+           Therefore,
+           <md>
+               \boxed{f(1.1,2.1)\approx5.6}
+           </md>
+           The actual value is
+           <md>
+               f(1.1,2.1)=1.21+4.41=5.62.
+           </md>
+           Thus, the approximation is quite close.
+       </p>
+  </solution>
+</example>
+
+
+<p>
+  <term>Differential and Total Change: </term>
+    For a function of two variables,
+    <md>
+        z=f(x,y),
+    </md>
+    the total differential is
+    <md>
+        \boxed{dz=f_x\,dx+f_y\,dy}
+    </md>
+    where <m>dx</m> and <m>dy</m> represent small changes in the independent
+    variables.
+</p>
+<p>
+    For small changes,
+    <md>
+        \boxed{\Delta z\approx dz}
+    </md>
+    or
+    <md>
+        \Delta z\approx f_{x}(a,b)\Delta x+ f_{y}(a,b)\Delta y.
+    </md>
+</p>
+
+
+
+<example>
+  <statement>
+   <p>
+           The volume of a cylinder is
+           <md>
+               V=\pi r^{2}h.
+           </md>
+           Find the approximate change in volume when the radius increases from
+           <m>5</m> cm to <m>5.1</m> cm and the height increases from <m>10</m> cm to
+           <m>10.2</m> cm.
+       </p>
+  </statement>
+
+  <solution>
+   <p>
+           Given,
+           <md>
+               V=\pi r^{2}h.
+           </md>
+           The total differential is
+           <md>
+               dV=\frac{\partial V}{\partial r}dr+ \frac{\partial V}{\partial h}dh.
+           </md>
+           Calculate the partial derivatives:
+           <md>
+               \frac{\partial V}{\partial r}=2\pi rh
+           </md>
+           <md>
+               \frac{\partial V}{\partial h}=\pi r^{2}.
+           </md>
+           Therefore,
+           <md>
+               dV=2\pi rh\,dr+\pi r^{2}\,dh.
+           </md>
+           Given,
+           <md>
+               r=5,\quad h=10
+           </md>
+           <md>
+               dr=0.1,\quad dh=0.2.
+           </md>
+           Substituting,
+           <md>
+               dV=2\pi(5)(10)(0.1)+\pi(5)^{2}(0.2)
+           </md>
+           <md>
+               =10\pi+5\pi
+           </md>
+           <md>
+               \boxed{dV=15\pi\text{ cm}^3}
+           </md>
+           Therefore, the approximate increase in volume is
+           <md>
+               \boxed{47.12\text{ cm}^3}.
+           </md>
+       </p>
+  </solution>
+</example>
+
+<note>
+  <p>
+    The tangent plane provides a flat approximation of 
+    the curved surface near the point of tangency. The curved surface represents the original 
+    function, while the plane represents its linear approximation.
+  </p>
+</note>
+
+
+    <example>
+      <statement>
+        <p>
+          Find the equation of the tangent plane to the paraboloid 
+                    <m>z = f(x, y) = x^{2} + 2y^{2}</m> at the point <m>(1, -1, 3)</m>, and use it
+                    to approximate <m>f(1.05, -0.96)</m>.
+        </p>
+      </statement>
+      <solution>
+        <p>
+          <ul>
+            <li>
+              <p>
+                Compute partial derivatives:
+                                <md>
+                                    f_{x}(x, y) = 2x, \qquad f_{y}(x, y) = 4y
+                                </md>
+              </p>
+            </li>
+            <li>
+              <p>
+                Evaluate at <m>(x_{0}, y_{0}) = (1, -1)</m>:
+                                <md>
+                                    f_{x}(1, -1) = 2(1) = 2, \qquad f_{y}(1, -1) = 4(-1) = -4
+                                </md>
+              </p>
+            </li>
+            <li>
+              <p>
+                Write the tangent plane equation:
+                                <md>
+                                    z - 3 = 2(x - 1) - 4(y + 1)
+                                </md>
+                                Simplifying gives <m>z = 2x - 4y - 2</m>.
+              </p>
+            </li>
+            <li>
+              <p>
+                Approximate <m>f(1.05, -0.96)</m>:
+                                <md>
+                                    L(1.05, -0.96) = 3 + 2(0.05) + (-4)(0.04) = 3 + 0.10 - 0.16 = 2.94
+                                </md>
+                                (Exact value: <m>(1.05)^{2} + 2(-0.96)^{2} = 1.1025 + 1.8432 = 2.9457</m>.)
+              </p>
+            </li>
+          </ul>
+        </p>
+      </solution>
+    </example>
+
+    <definition xml:id="def-linear-approx">
+      <statement>
+        <p>
+          If <m>z=f(x,y) </m> then <m>f</m> is differentiable at <m>(a,b) </m> if <m>\Delta z</m> can be expressed in the form 
+          <md>
+            \Delta z= f_x(a,b)\Delta x +  f_y(a,b)\Delta y +\epsilon_1 \Delta x + \epsilon_2 \Delta y  
+          </md>
+          Where <m>\epsilon_1</m> and <m>\epsilon_2</m> <m>\to 0 </m> as <m>(\Delta x, \Delta y) \to (0,0).</m>
+        </p>
+      </statement>
+    </definition>
+
+    <theorem xml:id="thm-diff-function">
+      <statement>
+        <p>
+          If the partial derivatives <m>fx</m> and <m>fy</m> exist near <m>(a,b)</m> and are continuous at 
+          <m>(a,b)</m>, then <m>f</m> is differentiable at <m>(a,b)</m>.
+        </p>
+      </statement>
+    </theorem>
+    
+   <exercise>
+    <statement>
+      <p>
+        <ol>
+          <li>
+            <p>
+              Find the equation of the tangent plane to the surface
+                <m>z = x^{2} + 2xy + y^{2}</m> at the point <m>(1, 1, 4)</m>
+            </p>
+          </li>
+          <li>
+            <p>
+              Let <m>L(x, y)</m> be the linear approximation of
+                            <m>f(x, y) = \sqrt{x^{2} + y^{2}}</m> at <m>(3, 4)</m>.
+                            What is <m>L(3.1, 3.8)</m>?
+            </p>
+          </li>
+          <li>
+            <p>
+              A surface is defined implicitly by <m>x^{2} y + yz^{3} + xz = 5</m>.
+                            What is a normal vector to the tangent plane at <m>(1, 1, 1)</m>?
+            </p>
+          </li>
+          <li>
+            <p>
+              If <m>f(x, y)</m> has continuous first partial derivatives with 
+              <m>f(2, -1) = 7</m>, <m>f_x(2, -1) = -3</m>, and <m>f_y(2, -1) = 5</m>, what is the differential <m>dz</m> at <m>(2, -1)</m>?
+            </p>
+          </li>
+          <li>
+            <p>
+              The radius <m>r</m> and height <m>h</m> of a right circular cylinder are
+                            measured as <m>r = 10\text{ cm}</m> and <m>h = 20\text{ cm}</m>, with possible
+                            errors of <m>\Delta r = 0.1\text{ cm}</m> and <m>\Delta h = -0.2\text{ cm}</m>.
+                            What is the differential estimate <m>dV</m> of the change in volume
+                            <m>V = \pi r^{2} h</m>?
+            </p>
+          </li>
+          <li>
+            <p>
+              At what point <m>(x_{0}, y_{0})</m> is the tangent plane to
+                            <m>z = x^{2} + 3y^{2} - 4x + 6y</m> horizontal (parallel to the
+                            <m>xy</m>-plane)?
+            </p>
+          </li>
+          <li>
+            <p>
+              Use the linear approximation of <m>f(x, y) = e^{x - 2y}</m> at <m>(2, 1)</m> to
+                            estimate <m>f(2.03, 0.99)</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+              If the tangent plane to <m>z = f(x, y)</m> at <m>(1, 2)</m> has equation
+                            <m>z = 5 + 3(x - 1) - 4(y - 2)</m>, what is the directional derivative
+                            <m>D_{\mathbf{u}}f(1, 2)</m> in the direction of
+                            <m>\mathbf{u}= \langle \frac{3}{5}, \frac{4}{5}\rangle</m>?
+            </p>
+          </li>
+          <li>
+            <p>
+              Find the linearization <m>L(x, y)</m> of <m>f(x, y) = \ln(2x + y)</m> at <m>(1, 0)</m>.
+            </p>
+          </li>
+        </ol>
+         </p>
+    </statement>
+   </exercise>
+
+
+</section>

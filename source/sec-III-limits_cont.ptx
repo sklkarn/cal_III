@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <section xml:id="sec-III-limits_cont" xmlns:xi="http://www.w3.org/2001/XInclude">
-  <title>Limits and Continuity</title> 
+  <title>Limits and Continuity </title> 
 
 <introduction>
 
@@ -22,10 +22,8 @@
         </md>
       whenever <m>(x, y)</m> is in the domain <m>D</m> of <m>f</m>.  
      </p>
-     <sidebyside widths="45% 45%">
-       <image source="limit_cont.png" />
-        <image source="discont_different.png" /> 
-     </sidebyside>
+    
+            
      
 
     <example>
@@ -132,16 +130,75 @@
     </example>
 </introduction>
 
-<subsection xml:id="subsec-continuity">
-  <title>Continuity</title>
 
-     <p>
-    A function <m>f</m> of two variables is called continuous at <m>(a, b)</m> if 
-    <md>
-      \lim_{(x, y) \to (a, b)} f(x, y) = f(a, b)  
-    </md>
+
+
+<subsection xml:id="subsec-continuity">
+  <title>Continuity </title>
+
+  <p>
+   In calculus continuity, discontinuity, and differentiability describe how a function 
+   behaves near a particular point.
   </p>
- 
+   <image source="limit_cont.png" width="50%"/>
+  <p>
+        A function <m>f(x,y)</m> is continuous at a point <m>(a,b)</m> if
+        <md>
+            \boxed{\lim_{(x,y)\to(a,b)}f(x,y)=f(a,b)}
+        </md>
+        Three conditions must be satisfied: 
+        <ol marker="i.">
+          <li>
+            <p>
+               <m>f(a,b)</m> must exist.
+            </p>
+          </li>
+          <li>
+            <p>
+              <m>\displaystyle\lim_{(x,y)\to(a,b)}f(x,y)</m> must exist.
+            </p>
+          </li>
+          <li>
+            <p>
+              The limit must equal the function value.
+            </p>
+          </li>
+        </ol>
+       </p>
+
+<example>
+  <statement>
+   <p>
+           Consider
+           <md>
+               f(x,y)=x^{2}+y^{2}.
+           </md>
+           Determine whether it is continuous at <m>(1,2)</m>.
+       </p>
+  </statement>
+  <solution>
+    <p>
+            First, calculate the function value:
+            <md>
+                f(1,2)=1^{2}+2^{2}=5.
+            </md>
+            Now calculate the limit:
+            <md>
+                \lim_{(x,y)\to(1,2)}(x^{2}+y^{2})
+            </md>
+            Using direct substitution,
+            <md>
+                =1^{2}+2^{2}=5.
+            </md>
+            Therefore,
+            <md>
+                \lim_{(x,y)\to(1,2)}f(x,y)=f(1,2).
+            </md>
+            Hence, the function is continuous at <m>(1,2)</m>.
+        </p>
+  </solution>
+</example>
+
 
 
    <example>
@@ -224,11 +281,314 @@
         </p>
       </solution>
     </example>
+
+</subsection>
   
+<subsection xml:id="subsec-discontinuity">
+  <title>Discontinuity</title>
+  <p>
+    A function is discontinuous at a point if at least one of the three continuity conditions 
+    is not satisfied. The most important situation occurs when the limit does not exist.
+  </p>
+   <image source="discont_different.png" width="50%"/> 
+
+   <example>
+    <statement>
+     <p>
+               Consider
+               <md>
+                   f(x,y)=\frac{xy}{x^{2}+y^{2}}
+               </md>
+               Determine whether the function is continuous at <m>(0,0)</m>.
+           </p>
+    </statement>
+    <solution>
+     <p>
+               At <m>(0,0)</m>,
+               <md>
+                   f(0,0)=\frac{0}{0}
+               </md>
+               The function is undefined at the origin.
+           </p>
+     
+           <p>
+               Let's investigate the limit:
+               <md>
+                   \lim_{(x,y)\to(0,0)}\frac{xy}{x^{2}+y^{2}}.
+               </md>
+           </p>
+           <p>
+                          Approach 1: Along the x-axis
+                      </p>
+           
+                      <p>
+                          Put <m>y=0</m>.
+                          <md>
+                              \lim_{x\to0}\frac{x(0)}{x^{2}+0}=0.
+                          </md>
+                          Approach 2: Along the line <m>y=x</m>
+                      </p>
+           
+                      <p>
+                          Substitute <m>y=x</m>:
+                          <md>
+                              \lim_{x\to0}\frac{x^{2}}{x^{2}+x^{2}}
+                          </md>
+                          <md>
+                              =\lim_{x\to0}\frac{1}{2} =\frac{1}{2}.
+                          </md>
+                          Since the two paths give different answers,
+                          <md>
+                              0\neq\frac{1}{2}.
+                          </md>
+                          Therefore,
+                          <md>
+                              \boxed{\lim_{(x,y)\to(0,0)}f(x,y) \text{ does not exist}.}
+                          </md>
+                          Hence, the function is discontinuous at the origin.
+                      </p>
+           
+                      <p>
+                          Note: For a limit to exist in calculus, it must
+                          approach the same value along every possible path.
+                      </p>
+    </solution>
+   </example>
 </subsection>
 
-
+<subsection xml:id="subsec-differentiability">
+  <title>Differentiability</title>
+  <p>
+        Differentiability is a stronger condition than continuity.
+    </p>
   
+    <p>
+        A function <m>z=f(x,y)</m> is differentiable at <m>(a,b)</m> if it can be
+        approximated by a linear function near that point, with an error that
+        becomes negligible compared with the distance from the point.
+    </p>
+  
+    <p>
+        Mathematically,
+        <md>
+            \boxed{ f(a+h,b+k)=f(a,b)+f_x(a,b)h +f_y(a,b)k+o(\sqrt{h^{2}+k^{2}}) }
+        </md>
+        Here:
+   <ul>
+    <li>
+      <p>
+         <m>f_{x}(a,b)</m> is the partial derivative with respect to <m>x</m>.
+      </p>
+    </li>
+    <li>
+      <p>
+         <m>f_{y}(a,b)</m> is the partial derivative with respect to <m>y</m>.
+      </p>
+    </li>
+    <li>
+      <p>
+        <m>h</m> and <m>k</m> are small changes in <m>x</m> and <m>y</m>.
+      </p>
+    </li>
+    <li>
+      <p>
+        <m>o(\sqrt{h^{2}+k^{2}})</m> represents an error that becomes negligible
+        relative to the distance.
+      </p>
+    </li>
+   </ul>
+    </p>
+    <p>
+            <term>Geometrical interpretation:</term> If a function is differentiable at a point, its
+            surface can be approximated by a tangent plane near that point.
+        </p>
+    
+        <p>
+            The equation of the tangent plane is
+            <md>
+                \boxed{ z-f(a,b)=f_x(a,b)(x-a)+f_y(a,b)(y-b) }
+            </md>
+        </p>
 
+        <example>
+          <statement>
+            <p>
+                            Consider
+                            <md>
+                                f(x,y)=x^{2}+y^{2}.
+                            </md>
+                            Determine whether the function is differentiable at <m>(1,1)</m>.
+                        </p>
+          </statement>
+          <solution>
+            <p>
+                            <em>Step 1: Find the partial derivatives.</em>
+                            <md>
+                                f_{x}=2x
+                            </md>
+                            <md>
+                                f_{y}=2y
+                            </md>
+                            <em>Step 2: Evaluate at <m>(1,1)</m>.</em>
+                            <md>
+                                f_{x}(1,1)=2
+                            </md>
+                            <md>
+                                f_{y}(1,1)=2
+                            </md>
+                            Both partial derivatives are continuous everywhere.
+                        </p>
+            
+                        <p>
+                            Therefore, the function is differentiable at <m>(1,1)</m>.
+                        </p>
+            
+                        <p>
+                            The tangent plane is
+                            <md>
+                                z-2=2(x-1)+2(y-1).
+                            </md>
+                            Simplifying,
+                            <md>
+                                \boxed{z=2x+2y-2}
+                            </md>
+                        </p>
+          </solution>
+        </example>
+
+<note>
+   <p>
+                    <ul>
+                        <li>
+                            <p>
+                                Every differentiable function is continuous.
+                            </p>
+                        </li>
+        
+                        <li>
+                            <p>
+                                Every continuous function is not necessarily differentiable.
+                            </p>
+                        </li>
+                    </ul>
+                </p>
+</note>
+       
+<example>
+  <statement>
+    <p>
+      <term>Continuous but not differentiable</term>
+      Consider
+            <md>
+                f(x,y)=\sqrt{x^{2}+y^{2}}.
+            </md>
+            Determine whether the function is continuous and differentiable at <m>(0,0)</m>.
+    </p>
+  </statement>
+  <solution>
+   <p>
+           <term>Step 1: Check continuity.</term>
+           <md>
+               f(0,0)=0.
+           </md>
+           Now,
+           <md>
+               \lim_{(x,y)\to(0,0)}\sqrt{x^{2}+y^{2}}=0.
+           </md>
+           Therefore, the function is continuous at the origin.
+       </p>
+   
+       <p>
+           <term>Step 2: Check differentiability.</term>
+       </p>
+   
+       <p>
+           Calculate the partial derivatives:
+           <md>
+               f_{x}=\frac{x}{\sqrt{x^{2}+y^{2}}}
+           </md>
+           <md>
+               f_{y}=\frac{y}{\sqrt{x^{2}+y^{2}}}.
+           </md>
+           At the origin, these expressions are undefined.
+       </p>
+   
+       <p>
+           However, we can calculate the partial derivatives directly using their
+           definitions:
+           <md>
+               f_{x}(0,0)= \lim_{h\to0}\frac{f(h,0)-f(0,0)}{h}
+           </md>
+           <md>
+               =\lim_{h\to0}\frac{|h|}{h}.
+           </md>
+           The left-hand and right-hand limits are different.
+       </p>
+   
+       <p>
+           Thus, <m>f_{x}(0,0)</m> does not exist.
+       </p>
+   
+       <p>
+           Therefore, the function is not differentiable at the origin.
+       </p>
+   
+       <p>
+           Hence,
+           <md>
+               \boxed{\text{Continuous but not differentiable at }(0,0).}
+           </md>
+       </p>
+  </solution>
+</example>
+
+<theorem xml:id="thm-cont_differn">
+  <statement>
+   <p>
+           If the first-order partial derivatives <m>f_{x}</m> and <m>f_{y}</m> exist
+           in a neighborhood of <m>(a,b)</m> and are continuous at <m>(a,b)</m>, then
+           <m>f</m> is differentiable at <m>(a,b)</m>.
+       </p>
+       <p>
+       This is a sufficient condition, not a necessary one.
+         </p>
+  </statement>
+</theorem>
+
+
+<exercise>
+   <p>
+           Determine whether the following function is continuous at <m>(0,0)</m>:
+           <md>
+               f(x,y)= \begin{cases}\dfrac{x^2y}{x^2+y^2},&amp;(x,y)\neq(0,0)\\[6pt] 0,&amp;(x,y)=(0,0)\end{cases}
+           </md>
+       </p>
+</exercise>
+
+<exercise>
+  <p>
+        Show that the following function is discontinuous at the origin:
+        <md>
+            f(x,y)= \begin{cases}\dfrac{x^2-y^2}{x^2+y^2},&amp;(x,y)\neq(0,0)\\[6pt] 0,&amp;(x,y)=(0,0)\end{cases}
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Determine whether the following function is differentiable at <m>(0,0)</m>:
+        <md>
+            f(x,y)= \begin{cases}\dfrac{x^2y^2}{x^2+y^2},&amp;(x,y)\neq(0,0)\\[6pt] 0,&amp;(x,y)=(0,0)\end{cases}
+        </md>
+    </p>
+</exercise>
+
+<p>
+  Can a function have both partial derivatives at a point but still be discontinuous there? Explain with an example.
+</p>
+<p>
+  Is every continuous function differentiable? Justify your answer with an example.
+</p>
+</subsection>
 
 </section>

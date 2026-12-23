@@ -21,7 +21,8 @@
 <link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
 <style>
 @counter-style ptx-marker-1 { system: extends lower-alpha; prefix: ''; suffix: '. '; }
-@counter-style ptx-marker-2 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-2 { system: extends lower-roman; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-3 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
 </style>
 <script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
@@ -55,10 +56,10 @@ eBookConfig.email = '';
 eBookConfig.logLevel = 0;
 eBookConfig.username = '';
 eBookConfig.enableScratchAC = false;
-eBookConfig.runestone_version = '8.4.6';
+eBookConfig.runestone_version = '8.4.8';
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -158,7 +159,10 @@ eBookConfig.runestone_version = '8.4.6';
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#sec-skew_lines" class="internal"><span class="codenumber">1.3.1</span> <span class="title">Skew Lines</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#sec-planes" class="internal"><span class="codenumber">1.3.2</span> <span class="title">Planes</span></a></div>
-<ul id="ptx-toc-group-sec-planes" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#distance-from-point-to-plane" class="internal"><span class="codenumber">1.3.2.1</span> <span class="title">Distance from a Point to a Plane</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec-planes" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#distance-from-point-to-plane" class="internal"><span class="codenumber">1.3.2.1</span> <span class="title">Distance from a Point to a Plane</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#subsubsec-dist_bet_planes" class="internal"><span class="codenumber">1.3.2.2</span> <span class="title">Distance Between Parallel Planes</span></a></div></li>
+</ul>
 </li>
 </ul>
 </li>
@@ -198,27 +202,34 @@ eBookConfig.runestone_version = '8.4.6';
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-III-level_curves.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Level Curves</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec-III-limits_cont.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Limits and Continuity</span></a></div>
-<ul id="ptx-toc-group-sec-III-limits_cont" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-continuity" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Continuity</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec-III-limits_cont" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-continuity" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Continuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-discontinuity" class="internal"><span class="codenumber">3.2.2</span> <span class="title">Discontinuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-differentiability" class="internal"><span class="codenumber">3.2.3</span> <span class="title">Differentiability</span></a></div></li>
+</ul>
 </li>
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-III_partial_deriv.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Partial Derivatives</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec-III-pde.html" class="internal"><span class="codenumber">3.4</span> <span class="title">Partial Differential Equations</span></a></div>
-<ul id="ptx-toc-group-sec-III-pde" class="structural toc-item-list">
-<li class="toc-item toc-subsection">
-<div class="toc-title-box"><a href="sec-III-pde.html#subsec-tangnt_plane" class="internal"><span class="codenumber">3.4.1</span> <span class="title">Tangent Planes and Linear Approximations</span></a></div>
-<ul id="ptx-toc-group-subsec-tangnt_plane" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-III-pde.html#subsec-tangnt_plane-12" class="internal"><span class="codenumber">3.4.1</span> <span class="title">Tangent Plane Quiz</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec-III-pde" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-pde.html#subsec-implicit-diff" class="internal"><span class="codenumber">3.4.1</span> <span class="title">Implicit Differentiation</span></a></div></li></ul>
 </li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-pde.html#subsec-implicit-diff" class="internal"><span class="codenumber">3.4.2</span> <span class="title">Implicit Differentiation</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-III-tangnt_plane.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Tangent Plane and Linear Approximations</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-III-grad.html" class="internal"><span class="codenumber">3.6</span> <span class="title">Gradient Vector</span></a></div>
+<ul id="ptx-toc-group-sec-III-grad" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-grad.html#subsec-Grad_level" class="internal"><span class="codenumber">3.6.1</span> <span class="title">Relationship Between Gradient and Level Curves</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-III-tngnt_level.html" class="internal"><span class="codenumber">3.7</span> <span class="title">Tangent Planes to Level Surfaces</span></a></div>
+<ul id="ptx-toc-group-sec-III-tngnt_level" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-tngnt_level.html#subsec-grad_normal" class="internal"><span class="codenumber">3.7.1</span> <span class="title">Gradient Vector and Normal Vector</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-tngnt_level.html#subsec-explict_surf" class="internal"><span class="codenumber">3.7.2</span> <span class="title">Tangent Plane to an Explicit Surface</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-section">
-<div class="toc-title-box"><a href="sec-III-grad.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Gradient Vector</span></a></div>
-<ul id="ptx-toc-group-sec-III-grad" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-grad.html#subsec-tangent-to-level" class="internal"><span class="codenumber">3.5.1</span> <span class="title">Tangent Planes to Level Surfaces</span></a></div></li></ul>
+<div class="toc-title-box"><a href="sec-III-maxima-lagrange.html" class="internal"><span class="codenumber">3.8</span> <span class="title">Maxima and Minima</span></a></div>
+<ul id="ptx-toc-group-sec-III-maxima-lagrange" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-maxima-lagrange.html#subsec-lagrange-mult" class="internal"><span class="codenumber">3.8.1</span> <span class="title">Lagrange Multipliers</span></a></div></li></ul>
 </li>
-<li class="toc-item toc-section">
-<div class="toc-title-box"><a href="sec-III-maxima-lagrange.html" class="internal"><span class="codenumber">3.6</span> <span class="title">Maxima and Minima</span></a></div>
-<ul id="ptx-toc-group-sec-III-maxima-lagrange" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-maxima-lagrange.html#subsec-lagrange-mult" class="internal"><span class="codenumber">3.6.1</span> <span class="title">Lagrange Multipliers</span></a></div></li></ul>
-</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_third.html" class="internal"><span class="codenumber">3.9</span> <span class="title">Exercise III</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-chapter">
@@ -271,32 +282,52 @@ Ax^{2} + By^{2} + Cz^{2} + Dxy + Eyz + Fxz + Gx + Hy + Iz + J = 0
 <div class="para">Just as linear equations describe flat planes, quadric surfaces create curved, symmetric geometric shapes such as spheres, ellipsoids, paraboloids, and hyperboloids.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I-quadratic_surfaces-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/quadratic_surfaces.png" class="contained"></div>
+<div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="external/quadratic_surfaces.png" class="contained"></div>
 <div class="para logical" id="sec-I-quadratic_surfaces-4">
 <div class="para">Quadric surfaces can be classified into several types based on their standard equations, including:</div>
 <ul class="disc" id="sec-I-quadratic_surfaces-4-1">
 <li id="sec-I-quadratic_surfaces-4-1-1">
-<div class="para" id="sec-I-quadratic_surfaces-4-1-1-1">Cylinders: <span class="process-math">\(x^2 + y^2 = r^2\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-I-quadratic_surfaces-4-1-1-1">Circular Cylinders: <span class="process-math">\(x^2 + y^2 = r^2\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="sec-I-quadratic_surfaces-4-1-2">
-<div class="para" id="sec-I-quadratic_surfaces-4-1-2-1">Spheres: <span class="process-math">\(x^2 + y^2 + z^2 = r^2\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-I-quadratic_surfaces-4-1-2-1">Cylindrical parabola: <span class="process-math">\(y^{2}=4ax\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="sec-I-quadratic_surfaces-4-1-3">
-<div class="para" id="p-derived-sec-I-quadratic_surfaces-4-1-3">Ellipsoids: <span class="process-math">\(\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1\)</span>
+<div class="para" id="sec-I-quadratic_surfaces-4-1-3-1">Hyperbolic paraboloid: <span class="process-math">\(z=\frac{x^{2}}{a^{2}}-\frac{y^{2}}{b^{2}}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="sec-I-quadratic_surfaces-4-1-4">
-<div class="para" id="p-derived-sec-I-quadratic_surfaces-4-1-4">Paraboloids: <span class="process-math">\(z = \frac{x^2}{a^2} + \frac{y^2}{b^2}\)</span> (elliptic) or <span class="process-math">\(z = \frac{x^2}{a^2} - \frac{y^2}{b^2}\)</span> (hyperbolic)</div>
+<div class="para" id="sec-I-quadratic_surfaces-4-1-4-1">Elliptic paraboloid: <span class="process-math">\(\frac{x^{2}}{a^{2}}+\frac{y^{2}}{b^{2}}=z\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 <li id="sec-I-quadratic_surfaces-4-1-5">
-<div class="para" id="p-derived-sec-I-quadratic_surfaces-4-1-5">Hyperboloids: <span class="process-math">\(\frac{x^2}{a^2} + \frac{y^2}{b^2} - \frac{z^2}{c^2} = 1\)</span> (one-sheet) or <span class="process-math">\(\frac{x^2}{a^2} + \frac{y^2}{b^2} - \frac{z^2}{c^2} = -1\)</span> (two-sheet)</div>
+<div class="para" id="sec-I-quadratic_surfaces-4-1-5-1">Spheres: <span class="process-math">\(x^2 + y^2 + z^2 = r^2\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4-1-5" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="sec-I-quadratic_surfaces-4-1-6">
+<div class="para" id="p-derived-sec-I-quadratic_surfaces-4-1-6">Ellipsoids: <span class="process-math">\(\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4-1-6" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="sec-I-quadratic_surfaces-4-1-7">
+<div class="para" id="p-derived-sec-I-quadratic_surfaces-4-1-7">Hyperboloids:<div class="displaymath process-math" id="sec-I-quadratic_surfaces-4-1-7-1">
+\begin{equation*}
+\frac{x^2}{a^2} + \frac{y^2}{b^2} - \frac{z^2}{c^2} = 1  \text{(one-sheet) }
+\end{equation*}
+</div>or<div class="displaymath process-math" id="sec-I-quadratic_surfaces-4-1-7-2">
+\begin{equation*}
+\frac{x^2}{a^2} + \frac{y^2}{b^2} - \frac{z^2}{c^2} = -1 \text{(two-sheet) }
+\end{equation*}
+</div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4-1-7" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
 </ul>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I-quadratic_surfaces-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>

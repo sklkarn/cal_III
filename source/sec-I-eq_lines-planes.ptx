@@ -11,7 +11,7 @@
     <m>\vec{r}_0</m> and <m>\vec{r}</m> be the position vectors of <m>P_o</m> and
     <m>P</m>, respectively, as shown in the figure below.
     </p>
-    <image source="eq_line-1.png" width ="30%">  </image>
+    <image source="eq_line-1.png" width ="50%">  </image>
   <p>
     From the figure, we can see that the vector <m> \vec{a} = \vec{P_oP} = \vec{r} - \vec{r}_0</m> is parallel to the direction vector <m>\vec{v}</m>.
     Therefore, there exists a scalar <m>t</m> such that:
@@ -85,9 +85,27 @@
         and <md>L_2: \vec{r}_2(s) = \vec{r}_{2o} + s\vec{v}_2</md> are skew if their direction 
         vectors <m>\vec{v}_1</m> and <m>\vec{v}_2</m> are not parallel and the lines do not intersect.
        </p>
-         <image source="skew_lines.png" width ="30%">  </image>
+         <image source="skew_lines.png" width ="50%">  </image>
          
-       
+        <p>
+                          <em>Important</em> formula to remember for examinations:
+                      </p>
+           
+                      <p>
+                          For two skew lines,
+                          <md>
+                              \vec r_{1}=\vec a_{1}+t\vec b_{1}
+                          </md>
+                          <md>
+                              \vec r_{2}=\vec a_{2}+s\vec b_{2}
+                          </md>
+                          The shortest distance is:
+                          <md>
+                              \boxed{ D=\frac{|(\vec a_{2}-\vec a_{1})\cdot (\vec b_{1}\times\vec b_{2})|}{|\vec b_{1}\times\vec b_{2}|} }
+                          </md>
+                          This formula is particularly useful for solving skew-line distance problems
+                          quickly.
+                      </p>
      </subsection>
 
 
@@ -103,7 +121,7 @@
         Then the vector <m>\vec{P_0P} = \vec{r} - \vec{r_o}</m> is perpendicular to <m>\vec{n}</m>, so their dot product is zero. Hence the vector equation of the plane is:
         <md>\vec{n} \cdot (\vec{r} - \vec{r_o}) = 0</md>.
         </p> 
-         <image source="plane_1.png" width ="30%">  </image>
+         <image source="plane_1.png" width ="50%">  </image>
         <p>
         If <m>\vec{n} = \langle a,b,c \rangle</m>, <m>\vec{r} = \langle x,y,z \rangle</m>, and <m>\vec{r_o} = \langle x_0,y_0,z_0 \rangle</m>, then
         <md>a(x - x_0) + b(y - y_0) + c(z - z_0) = 0</md>. This is known as the scalar equation of the plane.
@@ -187,6 +205,7 @@
             </p>
           </statement>
           <solution>
+             <image source="plane_intersect.png" width ="50%">  </image> 
             <p>
               The normal vectors to the planes are <m>\vec{n}_1 = \langle 2, -1, 4 \rangle</m> and <m>\vec{n}_2 = \langle 1, 2, -2 \rangle</m>.
               Therefore, the angle between the planes is 
@@ -208,7 +227,7 @@
          </example>
 
 
- <image source="plane_intersect.png" width ="30%">  </image> 
+
          <note>
           <p>    
              In three-dimensional space, a single linear equation in <m>x</m>, <m>y</m>, and <m>z</m> defines a plane. 
@@ -222,31 +241,43 @@
 
 <subsubsection xml:id="distance-from-point-to-plane">
           <title>Distance from a Point to a Plane</title>
-           <image source="dist_plane.png" width ="30%">  </image>
+           <image source="dist_plane.png" width ="50%">  </image>
                      
          <p>
-           A formula for measuring the distance <m>d</m> from a point <m>P_1(x_1, y_1, z_1)</m> to the
+           A formula for measuring the distance <m>D</m> from a point <m>P_1(x_1, y_1, z_1)</m> to the
            plane <m>ax + by + cz + d = 0</m>.
          </p>
         <p>
-          Let <m>d</m> be the distance from <m>P_1</m> to the plane. Consider any arbitrary point <m>P_o (x_o, y_o, z_o)</m> on the plane, 
+          Let <m>D</m> be the distance from <m>P_1</m> to the plane. Consider any arbitrary point <m>P_o (x_o, y_o, z_o)</m> on the plane, 
           so that direction vector <md>\overrightarrow{P_oP_1}=\vec{v} =(x_1-x_o, y_1-y_o, z_1-z_o)</md>. 
           The scalar projection of <m>\vec{v}</m> onto the normal vector <m>\vec{n}=\langle a,b,c\rangle</m> is
           <md>
-             d  = \left|\vec{v}\cdot \hat{n} \right|  = \left|\vec{v}\cdot\frac{\vec{n}}{\|\vec{n}\|}\right| 
+             D  = \left|\vec{v}\cdot \hat{n} \right|  = \left|\vec{v}\cdot\frac{\vec{n}}{\|\vec{n}\|}\right| \\
+               = \frac{\left|a(x_1-x_o)+b(y_1-y_o)+c(z_1-z_o)\right|}{\sqrt{a^2+b^2+c^2}} \\
+                = \frac{\left|ax_1+by_1+cz_1-(ax_o+by_o+cz_o)\right|}{\sqrt{a^2+b^2+c^2}} \\
+                 \therefore \quad D = \frac{\left|ax_1 + by_1 + cz_1 + d\right|}{\sqrt{a^2 + b^2 + c^2}}
            </md>
-           <md>
-             = \frac{\left|a(x_1-x_o)+b(y_1-y_o)+c(z_1-z_o)\right|}{\sqrt{a^2+b^2+c^2}} 
-             </md>
-           <md>
-             = \frac{\left|ax_1+by_1+cz_1-(ax_o+by_o+cz_o)\right|}{\sqrt{a^2+b^2+c^2}}
-           </md>
-             <md>
-              \therefore \quad d = \frac{\left|ax_1 + by_1 + cz_1 + d\right|}{\sqrt{a^2 + b^2 + c^2}}
-            </md>  
-        </p>
+            </p>
+</subsubsection>
 
-      
+<subsubsection xml:id="subsubsec-dist_bet_planes">
+  <title>Distance Between Parallel Planes</title>
+  
+
+      <p>
+        The distance between two parallel planes
+          <md>
+             ax+by+cz+d_{1}=0
+            </md>
+             and
+   <md>
+          ax+by+cz+d_{2}=0
+         </md>
+           is given by:
+            <md>
+                \boxed{D=\frac{|d_{1}-d_{2}|}{\sqrt{a^{2}+b^{2}+c^{2}}}}
+            </md>
+      </p>
 
         <example>
           <statement>
@@ -256,13 +287,67 @@
           </statement>
           <solution>
             <p>
-              Using the distance formula,
-              <md>
-                d  = \frac{\left|2(1)+3(2)+4(3)-5\right|}{\sqrt{2^2+3^2+4^2}} 
-                 = \frac{15}{\sqrt{29}} 
-              </md>
-              Therefore, the distance is <m>d = \frac{15}{\sqrt{29}}</m>.
-            </p>
+                            We are given:
+                        </p>
+            
+                        <p>
+                            Point:
+                            <md>
+                                P_{1}(1,2,3)
+                            </md>
+                            Plane:
+                            <md>
+                                2x+3y+4z-5=0
+                            </md>
+                        </p>
+                        <p>
+                                                    Step 1: Write the distance formula The perpendicular distance from a point
+                                                    <m>(x_{1},y_{1},z_{1})</m> to a plane
+                                                    <md>
+                                                        ax+by+cz+d=0
+                                                    </md>
+                                                    is given by:
+                                                    <md>
+                                                        \boxed{D=\frac{|ax_{1}+by_{1}+cz_{1}+d|}{\sqrt{a^{2}+b^{2}+c^{2}}}}
+                                                    </md>
+                                                </p>
+          <p>
+                        Step 2: Identify the values Comparing with the given plane:
+                        <md>
+                            a=2,\quad b=3,\quad c=4,\quad d=-5
+                        </md>
+                        And the point:
+                        <md>
+                            x_{1}=1,\quad y_{1}=2,\quad z_{1}=3
+                        </md>
+                       </p>
+            <p>
+               Step 3: Substitute the values
+                        <md>
+                            D=\frac{|2(1)+3(2)+4(3)-5|}{\sqrt{2^{2}+3^{2}+4^{2}}}
+                        </md>
+                        Simplifying the numerator:
+                        <md>
+                            D=\frac{|2+6+12-5|}{\sqrt{4+9+16}}
+                        </md>
+                        <md>
+                            D=\frac{|15|}{\sqrt{29}}
+                        </md>
+                        Therefore,
+                        <md>
+                            \boxed{D=\frac{15}{\sqrt{29}}}
+                        </md>
+                        Rationalizing:
+                        <md>
+                            \boxed{D=\frac{15\sqrt{29}}{29}}
+                        </md>
+                        Final Answer
+                        <md>
+                            \boxed{D\approx 2.79\text{ units}}
+                        </md>
+                        Remember: The distance from a point to a plane is always measured along the
+                        perpendicular (normal) direction to the plane.
+                </p>
           </solution>
         </example>
 
@@ -273,15 +358,80 @@
             </p>
           </statement>
           <solution>
-            <p>To calculate the distance between the planes, first note that their normal vectors are parallel. 
-              Therefore, the planes are parallel. Choose a point on the first plane, such as <m>(0, 0, -\frac{1}{2})</m>. Then calculate the distance from this point to the second plane, 
-              using the distance formula,
-              <md>
-                 d = \frac{\left|3+7\right|}{\sqrt{1^2+2^2+3^2}} 
-                 = \frac{10}{\sqrt{14}} 
-              </md>
-              Therefore, the distance is <m>d = \frac{10}{\sqrt{14}}</m>.
-            </p>
+            <p>We are given two planes:
+                        <md>
+                            P_{1}: 2x+4y+6z+3=0
+                        </md>
+                        <md>
+                            P_{2}: x+2y+3z-7=0
+                        </md>
+                      </p>
+                      <p>
+                Step 1: Check whether the planes are parallel: The normal vectors are:
+                                                <md>
+                                                    \vec n_{1}=(2,4,6)
+                                                </md>
+                                                <md>
+                                                    \vec n_{2}=(1,2,3)
+                                                </md>
+                                                Since
+                                                <md>
+                                                    \frac{2}{1}=\frac{4}{2}=\frac{6}{3}=2
+                                                </md>
+                                                the two planes are parallel.
+                                            </p>
+                <p>
+                 Step 2: Make the coefficients of <m>x,y,z</m> equal: Divide the first plane
+                                    by 2:
+                                    <md>
+                                        x+2y+3z+\frac{3}{2}=0
+                                    </md>
+                                    The second plane is:
+                                    <md>
+                                        x+2y+3z-7=0
+                                    </md>
+                                </p>
+                                <p>
+                                                                    Step 3: Apply the distance formula: The distance between two parallel planes
+                                                                    <md>
+                                                                        ax+by+cz+d_{1}=0
+                                                                    </md>
+                                                                    and
+                                                                    <md>
+                                                                        ax+by+cz+d_{2}=0
+                                                                    </md>
+                                                                    is given by:
+                                                                    <md>
+                                                                        \boxed{D=\frac{|d_{1}-d_{2}|}{\sqrt{a^{2}+b^{2}+c^{2}}}}
+                                                                    </md>
+                                                                    Substituting the values:
+                                                                    <md>
+                                                                        D=\frac{\left|\frac{3}{2}-(-7)\right|}{\sqrt{1^{2}+2^{2}+3^{2}}}
+                                                                    </md>
+                                                                    <md>
+                                                                        =\frac{\left|\frac{3}{2}+7\right|}{\sqrt{1+4+9}}
+                                                                    </md>
+                                                                    <md>
+                                                                        =\frac{\frac{17}{2}}{\sqrt{14}}
+                                                                    </md>
+                                                                    Therefore,
+                                                                    <md>
+                                                                        \boxed{D=\frac{17}{2\sqrt{14}}}
+                                                                    </md>
+                                                                    Or, rationalizing:
+                                                                    <md>
+                                                                        \boxed{D=\frac{17\sqrt{14}}{28}\text{ units}}
+                                                                    </md>
+                                                                    Final Answer:
+                                                                    <md>
+                                                                        \boxed{D\approx 2.27\text{ units}}
+                                                                    </md>
+                                                                </p>
+                                                                <p>
+      <em>Important:</em> Always check whether two planes are parallel before applying the 
+      distance formula. If they are not parallel, they intersect, and their minimum distance is 
+      zero.
+                                                                </p>
           </solution>
         </example>
 
@@ -294,17 +444,112 @@
           </statement>
           <solution>
             <p>
-              The direction vectors of the lines are <m>\vec{v}_1 = \langle 1, 3, 4\rangle</m> and <m>\vec{v}_2 = \langle 5, 6, 7\rangle</m>. A vector perpendicular to both lines is
-              <md>
-                \vec{v}_1 \times \vec{v}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; 3 &amp; 4 \\ 5 &amp; 6 &amp; 7 \end{vmatrix} = \langle -3, 13, -9\rangle 
-              </md>
-              The distance between the lines is the distance from <m>P_1(1, 2, 3)</m> to the plane through <m>P_2(4, 5, 6)</m> with normal vector <m>\vec{v}_1 \times \vec{v}_2</m>. Using the distance formula,
-              <md>
-                <mrow> d = \frac{\left|\langle 3, 3, 3\rangle \cdot \langle -3, 13, -9\rangle\right|}{\sqrt{(-3)^2+13^2+(-9)^2}} </mrow>
-                <mrow> = \frac{3}{\sqrt{259}} </mrow>
-              </md>
-              Therefore, the distance is <m>d = \frac{3}{\sqrt{259}}</m>.
-            </p>
+                            We are given two skew lines:
+                            <md>
+                                L_{1}:\quad x=1+t,\quad y=2+3t,\quad z=3+4t
+                            </md>
+                            <md>
+                                L_{2}:\quad x=4+5s,\quad y=5+6s,\quad z=6+7s
+                            </md>
+                            We need to find the shortest distance between the two skew lines.
+                        </p>
+<p>
+    Step 1: Identify position vectors From the first line:
+    <md>
+        \vec r_{1}=(1,2,3)+t(1,3,4)
+    </md>
+    Therefore,  A point on <m>L_{1}</m>: <m>A=(1,2,3)</m>;  Direction vector:
+    <m>\vec a=(1,3,4)</m> 
+    From the second line:
+    <md>
+        \vec r_{2}=(4,5,6)+s(5,6,7)
+    </md>
+    Therefore, A point on <m>L_{2}</m>: <m>B=(4,5,6)</m> Direction vector:
+    <m>\vec b=(5,6,7)</m>
+</p>
+<p>
+    Step 2: Write the distance formula The shortest distance between two skew
+    lines is:
+    <md>
+        \boxed{D=\frac{|(\vec{AB})\cdot(\vec a\times\vec b)|}{|\vec a\times\vec b|}}
+    </md>
+    where
+    <md>
+        \vec{AB}=\vec B-\vec A
+    </md>
+</p>
+<p>
+    Step 3: Calculate <m>\vec{AB}</m>
+    <md>
+        \vec{AB}=(4-1,5-2,6-3)
+    </md>
+    <md>
+        \boxed{\vec{AB}=(3,3,3)}
+    </md>
+</p>
+<p>
+    Step 4: Calculate the cross product
+    <md>
+        \vec a\times\vec b= \begin{vmatrix}\hat i&amp;\hat j&amp;\hat k\\ 1&amp;3&amp;4\\ 5&amp;6&amp;7\end{vmatrix}
+    </md>
+    Expanding:
+    <md>
+        =\hat i(21-24)-\hat j(7-20)+\hat k(6-15)
+    </md>
+    <md>
+        =-3\hat i+13\hat j-9\hat k
+    </md>
+    Therefore,
+    <md>
+        \boxed{\vec a\times\vec b=(-3,13,-9)}
+    </md>
+</p>
+<p>
+    Step 5: Calculate the dot product
+    <md>
+        \vec{AB}\cdot(\vec a\times\vec b)
+    </md>
+    <md>
+        =(3,3,3)\cdot(-3,13,-9)
+    </md>
+    <md>
+        =-9+39-27
+    </md>
+    <md>
+        =3
+    </md>
+    Thus,
+    <md>
+        |(\vec{AB})\cdot(\vec a\times\vec b)|=3
+    </md>
+</p>
+<p>
+    Step 6: Calculate the magnitude of the cross product
+    <md>
+        |\vec a\times\vec b| =\sqrt{(-3)^{2}+13^{2}+(-9)^{2}}
+    </md>
+    <md>
+        =\sqrt{9+169+81}
+    </md>
+    <md>
+        =\sqrt{259}
+    </md>
+</p>
+<p>
+    Step 7: Calculate the shortest distance Using the formula:
+    <md>
+        D=\frac{3}{\sqrt{259}}
+    </md>
+    Rationalizing:
+    <md>
+        \boxed{D=\frac{3\sqrt{259}}{259}}
+    </md>
+    Final Answer
+    <md>
+        \boxed{D=\frac{3}{\sqrt{259}}\approx 0.1864\text{ units}}
+    </md>
+</p>
+          
           </solution> 
          </example>
 

@@ -16,7 +16,7 @@
     <p>
         For example, a vector that depends on a parameter <m>t</m> can be written as
         <md>
-            \vec r(t)=x(t)\hat i+y(t)\hat j+z(t)\hat k
+            \vec r(t)=x(t)\hat i+y(t)\hat j+z(t)\hat k = \langle x(t), y(t), z(t) \rangle
         </md>
         where: 
         <ul>
@@ -41,17 +41,8 @@
             </p>
           </li>
         </ul>
-        Example:
-    </p>
+          </p>
   
-    <p>
-        Consider
-        <md>
-            \vec r(t)=t^{2}\hat i+3t\hat j+5\hat k
-        </md>
-        This represents a vector whose components change with time.
-    </p>
-
   </introduction>
 
   <subsection xml:id="subsec-deriv">
@@ -65,15 +56,19 @@
         </md>
         then
         <md>
-            \boxed{ \frac{d\vec r}{dt} = \frac{dx}{dt}\hat i+ \frac{dy}{dt}\hat j+ \frac{dz}{dt}\hat k }
+            \boxed{ \frac{d\vec r}{dt} = \frac{dx}{dt}\hat i+ \frac{dy}{dt}\hat j+ \frac{dz}{dt}\hat k = \langle \frac{dx}{dt}, \frac{dy}{dt}, \frac{dz}{dt}\rangle }
         </md>
   </p>
   <p>
     As with real-valued functions, the derivative of a vector function gives us the rate of change of the vector with respect to the parameter <m>t</m>.
     As <m> h \to 0</m>, the difference quotient approaches the derivative, which is a vector that points in the direction of the instantaneous rate of change of <m>\mathbf{r}</m> at time <m>t</m>.
     For this reason, the vector <m>\mathbf{r'(t)}</m> is tangent to the curve described by <m>\mathbf{r}(t)</m> at the point P(<m>x(t)</m>, <m>y(t)</m>, <m>z(t)</m>). 
+     </p>
+  <p>
     The unit tangent vector <m>\mathbf{T(t)}</m> is defined as the normalized derivative of <m>\mathbf{r}</m>:
-    <md> \mathbf{T(t)} = \frac{\mathbf{r'(t)}}{|\mathbf{r'(t)}|} </md>
+   <md> 
+    \boxed{ \mathbf{T(t)} = \frac{\mathbf{r'(t)}}{|\mathbf{r'(t)}|} } 
+   </md> 
     The unit tangent vector points in the direction of the curve at point P and has a magnitude of 1.
   </p>
   <theorem xml:id="thm-derivative">
@@ -171,7 +166,7 @@
   <example>
     <statement>
       <p>
-        Find the derivative and integration of the vector function 
+        Find the derivative of the vector function 
         <md>\mathbf{r(t)} = (1+\cos(t))\mathbf{i} + (2+\sin(t))\mathbf{j} + t^2\mathbf{k}</md>.
       </p>
     </statement>
@@ -179,10 +174,9 @@
       <p>
         The derivative of <m>\mathbf{r(t)}</m> is given by:
         <md> 
-          \mathbf{r'(t)} = \frac{d}{dt} \langle 1+\cos(t), 2+\sin(t), t^2 \rangle = \langle -\sin(t), \cos(t), 2t \rangle \\
-        \text{ or, } \quad \int \mathbf{r(t)} dt = \int \langle t^2, \sin(t), e^t \rangle dt = \langle \frac{t^3}{3}, -\cos(t), e^t \rangle + \mathbf{C} 
+          \mathbf{r'(t)} = \frac{d}{dt} \langle 1+\cos(t), 2+\sin(t), t^2 \rangle = \langle -\sin(t), \cos(t), 2t \rangle 
           </md>
-        where <m>\mathbf{C}</m> is a constant vector of integration.
+       
       </p>
       
     </solution>
@@ -376,7 +370,7 @@
     <example>
       <statement>
         <p>
-          Compute the definite integral of the vector function <m>\mathbf{r(t)} = \langle t^2, \sin(t), e^t \rangle</m> from <m>0</m> to <m>1</m>.
+          Evaluate the definite integral of the vector function <m>\mathbf{r(t)} = \langle t^2, \sin(t), e^t \rangle</m> from <m>0</m> to <m>1</m>.
         </p>
       </statement>
       <solution>
@@ -425,45 +419,7 @@
       </solution>
     </example>
 
-    <example>
-      <statement>
-        <p>
-          Find the integral of the vector function <m>\mathbf{r(t)} = 2\cos(t)\mathbf{i} + \sin(t)\mathbf{j} + 2t\mathbf{k}</m>. If <m>\mathbf{r(0)} = \langle 1, 0, 0 \rangle</m>, find <m>\mathbf{r(t)}</m>.
-        </p>
-      </statement>
-      <solution>
-        <p>
-          The integral of <m>\mathbf{r(t)}</m> is given by:
-          <md> \int \mathbf{r(t)} dt = \int \langle 2\cos(t), \sin(t), 2t \rangle dt = \langle 2\sin(t), -\cos(t), t^2 \rangle + \mathbf{C} </md>
-          where <m>\mathbf{C}</m> is a constant vector of integration.
-        </p>
-        <p>
-          To find <m>\mathbf{C}</m>, we use the initial condition <m>\mathbf{r(0)} = \langle 1, 0, 0 \rangle</m>:
-          <md> \mathbf{r(0)} = \langle 2\sin(0), -\cos(0), 0^2 \rangle + \mathbf{C} = \langle 0, -1, 0 \rangle + \mathbf{C} = \langle 1, 0, 0 \rangle </md>
-          This gives us <m>\mathbf{C} = \langle 1, 1, 0 \rangle</m>.
-          Therefore, the vector function is:
-          <md> \mathbf{r(t)} = \langle 2\sin(t) + 1, -\cos(t) + 1, t^2 \rangle </md>  
-        </p>
-      </solution>
-    </example>
-
-
-<example>
-    <statement>
-      <p>
-        Evaluate the definite integral of the vector function <m>\mathbf{r(t)} = \langle t^2, \sin(t), e^t \rangle</m> from <m>0</m> to <m>1</m>.
-      </p>
-    </statement>
-    <solution>
-      <p>
-        The definite integral is given by:
-        <md> \int_{0}^{1} \mathbf{r(t)} dt = \int_{0}^{1} \langle t^2, \sin(t), e^t \rangle dt = \langle \frac{1}{3}, 1 - \cos(1), e - 1 \rangle </md>
-        This represents the net change in the vector function over the interval <m>[0, 1]</m>.
-      </p>
-    </solution>
-</example>
-
-<example>
+ <example>
     <statement>
       <p>
         Find  <m>\mathbf{r(t)} </m>. If <m>\mathbf{r'(t)} = \langle 2\cos(t), \sin(t), 2t \rangle</m> and <m>\mathbf{r(0)} = \langle 1, 0, 0 \rangle</m>.

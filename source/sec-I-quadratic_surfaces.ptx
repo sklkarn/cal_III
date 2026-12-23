@@ -14,13 +14,28 @@
     symmetric geometric shapes such as spheres, ellipsoids, paraboloids, and
     hyperboloids. 
   </p>
- <image source="quadratic_surfaces.png" width ="30%">  </image> 
+ <image source="quadratic_surfaces.png" width ="60%">  </image> 
     <p>
       Quadric surfaces can be classified into several types based on their standard equations, including:
       <ul>
         <li>
           <p>
-            Cylinders: <m>x^2 + y^2 = r^2</m>
+            Circular Cylinders: <m>x^2 + y^2 = r^2</m>
+          </p>
+        </li>
+        <li>
+          <p>
+            Cylindrical parabola: <m>y^{2}=4ax</m>
+          </p>
+        </li>
+        <li>
+          <p>
+            Hyperbolic paraboloid: <m>z=\frac{x^{2}}{a^{2}}-\frac{y^{2}}{b^{2}}</m>
+          </p>
+        </li>
+        <li>
+          <p>
+            Elliptic paraboloid: <m>\frac{x^{2}}{a^{2}}+\frac{y^{2}}{b^{2}}=z</m>
           </p>
         </li>
         <li>
@@ -29,8 +44,9 @@
           </p>
         </li>
         <li>Ellipsoids: <m>\frac{x^2}{a^2} + \frac{y^2}{b^2} + \frac{z^2}{c^2} = 1</m></li>
-        <li>Paraboloids: <m>z = \frac{x^2}{a^2} + \frac{y^2}{b^2}</m> (elliptic) or <m>z = \frac{x^2}{a^2} - \frac{y^2}{b^2}</m> (hyperbolic)</li>
-        <li>Hyperboloids: <m>\frac{x^2}{a^2} + \frac{y^2}{b^2} - \frac{z^2}{c^2} = 1</m> (one-sheet) or <m>\frac{x^2}{a^2} + \frac{y^2}{b^2} - \frac{z^2}{c^2} = -1</m> (two-sheet)</li>
+        <li>Hyperboloids: 
+          <md>\frac{x^2}{a^2} + \frac{y^2}{b^2} - \frac{z^2}{c^2} = 1  \text{(one-sheet) }</md>  
+          or <md>\frac{x^2}{a^2} + \frac{y^2}{b^2} - \frac{z^2}{c^2} = -1 \text{(two-sheet) }</md> </li>
       </ul> 
     </p>
     <p>

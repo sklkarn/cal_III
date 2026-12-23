@@ -9,7 +9,7 @@
     in is inherently three-dimensional. To model satellite orbits, design computer graphics, 
     analyze fluid dynamics, or navigate physical space, we must expand our mathematical toolkit 
     from two dimensions to three. </p> 
-    <image source="vector_1.jpeg" width="30%"/>
+    <image source="vector_1.jpeg" width="50%"/>
     <p>
       In the figure above, we see a point P mapped in three-dimensional space.
     </p>

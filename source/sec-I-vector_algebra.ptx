@@ -235,7 +235,7 @@
     <url href="https://sklkarn.github.io/Lab_anim/vector-algebra.html">vector algebra</url>
     The horizontal component represents the projection of the vector onto the x-axis, while the vertical component represents the projection onto the y-axis.
   </p>
-  <image source="vect_comp_1.png" width="30%">  </image> 
+  <image source="vect_comp_1.png" width="30%" />  
 
   <p>
     In <m>\mathbb{R}^3</m>, a vector can be expressed in component form as an ordered triple of its horizontal, vertical, and depth components.
@@ -243,7 +243,7 @@
     The horizontal component represents the projection of the vector onto the x-axis, the vertical component represents the projection onto 
     the y-axis, and the depth component represents the projection onto the z-axis.
   </p>
-    <image source="vect_comp_2.png" width="30%">  </image>
+    <image source="vect_comp_2.png" width="50%"/>  
 
     <p>
       If the vector with representation <m>\vec{AB}</m> has initial point <m>A(x_1, y_1, z_1)</m> and terminal point <m>B(x_2, y_2, z_2)</m>, then the vector <m>\vec{a}</m> is

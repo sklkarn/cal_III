@@ -3,15 +3,20 @@
 <section xml:id="sec-III-grad" xmlns:xi="http://www.w3.org/2001/XInclude">
  <title>Gradient Vector </title>
 <introduction>
- 
+ <p>
+  The gradient vector is a vector that describes the direction 
+  and rate of the maximum increase of a scalar-valued function.
+ </p>
 <p>
   The gradient vector <m>\nabla f</m> points in the direction of fastest increase
     of a multivariable function <m>f</m>, and its magnitude gives that maximum rate
-    of change.
+    of change. 
+    </p>
+   <image source="grad_vector.png" width="50%"/> 
+   <p>
     The directional derivative <m>D_{\mathbf{u}}f</m> gives the rate of change of
     <m>f</m> in any chosen unit direction <m>\mathbf{u}</m>.
-</p>
-   <image source="grad_vector.png" width="50%"/> 
+   </p>
 <p>
   For a differentiable function <m>f(x, y)</m>: 
   <ul>
@@ -19,15 +24,19 @@
       <p>
          Gradient vector:
     <md>
-        \nabla f(x, y) = \left\langle \frac{\partial f}{\partial x},\, \frac{\partial f}{\partial y}\right\rangle = f_{x}\,\mathbf{i}+ f_{y}\,\mathbf{j}
+        \nabla f = \left\langle \frac{\partial f}{\partial x},\, \frac{\partial f}{\partial y}\right\rangle = f_{x}\,\mathbf{i}+ f_{y}\,\mathbf{j}
     </md>
       </p>
     </li>
     <li>
       <p>
-        Unit direction vector: Given any nonzero vector
-                <m>\mathbf{v}= \langle a, b \rangle</m>, normalize it first so
-                <m>|\mathbf{u}|= 1</m>:
+         <term>Unit direction vector:</term> The unit vector in the direction of maximum increase is
+                <md>
+                    \mathbf{u}=\frac{\nabla f}{|\nabla f|}
+                </md>
+
+        For a given nonzero vector
+                <m>\mathbf{v}= \langle a, b \rangle</m>: 
                 <md>
                     \mathbf{u}= \frac{\mathbf{v}}{|\mathbf{v}|}= \left\langle \frac{a}{\sqrt{a^{2} + b^{2}}},\, \frac{b}{\sqrt{a^{2} + b^{2}}}\right\rangle
                 </md>
@@ -35,23 +44,235 @@
     </li>
     <li>
       <p>
-        Directional derivative:
+        <term>Directional derivative:</term> The directional derivative measures the rate of change of a multivariable 
+        function in a particular direction at a given point. The directional derivative helps us 
+        calculate the rate of change in any specified direction.
+      </p>
+      <p>  
+        For a function of two variables:
+                <md>
+                    f(x,y)
+                </md>
+                The directional derivative of <m>f</m> at a point <m>P(x_{0},y_{0})</m> in the
+                direction of a unit vector <m>\mathbf{u}</m> is defined as
+                <md>
+                    \boxed{ D_{\mathbf{u}}f(x_0,y_0) = \nabla f(x_0,y_0)\cdot\mathbf{u} }
+                </md>
+                Here:  <m>\nabla f</m> = Gradient vector; 
+                 <m>\mathbf{u}</m> = Unit vector in the specified direction; 
+                  <m>\cdot</m> = Dot product.
+      </p>
+      <p>
+        For a function of three variables:
+                <md>
+                    f(x,y,z)
+                </md>
+                the directional derivative is
+                <md>
+                    \boxed{ D_{\mathbf{u}}f=\nabla f\cdot\mathbf{u} }
+                </md>
+                where
+                <md>
+                    \mathbf{u}=\langle a,b,c\rangle
+                </md>
+                is a unit vector.
                 <md>
                     D_{\mathbf{u}}f(x, y) = \nabla f(x, y) \cdot \mathbf{u}= f_{x}(x, y)\,u_{1} + f_{y}(x, y)\,u_{2}
                 </md>
       </p>
     </li>
   </ul>
- For a three-variable function <m>f(x, y, z)</m>, add the <m>z</m>-component:
-  <m>\nabla f = \langle f_{x}, f_{y}, f_{z} \rangle</m> and
-  <m>D_{\mathbf{u}}f = \nabla f \cdot \mathbf{u}</m> with a unit vector
-  <m>\mathbf{u}</m> in <m>\mathbb{R}^{3}</m>.
+ </p>
+   <p>
+          In vector notation,
+          <md>
+              \nabla f\cdot \mathbf{r}'(t)=0
+          </md>
+          Notice that: <m>\nabla f</m> is the gradient vector.
+           <m>\mathbf{r}'(t)</m> is the tangent vector to the level curve.
+          Since their dot product is zero, the two vectors are perpendicular.
+      </p>
+   
+      <p>
+          Therefore,
+          <md>
+              \boxed{\nabla f\perp \mathbf{r}'(t)}
+          </md>
+          Conclusion: The gradient vector is normal (perpendicular) to the level curve
+          at every point where the gradient is nonzero.
+      </p>
+
+    <p> <term>How to Find a Unit Vector: </term>
+            Suppose a direction is given by the vector
+            <md>
+                \mathbf{v}=\langle a,b\rangle
+            </md>
+            The corresponding unit vector is
+            <md>
+                \boxed{\mathbf{u}=\frac{\mathbf{v}}{|\mathbf{v}|}}
+            </md>
+            where
+            <md>
+                |\mathbf{v}|=\sqrt{a^{2}+b^{2}}
+            </md>
+            For example, if
+            <md>
+                \mathbf{v}=\langle3,4\rangle
+            </md>
+            then
+            <md>
+                |\mathbf{v}|=\sqrt{3^{2}+4^{2}}=5
+            </md>
+            Therefore,
+            <md>
+                \mathbf{u}=\left \langle \frac{3}{5},\frac{4}{5}\right \rangle 
+            </md>
+            Note: Always convert the given direction vector into a unit vector
+            before calculating the directional derivative.
+        </p> 
+
+<p>
+    <term>Formula for Directional Derivative:</term> For a function of two variables:
+    <md>
+        f(x,y)
+    </md>
+    we have
+    <md>
+        \nabla f= \left\langle \frac{\partial f}{\partial x}, \frac{\partial f}{\partial y}\right\rangle
+    </md>
+    If the unit vector is
+    <md>
+        \mathbf{u}=\langle a,b\rangle
+    </md>
+    then
+    <md>
+        \boxed{ D_{\mathbf{u}}f=af_x+bf_y }
+    </md>
+    For three variables:
+    <md>
+        \boxed{ D_{\mathbf{u}}f=af_x+bf_y+cf_z }
+    </md>
 </p>
+
+<example>
+  <statement>
+   <p>
+           Find the gradient vector of
+           <md>
+               f(x,y)=x^{2}+y^{2}+3xy
+           </md>
+       </p>
+  </statement>
+  <solution>
+   <p>
+           Step 1: Calculate the partial derivative with respect to <m>x</m>.
+           <md>
+               \frac{\partial f}{\partial x}=2x+3y
+           </md>
+           Step 2: Calculate the partial derivative with respect to <m>y</m>.
+           <md>
+               \frac{\partial f}{\partial y}=2y+3x
+           </md>
+           Step 3: Write the gradient vector.
+           <md>
+               \boxed{\nabla f= (2x+3y)\mathbf{i}+(2y+3x)\mathbf{j}}
+           </md>
+       </p>
+  </solution>
+</example>
+
+<example>
+  <statement>
+   <p>
+           Find the gradient vector of
+           <md>
+               f(x,y,z)=x^{2}y+yz^{2}+3xz
+           </md>
+       </p>
+  </statement>
+  <solution>
     <p>
-      Because <m>\nabla f</m> is perpendicular to any tangent vector along a level
-            curve <m>f(x, y) = c</m>, the gradient vector is always normal (perpendicular)
-            to level curves (and normal to level surfaces <m>F(x, y, z) = c</m> in 3D).
-    </p> 
+            Partial derivatives:
+            <md>
+                f_{x}=2xy+3z
+            </md>
+            <md>
+                f_{y}=x^{2}+z^{2}
+            </md>
+            <md>
+                f_{z}=2yz+3x
+            </md>
+            Therefore,
+            <md>
+                \boxed{ \nabla f= \langle 2xy+3z,\ x^2+z^2,\ 2yz+3x\rangle }
+            </md>
+        </p>
+  </solution>
+</example>
+
+<example>
+  <statement>
+   <p>
+           Find the gradient vector of
+           <md>
+               f(x,y)=x^{2}+3y^{2}
+           </md>
+           at the point <m>P(2,1)</m>.
+       </p>
+  </statement>
+  <solution>
+    <p>
+            First, calculate the partial derivatives:
+            <md>
+                f_{x}=2x
+            </md>
+            <md>
+                f_{y}=6y
+            </md>
+            Thus,
+            <md>
+                \nabla f=\langle 2x,6y\rangle
+            </md>
+            At <m>P(2,1)</m>:
+            <md>
+                \nabla f(2,1)=\langle 2(2),6(1)\rangle
+            </md>
+            Hence,
+            <md>
+                \boxed{\nabla f(2,1)=\langle 4,6\rangle}
+            </md>
+            The gradient vector at this point is <m>\langle4,6\rangle</m>.
+        </p>
+  </solution>
+</example>
+
+<note>
+  <p>
+        The gradient vector has three important geometrical properties: 
+        <ol>
+          <li>
+            <p>
+              Direction of maximum increase: The gradient points in the direction in which
+        the function increases most rapidly.
+            </p>
+          </li>
+          <li>
+            <p>
+              Direction of maximum decrease: The negative gradient, <m>-\nabla f</m>,
+        points in the direction of maximum decrease.
+            </p>
+          </li>
+          <li>
+            <p>
+              Perpendicular to level curves: The gradient vector is perpendicular to the
+        level curve <m>f(x,y)=c</m>, provided the gradient is nonzero.
+            </p>
+          </li>
+        </ol>
+         </p>    
+</note>
+
+
 
     <example>
       <statement>
@@ -88,7 +309,7 @@
             </li>
             <li>
               <p>
-                ake the dot product for <m>D_{\mathbf{u}}f(2, 1)</m>:
+                take the dot product for <m>D_{\mathbf{u}}f(2, 1)</m>:
                                 <md>
                                     D_{\mathbf{u}}f(2, 1) = \langle 4, 1 \rangle \cdot \left\langle \frac{3}{5},\, -\frac{4}{5}\right\rangle = \frac{12}{5}- \frac{4}{5}= \frac{8}{5}
                                 </md>
@@ -205,185 +426,286 @@
       </solution>
     </example>
 
-    <exercise>
-     
-     <p>
-     <ol>
-      <li>
-        <p>
-           What is the gradient vector <m>\nabla f(x, y)</m> of
-            <m>f(x, y) = x^{2} y - 4xy^{3}</m>?
-        </p>
-      </li>
-      <li>
-        <p>
-          Find the directional derivative <m>D_{\mathbf{u}}f(1, 2)</m> of
-                    <m>f(x, y) = 3x^{2} - xy + y^{2}</m> in the direction of
-                    <m>\mathbf{v}= \langle 3, -4 \rangle</m>.
-        </p>
-      </li>
-      <li>
-        <p>
-          What is the maximum rate of change of <m>f(x, y, z) = x e^{yz}</m> at the point
-                    <m>(2, 0, 5)</m>?
-        </p>
-      </li>
-      <li>
-        <p>
-          In which unit direction <m>\mathbf{u}</m> does <m>f(x, y) = x^{2} + y^{2}</m>
-                    decrease most rapidly at the point <m>(3, -4)</m>?
-        </p>
-      </li>
-      <li>
-        <p>
-          If <m>\nabla f(2, -1) = \langle 3, 6 \rangle</m>, what is the directional
-                    derivative of <m>f</m> at <m>(2, -1)</m> in the direction of the vector
-                    <m>\mathbf{v}= \langle 2, -1 \rangle</m>?
-        </p>
-      </li>
-      <li>
-        <p>
-          Suppose <m>D_{\mathbf{u}}f(1, 1) = 5</m> where
-                    <m>\mathbf{u}= \left\langle \frac{1}{\sqrt{2}}, \frac{1}{\sqrt{2}}\right\rangle</m>,
-                    and <m>D_{\mathbf{w}}f(1, 1) = -3</m> where
-                    <m>\mathbf{w}= \left\langle \frac{1}{\sqrt{2}}, -\frac{1}{\sqrt{2}}\right\rangle</m>.
-                    What is <m>f_{x}(1, 1)</m>?
-        </p>
-      </li>
-      <li>
-        <p>
-          For <m>f(x, y) = \ln(x^{2} + y^{2})</m> at the point <m>(1, 2)</m>, what is a
-                    vector tangent to the level curve passing through <m>(1, 2)</m>?
-        </p>
-      </li>
-      <li>
-        <p>
-          What is the directional derivative of <m>f(x, y) = x^{3} - 3xy + y^{2}</m> at
-                    <m>(2, 1)</m> in the direction making an angle <m>\theta = \frac{\pi}{3}</m>
-                    with the positive <m>x</m>-axis?
-        </p>
-      </li>
-     </ol>
-     </p>
-    </exercise>
+   
     
 </introduction> 
 
 
-
-
-
-
-<subsection xml:id="subsec-tangent-to-level">
-  <title>Tangent Planes to Level Surfaces</title> 
-     <image source="tangent_level.png" width="50%"/> 
+<subsection xml:id="subsec-Grad_level">
+  <title>Relationship Between Gradient and Level Curves</title>
   <p>
-    Equations of the Tangent Plane and Normal Line: Let <m>P_{0}(x_{0}, y_{0}, z_{0})</m> be a point on <m>F(x, y, z) = k</m>, and
-        let <m>P(x, y, z)</m> be any point on the tangent plane.
-        Since the displacement vector
-        <m>\overrightarrow{P_0 P}= \langle x - x_{0}, y - y_{0}, z - z_{0} \rangle</m>
-        is perpendicular to <m>\nabla F(x_{0}, y_{0}, z_{0})</m>:
-        <ol>
-          <li>
-            <p>
-              Tangent Plane Equation:
-                            <md>
-                                F_{x}(x_{0}, y_{0}, z_{0})(x - x_{0}) + F_{y}(x_{0}, y_{0}, z_{0})(y - y_{0}) + F_{z}(x_{0}, y_{0}, z_{0})(z - z_{0}) = 0
-                            </md>
-            </p>
-          </li>
-          <li>
-            <p>
-              Normal Line Equations (passing through <m>P_{0}</m> in the direction of
-                            <m>\nabla F(x_{0}, y_{0}, z_{0})</m>):
-                            <md>
-                                x = x_{0} + F_{x}(x_{0}, y_{0}, z_{0})\,t, \\
-                                y = y_{0} + F_{y}(x_{0}, y_{0}, z_{0})\,t, \\
-                                z = z_{0} + F_{z}(x_{0}, y_{0}, z_{0})\,t
-                            </md>
-            </p>
-          </li>
-        </ol>
-  </p>
+        Consider the function:
+        <md>
+            f(x,y)=x^{2}+y^{2}
+        </md>
+        Its level curves are:
+        <md>
+            x^{2}+y^{2}=c
+        </md>
+        These represent circles centered at the origin.
+    </p>
+  
+    <p>
+        The gradient is:
+        <md>
+            \nabla f=\langle 2x,2y\rangle
+        </md>
+        At the point <m>(3,4)</m>:
+        <md>
+            \nabla f(3,4)=\langle6,8\rangle
+        </md>
+        This vector points radially outward and is perpendicular to the circular
+        level curve.
+    </p>
 
-  <p>
-    Explicit Surface <m>z = f(x, y)</m>Every explicit graph <m>z = f(x, y)</m> can
-        be written as a level surface <m>F(x, y, z) = 0</m> by setting:
-        <md>
-            F(x, y, z) = f(x, y) - z = 0
-        </md>
-        Computing the partial derivatives gives <m>F_{x} = f_{x}</m>,
-        <m>F_{y} = f_{y}</m>, and <m>F_{z} = -1</m>, so:
-        <md>
-            f_{x}(x_{0}, y_{0})(x - x_{0}) + f_{y}(x_{0}, y_{0})(y - y_{0}) - (z - z_{0}) = 0
-        </md>
-        Rearranging for <m>z</m> recovers the familiar explicit tangent plane formula:
-        <md>
-            z = z_{0} + f_{x}(x_{0}, y_{0})(x - x_{0}) + f_{y}(x_{0}, y_{0})(y - y_{0})
-        </md>
-  </p>
-
-  <example>
-    <statement>
+    <exercise>
       <p>
-        Find the equation of the tangent plane and symmetric equations of the normal
-                line to the ellipsoid <m>x^{2} + 2y^{2} + 3z^{2} = 21</m> at the point
-                <m>(1, 2, -2)</m>.
-      </p>
+                Find the gradient vector of:
+                <md>
+                    f(x,y)=3x^{2}+2xy+5y^{2}
+                </md>
+            </p>
+    </exercise>
+
+    <exercise>
+      <p>
+                Find the gradient vector of:
+                <md>
+                    f(x,y,z)=x^{2}+y^{2}+z^{2}+xyz
+                </md>
+            </p>
+    </exercise>
+
+    <exercise>
+     <p>
+               Find the gradient vector of:
+               <md>
+                   f(x,y)=x^{2}y+3xy^{2}
+               </md>
+               at the point <m>P(1,2)</m>.
+           </p>
+    </exercise>
+
+    <exercise>
+      <p>
+                Find the gradient vector of:
+                <md>
+                    f(x,y,z)=x^{2}y+yz+z^{2}
+                </md>
+                at the point <m>P(1,2,3)</m>.
+            </p>
+    </exercise>
+
+   <example>
+    <statement>
+     <p>
+               Find the directional derivative of
+               <md>
+                   f(x,y)=x^{2}+y^{2}
+               </md>
+               at the point <m>P(1,2)</m> in the direction of
+               <md>
+                   \mathbf{v}=\langle3,4\rangle
+               </md>
+           </p>
     </statement>
     <solution>
-      <p>
-        <ul>
-          <li>
-            <p>
-               Identify <m>F(x, y, z)</m> and verify the point:
-                <md>
-                    F(x, y, z) = x^{2} + 2y^{2} + 3z^{2}
-                </md>
-                At <m>(1, 2, -2)</m>: <m>1^{2} + 2(2)^{2} + 3(-2)^{2} = 1 + 8 + 12 = 21</m>.
-            </p>
-          </li>
-          <li>
-            <p>
-              Compute <m>\nabla F(1, 2, -2)</m>:
-                            <md>
-                                F_{x} = 2x \implies F_{x}(1, 2, -2) = 2
-                            </md>
-                            <md>
-                                F_{y} = 4y \implies F_{y}(1, 2, -2) = 8
-                            </md>
-                            <md>
-                                F_{z} = 6z \implies F_{z}(1, 2, -2) = -12
-                            </md>
-                            <md>
-                                \nabla F(1, 2, -2) = \langle 2, 8, -12 \rangle
-                            </md>
-            </p>
-          </li>
-          <li>
-            <p>
-              Write the tangent plane:
-                            <md>
-                                2(x - 1) + 8(y - 2) - 12(z + 2) = 0
-                            </md>
-                            Dividing through by <m>2</m> gives:
-                            <md>
-                                (x - 1) + 4(y - 2) - 6(z + 2) = 0 \implies x + 4y - 6z = 21
-                            </md>
-            </p>
-          </li>
-          <li>
-            <p>
-              Write the normal line:
-                            <md>
-                                \frac{x - 1}{2}= \frac{y - 2}{8}= \frac{z + 2}{-12}
-                            </md>
-            </p>
-          </li>
-        </ul>
-         </p>
+     <p>
+               Step 1: Calculate the gradient vector.
+               <md>
+                   \nabla f= \left\langle \frac{\partial f}{\partial x}, \frac{\partial f}{\partial y}\right\rangle
+               </md>
+               Therefore,
+               <md>
+                   \nabla f=\langle2x,2y\rangle
+               </md>
+               Step 2: Evaluate the gradient at <m>P(1,2)</m>.
+               <md>
+                   \nabla f(1,2)=\langle2,4\rangle
+               </md>
+               Step 3: Find the unit vector.
+           </p>
+     
+           <p>
+               Given:
+               <md>
+                   \mathbf{v}=\langle3,4\rangle
+               </md>
+               Its magnitude is
+               <md>
+                   |\mathbf{v}|=\sqrt{3^{2}+4^{2}}=5
+               </md>
+               Thus,
+               <md>
+                   \mathbf{u}=\left\langle\frac{3}{5},\frac{4}{5}\right\rangle
+               </md>
+               Step 4: Calculate the directional derivative.
+               <md>
+                   D_{\mathbf{u}}f=\nabla f\cdot\mathbf{u}
+               </md>
+               <md>
+                   =\langle2,4\rangle\cdot \left\langle\frac{3}{5},\frac{4}{5}\right\rangle
+               </md>
+               Using the dot product:
+               <md>
+                   =\frac{6}{5}+\frac{16}{5}
+               </md>
+               Therefore,
+               <md>
+                   \boxed{D_{\mathbf{u}}f(1,2)=\frac{22}{5}}
+               </md>
+               The function increases at a rate of <m>22/5</m> in the specified direction.
+           </p>
     </solution>
-  </example>
+   </example>
+
+   <example>
+    <statement>
+     <p>
+               Find the directional derivative of
+               <md>
+                   f(x,y,z)=x^{2}+y^{2}+z^{2}
+               </md>
+               at the point <m>P(1,1,1)</m> in the direction of
+               <md>
+                   \mathbf{v}=\langle1,2,2\rangle
+               </md>
+           </p>
+    </statement>
+    <solution>
+     <p>
+               Step 1: Find the gradient vector.
+               <md>
+                   \nabla f=\langle2x,2y,2z\rangle
+               </md>
+               Step 2: Evaluate at the given point.
+               <md>
+                   \nabla f(1,1,1)=\langle2,2,2\rangle
+               </md>
+               Step 3: Find the unit vector.
+               <md>
+                   |\mathbf{v}|=\sqrt{1^{2}+2^{2}+2^{2}}
+               </md>
+               <md>
+                   =\sqrt{9}=3
+               </md>
+               Therefore,
+               <md>
+                   \mathbf{u}= \left\langle\frac{1}{3},\frac{2}{3},\frac{2}{3}\right\rangle
+               </md>
+               Step 4: Calculate the directional derivative.
+               <md>
+                   D_{\mathbf{u}}f=\nabla f\cdot\mathbf{u}
+               </md>
+               <md>
+                   =\langle2,2,2\rangle\cdot \left\langle\frac{1}{3},\frac{2}{3},\frac{2}{3}\right\rangle
+               </md>
+               <md>
+                   =\frac{2}{3}+\frac{4}{3}+\frac{4}{3}
+               </md>
+               Hence,
+               <md>
+                   \boxed{D_{\mathbf{u}}f=\frac{10}{3}}
+               </md>
+           </p>
+    </solution>
+   </example>
+
+   <note>
+    <p>
+            The directional derivative tells us how quickly a surface rises or falls
+            when we move from a particular point in a specified direction.
+        </p>
+    
+        <p>
+            Consider the surface:
+            <md>
+                z=f(x,y)
+            </md>
+            At a given point: 
+            <ul>
+              <li>
+                <p>
+                  Positive directional derivative: The surface rises in
+            that direction.
+                </p>
+              </li>
+              <li>
+                <p>
+                  Negative directional derivative: The surface falls in that direction.
+                </p>
+              </li>
+              <li>
+                <p>
+                  Zero directional derivative: The instantaneous rate of change is zero in
+            that direction.
+                </p>
+              </li>
+            </ul>
+        </p>
+   </note>
+
+<exercise>
+  <p>
+        Find the directional derivative of
+        <md>
+            f(x,y)=x^{2}+3y^{2}
+        </md>
+        at <m>P(1,2)</m> in the direction of
+        <md>
+            \mathbf{v}=\langle3,4\rangle
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Find the directional derivative of
+        <md>
+            f(x,y)=xy+x^{2}
+        </md>
+        at <m>P(2,1)</m> in the direction of
+        <md>
+            \mathbf{v}=\langle1,1\rangle
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Find the directional derivative of
+        <md>
+            f(x,y,z)=x^{2}+y^{2}+z^{2}
+        </md>
+        at <m>P(1,2,3)</m> in the direction of
+        <md>
+            \mathbf{v}=\langle2,1,2\rangle
+        </md>
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Find the directional derivative of
+        <md>
+            f(x,y)=x^{2}+y^{2}
+        </md>
+        at <m>P(3,4)</m> in the direction of maximum increase.
+    </p>
+</exercise>
+
+<exercise>
+  <p>
+        Find the directional derivative of
+        <md>
+            f(x,y)=x^{2}-xy+y^{2}
+        </md>
+        at <m>P(1,2)</m> in the direction of the vector from <m>P(1,2)</m> to
+        <m>Q(4,6)</m>.
+    </p>
+</exercise>
+
 </subsection>
+
     
 </section>

@@ -454,6 +454,70 @@
     </hint>
   </exercise>
 
+
+  <exercise>
+    <p>
+            Find the distance between the planes:
+            <md>
+                2x+3y+6z-5=0
+            </md>
+            <md>
+                2x+3y+6z+9=0
+            </md>
+        </p>
+  </exercise>
+
+  <exercise>
+    <p>
+            Find the distance between:
+            <md>
+                3x+4y+12z-10=0
+            </md>
+            <md>
+                6x+8y+24z+15=0
+            </md>
+        </p>
+  </exercise>
+
+  <exercise>
+    <p>
+            Find the shortest distance between:
+            <md>
+                L_{1}:\quad x=2+t,\quad y=1+2t,\quad z=3+3t
+            </md>
+            <md>
+                L_{2}:\quad x=4+2s,\quad y=3-s,\quad z=1+2s
+            </md>
+        </p>
+  </exercise>
+
+  <exercise>
+    <p>
+            Determine whether the following two planes are parallel, intersecting, or
+            coincident.
+            If parallel and distinct, find their distance.
+            <md>
+                2x+4y+6z-8=0
+            </md>
+            <md>
+                x+2y+3z+5=0
+            </md>
+        </p>
+  </exercise>
+
+  <exercise>
+    <p>
+            Determine whether the following two lines intersect, are parallel, or are
+            skew.
+            <md>
+                L_{1}:\quad x=1+t,\quad y=2+2t,\quad z=3+3t
+            </md>
+            <md>
+                L_{2}:\quad x=2+s,\quad y=4+2s,\quad z=6+3s
+            </md>
+        </p>
+  </exercise>
+  
 </exercisegroup>
 
 

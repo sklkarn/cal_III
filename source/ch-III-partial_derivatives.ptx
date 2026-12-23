@@ -5,11 +5,10 @@
 
   <introduction>
     <p> 
-      Partial derivatives are a fundamental concept in multivariable calculus, allowing us to analyze how 
-      functions change with respect to one variable while keeping others constant. In this chapter, we will 
-      explore the definition of partial derivatives, techniques for computing them, and their applications in 
-      various fields such as physics, engineering, and economics. 
-      We will also discuss higher-order partial derivatives and the conditions under which mixed partial derivatives are equal.   
+      In this chapter, we will explore the definition of partial derivatives, techniques 
+      for computing them, and their applications in various fields such as physics, engineering, 
+      and economics. We will also discuss higher-order partial derivatives and the 
+      conditions under which mixed partial derivatives are equal.   
        </p>
         <p>
   A function <m>f</m> of two variables takes each number pair <m>(x, y)</m> from a set <m>D</m> 
@@ -104,7 +103,11 @@
     <xi:include href="sec-III-limits_cont.ptx" /> 
     <xi:include href="sec-III-partial_deriv.ptx" /> 
     <xi:include href="sec-III-pde.ptx" /> 
+      <xi:include href="sec-III-tangnt_plane.ptx" /> 
      <xi:include href="sec-III-grad.ptx" /> 
+      <xi:include href="sec-III-tngnt_level.ptx" /> 
      <xi:include href="sec-III-maxima-lagrange.ptx" /> 
+
+       <xi:include href="./ex_third.ptx" /> 
 
 </chapter>

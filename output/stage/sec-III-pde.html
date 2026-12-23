@@ -21,7 +21,8 @@
 <link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
 <style>
 @counter-style ptx-marker-1 { system: extends lower-alpha; prefix: ''; suffix: '. '; }
-@counter-style ptx-marker-2 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-2 { system: extends lower-roman; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-3 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
 </style>
 <script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
@@ -55,10 +56,10 @@ eBookConfig.email = '';
 eBookConfig.logLevel = 0;
 eBookConfig.username = '';
 eBookConfig.enableScratchAC = false;
-eBookConfig.runestone_version = '8.4.6';
+eBookConfig.runestone_version = '8.4.8';
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -105,7 +106,7 @@ eBookConfig.runestone_version = '8.4.6';
 <legend>Assistive technologies</legend>
 <label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
 </fieldset>
-<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec-III_partial_deriv.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-III-partial_derivatives.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-III-grad.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="sec-III_partial_deriv.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="ch-III-partial_derivatives.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="sec-III-tangnt_plane.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
 </div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\newcommand{\N}{\mathbb N} \newcommand{\Z}{\mathbb Z} \newcommand{\Q}{\mathbb Q} \newcommand{\R}{\mathbb R}
 \newcommand{\lt}{&lt;}
 \newcommand{\gt}{&gt;}
@@ -158,7 +159,10 @@ eBookConfig.runestone_version = '8.4.6';
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#sec-skew_lines" class="internal"><span class="codenumber">1.3.1</span> <span class="title">Skew Lines</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#sec-planes" class="internal"><span class="codenumber">1.3.2</span> <span class="title">Planes</span></a></div>
-<ul id="ptx-toc-group-sec-planes" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#distance-from-point-to-plane" class="internal"><span class="codenumber">1.3.2.1</span> <span class="title">Distance from a Point to a Plane</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec-planes" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#distance-from-point-to-plane" class="internal"><span class="codenumber">1.3.2.1</span> <span class="title">Distance from a Point to a Plane</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#subsubsec-dist_bet_planes" class="internal"><span class="codenumber">1.3.2.2</span> <span class="title">Distance Between Parallel Planes</span></a></div></li>
+</ul>
 </li>
 </ul>
 </li>
@@ -198,27 +202,34 @@ eBookConfig.runestone_version = '8.4.6';
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-III-level_curves.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Level Curves</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec-III-limits_cont.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Limits and Continuity</span></a></div>
-<ul id="ptx-toc-group-sec-III-limits_cont" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-continuity" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Continuity</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec-III-limits_cont" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-continuity" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Continuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-discontinuity" class="internal"><span class="codenumber">3.2.2</span> <span class="title">Discontinuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-differentiability" class="internal"><span class="codenumber">3.2.3</span> <span class="title">Differentiability</span></a></div></li>
+</ul>
 </li>
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-III_partial_deriv.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Partial Derivatives</span></a></div></li>
 <li class="toc-item toc-section contains-active">
 <div class="toc-title-box"><a href="sec-III-pde.html" class="internal"><span class="codenumber">3.4</span> <span class="title">Partial Differential Equations</span></a></div>
-<ul class="structural toc-item-list active" id="ptx-toc-group-sec-III-pde">
-<li class="toc-item toc-subsection">
-<div class="toc-title-box"><a href="sec-III-pde.html#subsec-tangnt_plane" class="internal"><span class="codenumber">3.4.1</span> <span class="title">Tangent Planes and Linear Approximations</span></a></div>
-<ul id="ptx-toc-group-subsec-tangnt_plane" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-III-pde.html#subsec-tangnt_plane-12" class="internal"><span class="codenumber">3.4.1</span> <span class="title">Tangent Plane Quiz</span></a></div></li></ul>
+<ul class="structural toc-item-list active" id="ptx-toc-group-sec-III-pde"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-pde.html#subsec-implicit-diff" class="internal"><span class="codenumber">3.4.1</span> <span class="title">Implicit Differentiation</span></a></div></li></ul>
 </li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-pde.html#subsec-implicit-diff" class="internal"><span class="codenumber">3.4.2</span> <span class="title">Implicit Differentiation</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-III-tangnt_plane.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Tangent Plane and Linear Approximations</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-III-grad.html" class="internal"><span class="codenumber">3.6</span> <span class="title">Gradient Vector</span></a></div>
+<ul id="ptx-toc-group-sec-III-grad" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-grad.html#subsec-Grad_level" class="internal"><span class="codenumber">3.6.1</span> <span class="title">Relationship Between Gradient and Level Curves</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-III-tngnt_level.html" class="internal"><span class="codenumber">3.7</span> <span class="title">Tangent Planes to Level Surfaces</span></a></div>
+<ul id="ptx-toc-group-sec-III-tngnt_level" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-tngnt_level.html#subsec-grad_normal" class="internal"><span class="codenumber">3.7.1</span> <span class="title">Gradient Vector and Normal Vector</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-tngnt_level.html#subsec-explict_surf" class="internal"><span class="codenumber">3.7.2</span> <span class="title">Tangent Plane to an Explicit Surface</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-section">
-<div class="toc-title-box"><a href="sec-III-grad.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Gradient Vector</span></a></div>
-<ul id="ptx-toc-group-sec-III-grad" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-grad.html#subsec-tangent-to-level" class="internal"><span class="codenumber">3.5.1</span> <span class="title">Tangent Planes to Level Surfaces</span></a></div></li></ul>
+<div class="toc-title-box"><a href="sec-III-maxima-lagrange.html" class="internal"><span class="codenumber">3.8</span> <span class="title">Maxima and Minima</span></a></div>
+<ul id="ptx-toc-group-sec-III-maxima-lagrange" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-maxima-lagrange.html#subsec-lagrange-mult" class="internal"><span class="codenumber">3.8.1</span> <span class="title">Lagrange Multipliers</span></a></div></li></ul>
 </li>
-<li class="toc-item toc-section">
-<div class="toc-title-box"><a href="sec-III-maxima-lagrange.html" class="internal"><span class="codenumber">3.6</span> <span class="title">Maxima and Minima</span></a></div>
-<ul id="ptx-toc-group-sec-III-maxima-lagrange" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-maxima-lagrange.html#subsec-lagrange-mult" class="internal"><span class="codenumber">3.6.1</span> <span class="title">Lagrange Multipliers</span></a></div></li></ul>
-</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_third.html" class="internal"><span class="codenumber">3.9</span> <span class="title">Exercise III</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-chapter">
@@ -262,7 +273,7 @@ eBookConfig.runestone_version = '8.4.6';
 <span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Partial Differential Equations</span>
 </h1>
 <section class="introduction" id="sec-III-pde-2">
-<div class="para" id="sec-III-pde-2-1">A partial differential equation (PDE) is an equation involving an unknown multivariable function and its partial derivatives with respect to two or more independent variables.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-III-pde-2-1">A Partial Differential Equation (PDE) is an equation that involves an unknown function of two or more independent variables and its partial derivatives.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="sec-III-pde-2-2">
 <div class="para">Suppose <span class="process-math">\(u = f(x, y)\)</span> is an unknown function of two independent variables <span class="process-math">\(x\)</span> and <span class="process-math">\(y\text{.}\)</span> A general PDE relates <span class="process-math">\((x, y)\text{,}\)</span> the function <span class="process-math">\(u\text{,}\)</span> and its partial derivatives such as</div>
@@ -276,7 +287,7 @@ eBookConfig.runestone_version = '8.4.6';
 \frac{\partial^{2} u}{\partial y^{2}} = u_{yy}.
 \end{equation*}
 </div>
-<div class="para">The general form of PDE of a function <span class="process-math">\(u=f(x,y)\text{,}\)</span> is</div>
+<div class="para">The general form of  PDE (linear homogeneous) of a function <span class="process-math">\(u=f(x,y)\text{,}\)</span> is</div>
 <div class="displaymath process-math" id="sec-III-pde-2-2-8">
 \begin{equation*}
 \boxed{F\left(x,y,u,\frac{\partial u}{\partial x}, \frac{\partial u}{\partial y},\frac{\partial^2 u}{\partial x^2},\frac{\partial^2 u}{\partial x \partial y},\frac{\partial^2 u}{\partial y^2}, \cdots \right) =0}
@@ -288,23 +299,29 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="para">The first order linear partial differential equation is given as</div>
 <div class="displaymath process-math" id="sec-III-pde-2-3-1">
 \begin{equation*}
-\dfrac{\partial u}{\partial x}+ \dfrac{\partial u}{\partial y}= 0
+\boxed{ \dfrac{\partial u}{\partial x}+ \dfrac{\partial u}{\partial y}= 0 }
 \end{equation*}
 </div>
-<div class="para">The first order linear PDE in transport mechanism is given as</div>
+<div class="para">Second-order PDE</div>
 <div class="displaymath process-math" id="sec-III-pde-2-3-2">
 \begin{equation*}
-\dfrac{\partial u}{\partial t}+ c\dfrac{\partial u}{\partial x}= 0
+\boxed{\frac{\partial^{2} u}{\partial x^{2}}+ \frac{\partial^{2} u}{\partial y^{2}}=0}
+\end{equation*}
+</div>
+<div class="para">The first order PDE in transport mechanism:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-3-3">
+\begin{equation*}
+\boxed{\dfrac{\partial u}{\partial t}+ c\dfrac{\partial u}{\partial x}= 0 }
 \end{equation*}
 </div>
 <div class="para">For example when quantity <span class="process-math">\(u\)</span> moves along the <span class="process-math">\(x\)</span>-axis at constant speed <span class="process-math">\(c\)</span> without changing shape.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="sec-III-pde-2-4">
-<div class="para">The second order linear PDE for heat equation is given as</div>
+<div class="para">The second order PDE of heat equation:</div>
 <div class="displaymath process-math" id="sec-III-pde-2-4-1">
 \begin{equation*}
-\dfrac{\partial u}{\partial t}= \alpha \dfrac{\partial^2 u}{\partial x^2}\text{.}
+\boxed{ \dfrac{\partial u}{\partial t}= \alpha \dfrac{\partial^2 u}{\partial x^2} } \text{.}
 \end{equation*}
 </div>
 <div class="para">For example, temperature or diffusion <span class="process-math">\(u(x, t)\)</span> spreading over time with thermal diffusivity <span class="process-math">\(\alpha \gt 0\text{.}\)</span>
@@ -312,10 +329,10 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="sec-III-pde-2-5">
-<div class="para">The second-order linear PDE of a wave equation is given as</div>
+<div class="para">The second-order PDE of wave equation:</div>
 <div class="displaymath process-math" id="sec-III-pde-2-5-1">
 \begin{equation*}
-\dfrac{\partial^2 u}{\partial t^2}= c^{2} \dfrac{\partial^2 u}{\partial x^2}\text{.}
+\boxed{ \dfrac{\partial^2 u}{\partial t^2}= c^{2} \dfrac{\partial^2 u}{\partial x^2} } \text{.}
 \end{equation*}
 </div>
 <div class="para">Vibrations or wave propagation (e.g., a string or acoustic wave) with wave speed <span class="process-math">\(c\)</span>
@@ -323,380 +340,444 @@ eBookConfig.runestone_version = '8.4.6';
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="sec-III-pde-2-6">
-<div class="para">The second-order linear PDE of Laplace’s equation is given as</div>
+<div class="para">The second-order PDE of Laplace’s equation:</div>
 <div class="displaymath process-math" id="sec-III-pde-2-6-1">
 \begin{equation*}
-\dfrac{\partial^2 u}{\partial x^2}+ \dfrac{\partial^2 u}{\partial y^2}= 0
+\boxed{ \dfrac{\partial^2 u}{\partial x^2}+ \dfrac{\partial^2 u}{\partial y^2}= 0 } 
 \end{equation*}
 </div>
 <div class="para">Steady-state temperature, electrostatic potential, or incompressible irrotational flow.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="sec-III-pde-2-7" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<div class="para" id="sec-III-pde-2-7">Linear PDE is of two types: Homogeneous and Non-Homogeneous linear PDE.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-III-pde-2-8">
+<div class="para">A linear PDE is called homogeneous if the right-hand side of the equation is zero. General form (second-order PDE)</div>
+<div class="displaymath process-math" id="sec-III-pde-2-8-1">
+\begin{equation*}
+A\frac{\partial^{2}u}{\partial x^{2}}+B\frac{\partial^{2}u}{\partial x\partial y}+C\frac{\partial^{2}u}{\partial y^{2}}+D\frac{\partial u}{\partial x}+E\frac{\partial u}{\partial y}+Fu=0
+\end{equation*}
+</div>
+<div class="para">Here, the right-hand side is zero.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-III-pde-2-9">
+<div class="para">Example 1:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-9-1">
+\begin{equation*}
+\boxed{\frac{\partial u}{\partial x}+ \frac{\partial u}{\partial y}=0}
+\end{equation*}
+</div>
+<div class="para">Example 2:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-9-2">
+\begin{equation*}
+\boxed{\frac{\partial^{2}u}{\partial x^{2}}+ \frac{\partial^{2}u}{\partial y^{2}}=0}
+\end{equation*}
+</div>
+<div class="para">Example 3:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-9-3">
+\begin{equation*}
+\boxed{\frac{\partial^{2}u}{\partial t^{2}} -c^2\frac{\partial^{2}u}{\partial x^{2}}=0}
+\end{equation*}
+</div>
+<div class="para">All these are homogeneous linear PDEs.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-III-pde-2-10">
+<div class="para">A linear PDE is called non-homogeneous if the right-hand side contains a nonzero function of the independent variables. General form</div>
+<div class="displaymath process-math" id="sec-III-pde-2-10-1">
+\begin{equation*}
+A\frac{\partial^{2}u}{\partial x^{2}}+B\frac{\partial^{2}u}{\partial x\partial y}+C\frac{\partial^{2}u}{\partial y^{2}}+D\frac{\partial u}{\partial x}+E\frac{\partial u}{\partial y}+Fu=g(x,y)
+\end{equation*}
+</div>
+<div class="para">where</div>
+<div class="displaymath process-math" id="sec-III-pde-2-10-2">
+\begin{equation*}
+g(x,y)\neq 0.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-III-pde-2-11">
+<div class="para">Example 1:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-11-1">
+\begin{equation*}
+\boxed{\frac{\partial u}{\partial x}+ \frac{\partial u}{\partial y}=x+y}
+\end{equation*}
+</div>
+<div class="para">Example 2:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-11-2">
+\begin{equation*}
+\boxed{\frac{\partial^{2}u}{\partial x^{2}}+ \frac{\partial^{2}u}{\partial y^{2}}=x^2+y^2}
+\end{equation*}
+</div>
+<div class="para">Example 3:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-11-3">
+\begin{equation*}
+\boxed{\frac{\partial^{2}u}{\partial t^{2}} -c^2\frac{\partial^{2}u}{\partial x^{2}}=\sin x}
+\end{equation*}
+</div>
+<div class="para">These are non-homogeneous linear PDEs.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-III-pde-2-12" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h2></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="sec-III-pde-2-7-1-1">Show that the function <span class="process-math">\(u(x,y)=e^x \sin y\)</span>  is a solution of Laplace’s equation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para logical" id="sec-III-pde-2-12-1-1">
+<div class="para">Solve:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-12-1-1-1">
+\begin{equation*}
+\frac{\partial z}{\partial x}+2\frac{\partial z}{\partial y}=0.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-12-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
-<details id="sec-III-pde-2-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<details id="sec-III-pde-2-12-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para logical" id="sec-III-pde-2-7-2-1">
+<div class="para logical" id="sec-III-pde-2-12-2-1">
+<div class="para">Assume that</div>
+<div class="displaymath process-math" id="sec-III-pde-2-12-2-1-1">
+\begin{equation*}
+z=f(y-2x).
+\end{equation*}
+</div>
+<div class="para">Let</div>
+<div class="displaymath process-math" id="sec-III-pde-2-12-2-1-2">
+\begin{equation*}
+u=y-2x.
+\end{equation*}
+</div>
+<div class="para">Using the chain rule,</div>
+<div class="displaymath process-math" id="sec-III-pde-2-12-2-1-3">
+\begin{equation*}
+\frac{\partial z}{\partial x}=\frac{df}{du}\frac{\partial u}{\partial x}   =-2f'(u).
+\end{equation*}
+</div>
+<div class="para">Similarly,</div>
+<div class="displaymath process-math" id="sec-III-pde-2-12-2-1-4">
+\begin{equation*}
+\frac{\partial z}{\partial y}=f'(u).
+\end{equation*}
+</div>
+<div class="para">Substituting into the original equation,</div>
+<div class="displaymath process-math" id="sec-III-pde-2-12-2-1-5">
+\begin{equation*}
+-2f'(u)+2f'(u)=0.
+\end{equation*}
+</div>
+<div class="para">Therefore, the general solution is</div>
+<div class="displaymath process-math" id="sec-III-pde-2-12-2-1-6">
+\begin{equation*}
+\boxed{z=f(y-2x)}
+\end{equation*}
+</div>
+<div class="para">where <span class="process-math">\(f\)</span> is an arbitrary function.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-12-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.4.1.1"><a tabindex="-1" href="#sec-III-pde-2-12-2" title="Copy heading and permalink for Solution 3.4.1.1" aria-label="Copy heading and permalink for Solution 3.4.1.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.1"><a tabindex="-1" href="#sec-III-pde-2-12" title="Copy heading and permalink for Example 3.4.1" aria-label="Copy heading and permalink for Example 3.4.1">🔗</a></div>
+</article></details>
+<details id="sec-III-pde-2-13" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-III-pde-2-13-1">
+<div class="para">Solve:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-13-1-1">
+\begin{equation*}
+\frac{\partial u}{\partial x}-3\frac{\partial u}{\partial y}=0.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-13-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.2"><a tabindex="-1" href="#sec-III-pde-2-13" title="Copy heading and permalink for Example 3.4.2" aria-label="Copy heading and permalink for Example 3.4.2">🔗</a></div>
+</article></details>
+<details id="sec-III-pde-2-14" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.3</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-III-pde-2-14-1">
+<div class="para">Solve:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-14-1-1">
+\begin{equation*}
+2\frac{\partial u}{\partial x}+5\frac{\partial u}{\partial y}=0.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-14-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.3"><a tabindex="-1" href="#sec-III-pde-2-14" title="Copy heading and permalink for Example 3.4.3" aria-label="Copy heading and permalink for Example 3.4.3">🔗</a></div>
+</article></details>
+<details id="sec-III-pde-2-15" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.4</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-III-pde-2-15-1-1">Show that the function <span class="process-math">\(u(x,y)=e^x \sin y\)</span>  is a solution of Laplace’s equation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-15-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="sec-III-pde-2-15-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="sec-III-pde-2-15-2-1">
 <div class="para">We first compute the second-order partial derivatives: <span class="process-math">\(u_x= e^x \sin y \text{,}\)</span>  <span class="process-math">\(u_y= e^x \cos y \text{,}\)</span>   <span class="process-math">\(u_{xx}= e^x \sin y \text{,}\)</span> <span class="process-math">\(u_{yy}= - e^x \sin y \text{,}\)</span> so,</div>
-<div class="displaymath process-math" id="sec-III-pde-2-7-2-1-5">
+<div class="displaymath process-math" id="sec-III-pde-2-15-2-1-5">
 \begin{equation*}
 u_{xx} + u_{yy} = e^x \sin y - e^x \sin y = 0
 \end{equation*}
 </div>
 <div class="para">Therefore <span class="process-math">\(u\)</span> satisfies Laplace’s equation.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-15-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.4.1.1"><a tabindex="-1" href="#sec-III-pde-2-7-2" title="Copy heading and permalink for Solution 3.4.1.1" aria-label="Copy heading and permalink for Solution 3.4.1.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.4.4.1"><a tabindex="-1" href="#sec-III-pde-2-15-2" title="Copy heading and permalink for Solution 3.4.4.1" aria-label="Copy heading and permalink for Solution 3.4.4.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.1"><a tabindex="-1" href="#sec-III-pde-2-7" title="Copy heading and permalink for Example 3.4.1" aria-label="Copy heading and permalink for Example 3.4.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.4"><a tabindex="-1" href="#sec-III-pde-2-15" title="Copy heading and permalink for Example 3.4.4" aria-label="Copy heading and permalink for Example 3.4.4">🔗</a></div>
 </article></details>
-<details id="sec-III-pde-2-8" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<details id="sec-III-pde-2-16" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.5</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h2></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="sec-III-pde-2-8-1-1">Verify that the function <span class="process-math">\(u(x,t) =\sin (x-at) \)</span> satisfies the wave equation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-III-pde-2-16-1-1">Verify that the function <span class="process-math">\(u(x,t) =\sin (x-at) \)</span> satisfies the wave equation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-16-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
-<details id="sec-III-pde-2-8-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<details id="sec-III-pde-2-16-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para logical" id="sec-III-pde-2-8-2-1">
-<div class="displaymath process-math" id="sec-III-pde-2-8-2-1-1">
+<div class="para logical" id="sec-III-pde-2-16-2-1">
+<div class="displaymath process-math" id="sec-III-pde-2-16-2-1-1">
 \begin{equation*}
 u_x = \cos (x-at)   \quad \text{ and } \quad  u_t = -a \cos (x-at)
 \end{equation*}
 </div>
-<div class="displaymath process-math" id="sec-III-pde-2-8-2-1-2">
+<div class="displaymath process-math" id="sec-III-pde-2-16-2-1-2">
 \begin{equation*}
 u_{xx} = -\sin (x-at)   \quad \text{ and } \quad  u_{tt} = a^2 \sin (x-at) = a^2 u_{xx}
 \end{equation*}
 </div>
-<div class="displaymath process-math" id="sec-III-pde-2-8-2-1-3">
+<div class="displaymath process-math" id="sec-III-pde-2-16-2-1-3">
 \begin{equation*}
 \therefore \frac{\partial^2 u}{\partial t^2} = a^2 \frac{\partial^2 u}{\partial x^2}
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-16-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.4.2.1"><a tabindex="-1" href="#sec-III-pde-2-8-2" title="Copy heading and permalink for Solution 3.4.2.1" aria-label="Copy heading and permalink for Solution 3.4.2.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.4.5.1"><a tabindex="-1" href="#sec-III-pde-2-16-2" title="Copy heading and permalink for Solution 3.4.5.1" aria-label="Copy heading and permalink for Solution 3.4.5.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.2"><a tabindex="-1" href="#sec-III-pde-2-8" title="Copy heading and permalink for Example 3.4.2" aria-label="Copy heading and permalink for Example 3.4.2">🔗</a></div>
-</article></details></section>
-<section class="subsection" id="subsec-tangnt_plane">
-<h2 class="heading hide-type">
-<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Tangent Planes and Linear Approximations</span>
-</h2>
-<div class="para logical" id="subsec-tangnt_plane-2">
-<div class="para">In single-variable calculus, a differentiable function <span class="process-math">\(y = f(x)\)</span> has a tangent line at <span class="process-math">\(x_{0}\)</span> that approximates the curve locally:</div>
-<div class="displaymath process-math" id="subsec-tangnt_plane-2-3">
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.5"><a tabindex="-1" href="#sec-III-pde-2-16" title="Copy heading and permalink for Example 3.4.5" aria-label="Copy heading and permalink for Example 3.4.5">🔗</a></div>
+</article></details>
+<div class="para" id="sec-III-pde-2-17">The order of a PDE is determined by the highest-order partial derivative appearing in the equation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-17" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-III-pde-2-18">
+<div class="para">First-order PDE</div>
+<div class="displaymath process-math" id="sec-III-pde-2-18-1">
 \begin{equation*}
-L(x) = f(x_{0}) + f'(x_{0})(x - x_{0})
+\frac{\partial u}{\partial x}+\frac{\partial u}{\partial y}=x+y
 \end{equation*}
 </div>
-<div class="para">In multivariable calculus, a differentiable function of two variables <span class="process-math">\(z = f(x, y)\)</span> defines a surface <span class="process-math">\(S\)</span> in <span class="process-math">\(\mathbb{R}^{3}\text{.}\)</span> At a point <span class="process-math">\(P_{0}(x_{0}, y_{0}, z_{0})\)</span> on <span class="process-math">\(S\text{,}\)</span> the best flat approximation to the surface is the tangent plane.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para">Highest derivative is first order.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-18" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/tangent-plane.jpeg" class="contained"></div>
-<div class="para logical" id="subsec-tangnt_plane-4">
-<div class="para">
-<dfn class="terminology">Equation of the Tangent Plane:</dfn>  Using the normal vector <span class="process-math">\(\mathbf{n}= \langle a, b, c \rangle\)</span> and point <span class="process-math">\(P_{0}(x_{0}, y_{0}, z_{0})\text{,}\)</span> the general scalar equation of a plane is:</div>
-<div class="displaymath process-math" id="subsec-tangnt_plane-4-4">
+<div class="para logical" id="sec-III-pde-2-19">
+<div class="para">Second-order PDE</div>
+<div class="displaymath process-math" id="sec-III-pde-2-19-1">
 \begin{equation*}
-a(x - x_{0}) + b(y - y_{0}) + c(z - z_{0}) = 0
+\frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2}u}{\partial y^{2}}=0
 \end{equation*}
 </div>
-<div class="para">Substituting <span class="process-math">\(a = f_{x}(x_{0}, y_{0})\text{,}\)</span> <span class="process-math">\(b = f_{y}(x_{0}, y_{0})\text{,}\)</span> and <span class="process-math">\(c = -1\text{,}\)</span> and solving for <span class="process-math">\(z\text{,}\)</span> yields the tangent plane equation for <span class="process-math">\(z = f(x, y)\)</span> at <span class="process-math">\((x_{0}, y_{0})\text{:}\)</span>
+<div class="para">Highest derivative is second order.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-19" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="displaymath process-math" id="subsec-tangnt_plane-4-11">
+<div class="para logical" id="sec-III-pde-2-20">
+<div class="para">Third-order PDE</div>
+<div class="displaymath process-math" id="sec-III-pde-2-20-1">
 \begin{equation*}
-z - z_{0} = f_{x}(x_{0}, y_{0})(x - x_{0}) + f_{y}(x_{0}, y_{0})(y - y_{0})
+\frac{\partial^{3}u}{\partial x^{3}}+\frac{\partial^{3}u}{\partial y^{3}}=0
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para">Highest derivative is third order.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-20" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="subsec-tangnt_plane-5">
-<div class="para">
-<dfn class="terminology">Linear Approximation and Differentials:</dfn> Rewriting the right-hand side defines the linearization (tangent plane approximation) of <span class="process-math">\(f\)</span> at <span class="process-math">\((x_{0}, y_{0})\text{:}\)</span>
-</div>
-<div class="displaymath process-math" id="subsec-tangnt_plane-5-4">
-\begin{equation*}
-L(x, y) = f(x_{0}, y_{0}) + f_{x}(x_{0}, y_{0})(x - x_{0}) + f_{y}(x_{0}, y_{0})(y - y_{0})
-\end{equation*}
-</div>
-<div class="para">For <span class="process-math">\((x, y)\)</span> close to <span class="process-math">\((x_{0}, y_{0})\text{,}\)</span> we write <span class="process-math">\(f(x, y) \approx L(x, y)\text{.}\)</span> Setting <span class="process-math">\(\Delta x = x - x_{0}\)</span> and <span class="process-math">\(\Delta y = y - y_{0}\text{,}\)</span> the total differential is:</div>
-<div class="displaymath process-math" id="subsec-tangnt_plane-5-10">
-\begin{equation*}
-dz = f_{x}(x_{0}, y_{0})\,dx + f_{y}(x_{0}, y_{0})\,dy
-\end{equation*}
-</div>
-<div class="para">which estimates the change <span class="process-math">\(\Delta z = f(x_{0} + \Delta x, y_{0} + \Delta y) - f(x_{0}, y_{0})\)</span> along the tangent plane.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="para logical" id="subsec-tangnt_plane-6">
-<div class="para">
-<dfn class="terminology">Level Surfaces and the Gradient:</dfn> When a surface is defined implicitly as a level surface <span class="process-math">\(F(x, y, z) = k\)</span> rather than explicitly as <span class="process-math">\(z = f(x, y)\text{,}\)</span> the gradient vector <span class="process-math">\(\nabla F(x_{0}, y_{0}, z_{0}) = \langle F_{x}, F_{y}, F_{z} \rangle\)</span> is normal to the surface at <span class="process-math">\(P_{0}(x_{0}, y_{0}, z_{0})\)</span> (provided <span class="process-math">\(\nabla F \neq \mathbf{0}\)</span>).The tangent plane equation in implicit form is:</div>
-<div class="displaymath process-math" id="subsec-tangnt_plane-6-7">
-\begin{equation*}
-F_{x}(x_{0}, y_{0}, z_{0})(x - x_{0}) + F_{y}(x_{0}, y_{0}, z_{0})(y - y_{0}) + F_{z}(x_{0}, y_{0}, z_{0})(z - z_{0}) = 0
-\end{equation*}
-</div>
-<div class="para">Setting <span class="process-math">\(F(x, y, z) = f(x, y) - z = 0\)</span> recovers <span class="process-math">\(\nabla F = \langle f_{x}, f_{y}, -1 \rangle\text{,}\)</span> matching the explicit formula above.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<details id="subsec-tangnt_plane-7" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.3</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
-</h3></summary>
+<details id="sec-III-pde-2-21" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.6</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-tangnt_plane-7-1-1">Find the equation of the tangent plane to the paraboloid <span class="process-math">\(z = f(x, y) = x^{2} + 2y^{2}\)</span> at the point <span class="process-math">\((1, -1, 3)\text{,}\)</span> and use it to approximate <span class="process-math">\(f(1.05, -0.96)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para logical" id="sec-III-pde-2-21-1">
+<div class="para">Form a PDE by eliminating arbitrary constants:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-21-1-1">
+\begin{equation*}
+u=ax^{2}+by^{2}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-21-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.6"><a tabindex="-1" href="#sec-III-pde-2-21" title="Copy heading and permalink for Example 3.4.6" aria-label="Copy heading and permalink for Example 3.4.6">🔗</a></div>
+</article></details>
+<details id="sec-III-pde-2-22" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.7</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-III-pde-2-22-1">
+<div class="para">Form a PDE by eliminating arbitrary constants:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-22-1-1">
+\begin{equation*}
+u=(x+a)(y+b)
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-22-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.7"><a tabindex="-1" href="#sec-III-pde-2-22" title="Copy heading and permalink for Example 3.4.7" aria-label="Copy heading and permalink for Example 3.4.7">🔗</a></div>
+</article></details>
+<details id="sec-III-pde-2-23" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.8</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-III-pde-2-23-1">
+<div class="para">Form a PDE by eliminating the arbitrary function:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-23-1-1">
+\begin{equation*}
+u=f(x^{2}+y^{2})
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-23-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.8"><a tabindex="-1" href="#sec-III-pde-2-23" title="Copy heading and permalink for Example 3.4.8" aria-label="Copy heading and permalink for Example 3.4.8">🔗</a></div>
+</article></details>
+<details id="sec-III-pde-2-24" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.9</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-III-pde-2-24-1">
+<div class="para">Find the order and degree of:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-24-1-1">
+\begin{equation*}
+\left(\frac{\partial^{2}z}{\partial x^{2}}\right)^{2} +\left(\frac{\partial z}{\partial y}\right)^{3}=0
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-24-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.9"><a tabindex="-1" href="#sec-III-pde-2-24" title="Copy heading and permalink for Example 3.4.9" aria-label="Copy heading and permalink for Example 3.4.9">🔗</a></div>
+</article></details>
+<details id="sec-III-pde-2-25" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.10</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-III-pde-2-25-1">
+<div class="para">Classify the following PDE:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-25-1-1">
+\begin{equation*}
+\frac{\partial^{2}u}{\partial x^{2}}-4\frac{\partial^{2}u}{\partial x\partial y}+3\frac{\partial^{2}u}{\partial y^{2}}=0
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-25-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.10"><a tabindex="-1" href="#sec-III-pde-2-25" title="Copy heading and permalink for Example 3.4.10" aria-label="Copy heading and permalink for Example 3.4.10">🔗</a></div>
+</article></details>
+<details id="sec-III-pde-2-26" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.11</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-III-pde-2-26-1-1">
+<div class="para">Solve:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-26-1-1-1">
+\begin{equation*}
+\frac{\partial^{2}u}{\partial x^{2}}-\frac{\partial^{2}u}{\partial y^{2}}=0.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-26-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
-<details id="subsec-tangnt_plane-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<details id="sec-III-pde-2-26-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para logical" id="subsec-tangnt_plane-7-2-1">
-<ul class="disc" id="subsec-tangnt_plane-7-2-1-1">
-<li id="subsec-tangnt_plane-7-2-1-1-1">
-<div class="para logical" id="subsec-tangnt_plane-7-2-1-1-1-1">
-<div class="para">Compute partial derivatives:</div>
-<div class="displaymath process-math" id="subsec-tangnt_plane-7-2-1-1-1-1-1">
+<div class="para logical" id="sec-III-pde-2-26-2-1">
+<div class="para">Step 1: Write using operator notation.</div>
+<div class="displaymath process-math" id="sec-III-pde-2-26-2-1-1">
 \begin{equation*}
-f_{x}(x, y) = 2x, \qquad f_{y}(x, y) = 4y
+(D^{2}-D'^{2})u=0.
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-7-2-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-tangnt_plane-7-2-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
-</li>
-<li id="subsec-tangnt_plane-7-2-1-1-2">
-<div class="para logical" id="subsec-tangnt_plane-7-2-1-1-2-1">
-<div class="para">Evaluate at <span class="process-math">\((x_{0}, y_{0}) = (1, -1)\text{:}\)</span>
-</div>
-<div class="displaymath process-math" id="subsec-tangnt_plane-7-2-1-1-2-1-2">
+<div class="para">Step 2: Factorize.</div>
+<div class="displaymath process-math" id="sec-III-pde-2-26-2-1-2">
 \begin{equation*}
-f_{x}(1, -1) = 2(1) = 2, \qquad f_{y}(1, -1) = 4(-1) = -4
+(D-D')(D+D')u=0.
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-7-2-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para">Step 3: Find the auxiliary equation.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-26-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-tangnt_plane-7-2-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
-</li>
-<li id="subsec-tangnt_plane-7-2-1-1-3">
-<div class="para logical" id="subsec-tangnt_plane-7-2-1-1-3-1">
-<div class="para">Write the tangent plane equation:</div>
-<div class="displaymath process-math" id="subsec-tangnt_plane-7-2-1-1-3-1-1">
+<div class="para logical" id="sec-III-pde-2-26-2-2">
+<div class="para">Put <span class="process-math">\(D=mD'\text{.}\)</span>
+</div>
+<div class="displaymath process-math" id="sec-III-pde-2-26-2-2-2">
 \begin{equation*}
-z - 3 = 2(x - 1) - 4(y + 1)
+m^{2}-1=0
 \end{equation*}
 </div>
-<div class="para">Simplifying gives <span class="process-math">\(z = 2x - 4y - 2\text{.}\)</span>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-7-2-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-tangnt_plane-7-2-1-1-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
-</li>
-<li id="subsec-tangnt_plane-7-2-1-1-4">
-<div class="para logical" id="subsec-tangnt_plane-7-2-1-1-4-1">
-<div class="para">Approximate <span class="process-math">\(f(1.05, -0.96)\text{:}\)</span>
-</div>
-<div class="displaymath process-math" id="subsec-tangnt_plane-7-2-1-1-4-1-2">
+<div class="displaymath process-math" id="sec-III-pde-2-26-2-2-3">
 \begin{equation*}
-L(1.05, -0.96) = 3 + 2(0.05) + (-4)(0.04) = 3 + 0.10 - 0.16 = 2.94
+(m-1)(m+1)=0.
 \end{equation*}
 </div>
-<div class="para">(Exact value: <span class="process-math">\((1.05)^{2} + 2(-0.96)^{2} = 1.1025 + 1.8432 = 2.9457\text{.}\)</span>)</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-7-2-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para">Therefore,</div>
+<div class="displaymath process-math" id="sec-III-pde-2-26-2-2-4">
+\begin{equation*}
+m=1,-1.
+\end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-tangnt_plane-7-2-1-1-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
-</li>
-</ul>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para">Step 4: Write the general solution.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-26-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.4.3.1"><a tabindex="-1" href="#subsec-tangnt_plane-7-2" title="Copy heading and permalink for Solution 3.4.3.1" aria-label="Copy heading and permalink for Solution 3.4.3.1">🔗</a></div>
+<div class="para logical" id="sec-III-pde-2-26-2-3">
+<div class="para">For <span class="process-math">\(m=1\text{,}\)</span>
+</div>
+<div class="displaymath process-math" id="sec-III-pde-2-26-2-3-2">
+\begin{equation*}
+u_{1}=f(y+x).
+\end{equation*}
+</div>
+<div class="para">For <span class="process-math">\(m=-1\text{,}\)</span>
+</div>
+<div class="displaymath process-math" id="sec-III-pde-2-26-2-3-4">
+\begin{equation*}
+u_{2}=g(y-x).
+\end{equation*}
+</div>
+<div class="para">Hence,</div>
+<div class="displaymath process-math" id="sec-III-pde-2-26-2-3-5">
+\begin{equation*}
+\boxed{u=f(x+y)+g(x-y)}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-26-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.4.11.1"><a tabindex="-1" href="#sec-III-pde-2-26-2" title="Copy heading and permalink for Solution 3.4.11.1" aria-label="Copy heading and permalink for Solution 3.4.11.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.3"><a tabindex="-1" href="#subsec-tangnt_plane-7" title="Copy heading and permalink for Example 3.4.3" aria-label="Copy heading and permalink for Example 3.4.3">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.11"><a tabindex="-1" href="#sec-III-pde-2-26" title="Copy heading and permalink for Example 3.4.11" aria-label="Copy heading and permalink for Example 3.4.11">🔗</a></div>
 </article></details>
-<article class="definition definition-like" id="def-linear-approx"><h3 class="heading">
-<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.4</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
-</h3>
-<div class="para logical" id="def-linear-approx-1-1">
-<div class="para">If <span class="process-math">\(z=f(x,y) \)</span> then <span class="process-math">\(f\)</span> is differentiable at <span class="process-math">\((a,b) \)</span> if <span class="process-math">\(|Delta z\)</span> can be expressed in the form</div>
-<div class="displaymath process-math" id="def-linear-approx-1-1-5">
+<details id="sec-III-pde-2-27" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.12</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-III-pde-2-27-1">
+<div class="para">Solve:</div>
+<div class="displaymath process-math" id="sec-III-pde-2-27-1-1">
 \begin{equation*}
-\Delta z= f_x(a,b)\Delta x +  f_y(a,b)\Delta y +\epsilon_1 \Delta x + \epsilon_2 \Delta y  
+\frac{\partial^{2}u}{\partial x^{2}}-4\frac{\partial^{2}u}{\partial y^{2}}=0.
 \end{equation*}
 </div>
-<div class="para">Where <span class="process-math">\(\epsilon_1\)</span> and <span class="process-math">\(\epsilon_2\)</span> <span class="process-math">\(\to 0 \)</span> as <span class="process-math">\((\Delta x, \Delta y) \to (0,0).\)</span>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-pde-2-27-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#def-linear-approx-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Definition 3.4.4"><a tabindex="-1" href="#def-linear-approx" title="Copy heading and permalink for Definition 3.4.4" aria-label="Copy heading and permalink for Definition 3.4.4">🔗</a></div>
-</article>
-<article class="theorem theorem-like" id="thm-diff-function"><h3 class="heading">
-<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.5</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
-</h3>
-<div class="para" id="thm-diff-function-1-1">If the partial derivatives <span class="process-math">\(fx\)</span> and <span class="process-math">\(fy\)</span> exist near <span class="process-math">\((a,b)\)</span> and are continuous at <span class="process-math">\((a,b)\text{,}\)</span> then <span class="process-math">\(f\)</span> is differentiable at <span class="process-math">\((a,b)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-diff-function-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Theorem 3.4.5"><a tabindex="-1" href="#thm-diff-function" title="Copy heading and permalink for Theorem 3.4.5" aria-label="Copy heading and permalink for Theorem 3.4.5">🔗</a></div>
-</article>
-<details id="subsec-tangnt_plane-10" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.6</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
-</h3></summary>
-<article class="exercise exercise-like knowl__content">
-<div class="para logical" id="subsec-tangnt_plane-10-1-1">
-<ol class="decimal" id="subsec-tangnt_plane-10-1-1-1">
-<li id="subsec-tangnt_plane-10-1-1-1-1">
-<div class="para" id="subsec-tangnt_plane-10-1-1-1-1-1">Find the equation of the tangent plane to the surface <span class="process-math">\(z = x^{2} + 2xy + y^{2}\)</span> at the point <span class="process-math">\((1, 1, 4)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
-</li>
-<li id="subsec-tangnt_plane-10-1-1-1-2">
-<div class="para" id="subsec-tangnt_plane-10-1-1-1-2-1">Let <span class="process-math">\(L(x, y)\)</span> be the linear approximation of <span class="process-math">\(f(x, y) = \sqrt{x^{2} + y^{2}}\)</span> at <span class="process-math">\((3, 4)\text{.}\)</span> What is <span class="process-math">\(L(3.1, 3.8)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
-</li>
-<li id="subsec-tangnt_plane-10-1-1-1-3">
-<div class="para" id="subsec-tangnt_plane-10-1-1-1-3-1">A surface is defined implicitly by <span class="process-math">\(x^{2} y + yz^{3} + xz = 5\text{.}\)</span> What is a normal vector to the tangent plane at <span class="process-math">\((1, 1, 1)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
-</li>
-<li id="subsec-tangnt_plane-10-1-1-1-4">
-<div class="para" id="subsec-tangnt_plane-10-1-1-1-4-1">If <span class="process-math">\(f(x, y)\)</span> has continuous first partial derivatives with <span class="process-math">\(f(2, -1) = 7\text{,}\)</span> <span class="process-math">\(f_x(2, -1) = -3\text{,}\)</span> and <span class="process-math">\(f_y(2, -1) = 5\text{,}\)</span> what is the differential <span class="process-math">\(dz\)</span> at <span class="process-math">\((2, -1)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 4"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-4" title="Copy heading and permalink for Item 4" aria-label="Copy heading and permalink for Item 4">🔗</a></div>
-</li>
-<li id="subsec-tangnt_plane-10-1-1-1-5">
-<div class="para" id="subsec-tangnt_plane-10-1-1-1-5-1">The radius <span class="process-math">\(r\)</span> and height <span class="process-math">\(h\)</span> of a right circular cylinder are measured as <span class="process-math">\(r = 10\text{ cm}\)</span> and <span class="process-math">\(h = 20\text{ cm}\text{,}\)</span> with possible errors of <span class="process-math">\(\Delta r = 0.1\text{ cm}\)</span> and <span class="process-math">\(\Delta h = -0.2\text{ cm}\text{.}\)</span> What is the differential estimate <span class="process-math">\(dV\)</span> of the change in volume <span class="process-math">\(V = \pi r^{2} h\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-5-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 5"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-5" title="Copy heading and permalink for Item 5" aria-label="Copy heading and permalink for Item 5">🔗</a></div>
-</li>
-<li id="subsec-tangnt_plane-10-1-1-1-6">
-<div class="para" id="subsec-tangnt_plane-10-1-1-1-6-1">At what point <span class="process-math">\((x_{0}, y_{0})\)</span> is the tangent plane to <span class="process-math">\(z = x^{2} + 3y^{2} - 4x + 6y\)</span> horizontal (parallel to the <span class="process-math">\(xy\)</span>-plane)?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 6"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-6" title="Copy heading and permalink for Item 6" aria-label="Copy heading and permalink for Item 6">🔗</a></div>
-</li>
-<li id="subsec-tangnt_plane-10-1-1-1-7">
-<div class="para" id="subsec-tangnt_plane-10-1-1-1-7-1">Use the linear approximation of <span class="process-math">\(f(x, y) = e^{x - 2y}\)</span> at <span class="process-math">\((2, 1)\)</span> to estimate <span class="process-math">\(f(2.03, 0.99)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 7"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-7" title="Copy heading and permalink for Item 7" aria-label="Copy heading and permalink for Item 7">🔗</a></div>
-</li>
-<li id="subsec-tangnt_plane-10-1-1-1-8">
-<div class="para" id="subsec-tangnt_plane-10-1-1-1-8-1">If the tangent plane to <span class="process-math">\(z = f(x, y)\)</span> at <span class="process-math">\((1, 2)\)</span> has equation <span class="process-math">\(z = 5 + 3(x - 1) - 4(y - 2)\text{,}\)</span> what is the directional derivative <span class="process-math">\(D_{\mathbf{u}}f(1, 2)\)</span> in the direction of <span class="process-math">\(\mathbf{u}= \langle \frac{3}{5}, \frac{4}{5}\rangle\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-8-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 8"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-8" title="Copy heading and permalink for Item 8" aria-label="Copy heading and permalink for Item 8">🔗</a></div>
-</li>
-<li id="subsec-tangnt_plane-10-1-1-1-9">
-<div class="para" id="subsec-tangnt_plane-10-1-1-1-9-1">Find the linearization <span class="process-math">\(L(x, y)\)</span> of <span class="process-math">\(f(x, y) = \ln(2x + y)\)</span> at <span class="process-math">\((1, 0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-9-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Item 9"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1-1-9" title="Copy heading and permalink for Item 9" aria-label="Copy heading and permalink for Item 9">🔗</a></div>
-</li>
-</ol>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-10-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 3.4.6"><a tabindex="-1" href="#subsec-tangnt_plane-10" title="Copy heading and permalink for Checkpoint 3.4.6" aria-label="Copy heading and permalink for Checkpoint 3.4.6">🔗</a></div>
-</article></details>
-<details id="subsec-tangnt_plane-11" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.7</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
-</h3></summary>
-<article class="exercise exercise-like knowl__content"><div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
-<div class="exercise-statement">
-<div class="para" id="subsec-tangnt_plane-11-1-1">What is the equation of the tangent plane to <span class="process-math">\(z = f(x,y)\)</span> at <span class="process-math">\((a, b)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-11-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-</div>
-<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false">
-<li data-component="answer" id="_opt_a" data-correct="">
-<div class="para" id="subsec-tangnt_plane-11-2-1-1-1"><span class="process-math">\(z = f(a,b) + f_x(a,b)(x - a) + f_y(a,b)(y - b)\)</span></div>
-</li>
-<li data-component="feedback" id="_opt_a">
-<div class="para" id="subsec-tangnt_plane-11-2-1-2-1">Correct! This uses the first partial derivatives at <span class="process-math">\((a,b)\)</span> to build the linear approximation of the surface.</div>
-</li>
-<li data-component="answer" id="_opt_b">
-<div class="para" id="subsec-tangnt_plane-11-2-2-1-1"><span class="process-math">\(z = f(a,b) + f_x(a,b)(x + a) + f_y(a,b)(y + b)\)</span></div>
-</li>
-<li data-component="feedback" id="_opt_b">
-<div class="para" id="subsec-tangnt_plane-11-2-2-2-1">Check the signs inside the parentheses: displacements from <span class="process-math">\((a,b)\)</span> are <span class="process-math">\((x - a)\)</span> and <span class="process-math">\((y - b)\text{.}\)</span>
-</div>
-</li>
-<li data-component="answer" id="_opt_c">
-<div class="para" id="subsec-tangnt_plane-11-2-3-1-1"><span class="process-math">\(z = f_x(a,b)(x - a) + f_y(a,b)(y - b)\)</span></div>
-</li>
-<li data-component="feedback" id="_opt_c">
-<div class="para" id="subsec-tangnt_plane-11-2-3-2-1">Don’t forget to include the base height <span class="process-math">\(f(a,b)\)</span> at the point of tangency.</div>
-</li>
-<li data-component="answer" id="_opt_d">
-<div class="para" id="subsec-tangnt_plane-11-2-4-1-1"><span class="process-math">\(z = f(a,b) + f_{xx}(a,b)(x - a)^2 + f_{yy}(a,b)(y - b)^2\)</span></div>
-</li>
-<li data-component="feedback" id="_opt_d">
-<div class="para" id="subsec-tangnt_plane-11-2-4-2-1">A tangent plane is a linear (first-degree) approximation, so it uses first partial derivatives rather than second-order terms.</div>
-</li>
-</ul>
-</div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 3.4.7"><a tabindex="-1" href="#subsec-tangnt_plane-11" title="Copy heading and permalink for Checkpoint 3.4.7" aria-label="Copy heading and permalink for Checkpoint 3.4.7">🔗</a></div>
-</article></details>
-<section class="exercises" id="subsec-tangnt_plane-12">
-<h3 class="heading hide-type">
-<span class="type">Exercises</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber"></span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Tangent Plane Quiz</span>
-</h3>
-<article class="exercise exercise-like" id="subsec-tangnt_plane-12-2"><h4 class="heading"><span class="codenumber">1<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
-<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
-<div class="exercise-statement">
-<div class="para" id="subsec-tangnt_plane-12-2-1-1">Find the equation of the tangent plane to the surface <span class="process-math">\(z = x^{2} + 2xy + y^{2}\)</span> at the point <span class="process-math">\((1, 1, 4)\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-12-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-</div>
-<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false">
-<li data-component="answer" id="_opt_a" data-correct="">
-<div class="para" id="subsec-tangnt_plane-12-2-2-1-1-1"><span class="process-math">\(z = 4x+4y-4\)</span></div>
-</li>
-<li data-component="feedback" id="_opt_a">
-<li data-component="answer" id="_opt_b">
-<div class="para" id="subsec-tangnt_plane-12-2-2-2-1-1"><span class="process-math">\(z = 4x+2y-2\)</span></div>
-</li>
-<li data-component="feedback" id="_opt_b">
-<li data-component="answer" id="_opt_c">
-<div class="para" id="subsec-tangnt_plane-12-2-2-3-1-1"><span class="process-math">\(z = 2x+2y\)</span></div>
-</li>
-<li data-component="feedback" id="_opt_c">
-</ul>
-</div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Exercise 3.4.1.1"><a tabindex="-1" href="#subsec-tangnt_plane-12-2" title="Copy heading and permalink for Exercise 3.4.1.1" aria-label="Copy heading and permalink for Exercise 3.4.1.1">🔗</a></div>
-</article>
-<article class="exercise exercise-like" id="subsec-tangnt_plane-12-3"><h4 class="heading"><span class="codenumber">2<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h4>
-<div class="ptx-runestone-container"><div class="runestone multiplechoice_section">
-<div class="exercise-statement">
-<div class="para" id="subsec-tangnt_plane-12-3-1-1">Let <span class="process-math">\(L(x, y)\)</span> be the linear approximation of <span class="process-math">\(f(x, y) = \sqrt{x^{2} + y^{2}}\)</span> at <span class="process-math">\((3, 4)\text{.}\)</span> What is <span class="process-math">\(L(3.1, 3.8)\text{?}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-tangnt_plane-12-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-</div>
-<ul data-component="multiplechoice" class="exercise-interactives" data-multipleanswers="false">
-<li data-component="answer" id="_opt_a" data-correct="">
-<div class="para" id="subsec-tangnt_plane-12-3-2-1-1-1"><span class="process-math">\(4.90\)</span></div>
-</li>
-<li data-component="feedback" id="_opt_a">
-<li data-component="answer" id="_opt_b">
-<div class="para" id="subsec-tangnt_plane-12-3-2-2-1-1"><span class="process-math">\(5.22\)</span></div>
-</li>
-<li data-component="feedback" id="_opt_b">
-<li data-component="answer" id="_opt_c">
-<div class="para" id="subsec-tangnt_plane-12-3-2-3-1-1"><span class="process-math">\(4.7\)</span></div>
-</li>
-<li data-component="feedback" id="_opt_c">
-</ul>
-</div></div>
-<div class="autopermalink" aria-hidden="true" data-description="Exercise 3.4.1.2"><a tabindex="-1" href="#subsec-tangnt_plane-12-3" title="Copy heading and permalink for Exercise 3.4.1.2" aria-label="Copy heading and permalink for Exercise 3.4.1.2">🔗</a></div>
-</article><div class="autopermalink" aria-hidden="true" data-description="Exercises 3.4.1: Tangent Plane Quiz"><a tabindex="-1" href="#subsec-tangnt_plane-12" title="Copy heading and permalink for Exercises 3.4.1: Tangent Plane Quiz" aria-label="Copy heading and permalink for Exercises 3.4.1: Tangent Plane Quiz">🔗</a></div>
-</section><div class="autopermalink" aria-hidden="true" data-description="Subsection 3.4.1: Tangent Planes and Linear Approximations"><a tabindex="-1" href="#subsec-tangnt_plane" title="Copy heading and permalink for Subsection 3.4.1: Tangent Planes and Linear Approximations" aria-label="Copy heading and permalink for Subsection 3.4.1: Tangent Planes and Linear Approximations">🔗</a></div>
-</section>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.12"><a tabindex="-1" href="#sec-III-pde-2-27" title="Copy heading and permalink for Example 3.4.12" aria-label="Copy heading and permalink for Example 3.4.12">🔗</a></div>
+</article></details></section>
 <section class="subsection" id="subsec-implicit-diff">
 <h2 class="heading hide-type">
-<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Implicit Differentiation</span>
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Implicit Differentiation</span>
 </h2>
 <div class="para" id="subsec-implicit-diff-2">Implicit differentiation finds the derivative <span class="process-math">\(\frac{dy}{dx}\)</span> of an equation relating <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> without solving for <span class="process-math">\(y\)</span> first. You treat <span class="process-math">\(y\)</span> as an implicit function of <span class="process-math">\(x\)</span> and apply the chain rule whenever you differentiate a term containing <span class="process-math">\(y\)</span> with respect to <span class="process-math">\(x\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-implicit-diff-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/impli-diff.jpeg" class="contained"></div>
+<div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/impli-diff.jpeg" class="contained"></div>
 <div class="para logical" id="subsec-implicit-diff-4">
 <div class="para">
 <em class="emphasis">Why Use Implicit Differentiation?</em> Many curves fail the vertical line test for <span class="process-math">\(y\text{,}\)</span> such as circles, ellipses, or mixed expressions like <span class="process-math">\(x^{3} + y^{3} = 6xy\text{.}\)</span>
@@ -761,7 +842,7 @@ F_{x}\,dx + F_{y}\,dy = 0 \implies \frac{dy}{dx}= -\frac{F_{x}}{F_{y}}
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-implicit-diff-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <details id="subsec-implicit-diff-8" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.8</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.13</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
 <div class="para" id="subsec-implicit-diff-8-1-1">Find <span class="process-math">\(\frac{dy}{dx}\)</span> for <span class="process-math">\(x^{3} + y^{3} = 6xy\)</span> using partial derivatives.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-implicit-diff-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -812,10 +893,10 @@ F_{x} = 3x^{2} - 6y \qquad F_{y} = 3y^{2} - 6x
 </ul>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-implicit-diff-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.4.8.1"><a tabindex="-1" href="#subsec-implicit-diff-8-2" title="Copy heading and permalink for Solution 3.4.8.1" aria-label="Copy heading and permalink for Solution 3.4.8.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.4.13.1"><a tabindex="-1" href="#subsec-implicit-diff-8-2" title="Copy heading and permalink for Solution 3.4.13.1" aria-label="Copy heading and permalink for Solution 3.4.13.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.8"><a tabindex="-1" href="#subsec-implicit-diff-8" title="Copy heading and permalink for Example 3.4.8" aria-label="Copy heading and permalink for Example 3.4.8">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.13"><a tabindex="-1" href="#subsec-implicit-diff-8" title="Copy heading and permalink for Example 3.4.13" aria-label="Copy heading and permalink for Example 3.4.13">🔗</a></div>
 </article></details>
 <div class="para logical" id="subsec-implicit-diff-9">
 <div class="para">If <span class="process-math">\(F(x, y, z) = 0\)</span> When an equation <span class="process-math">\(F(x, y, z) = 0\)</span> defines <span class="process-math">\(z\)</span> implicitly as a function of <span class="process-math">\(x\)</span> and <span class="process-math">\(y\text{,}\)</span> the same chain rule argument gives both partial derivatives of <span class="process-math">\(z\text{:}\)</span>
@@ -828,7 +909,7 @@ F_{x} = 3x^{2} - 6y \qquad F_{y} = 3y^{2} - 6x
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-implicit-diff-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <details id="subsec-implicit-diff-10" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.9</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.4.14</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
 <div class="para" id="subsec-implicit-diff-10-1-1">Find <span class="process-math">\(\frac{\partial z}{\partial x}\)</span> and <span class="process-math">\(\frac{\partial z}{\partial y}\)</span> if <span class="process-math">\(x^{3} + y^{3} + z^{3} + 6xyz = 1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-implicit-diff-10-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -865,16 +946,16 @@ F(x, y, z) = x^{3} + y^{3} + z^{3} + 6xyz - 1 = 0
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-implicit-diff-10-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.4.9.1"><a tabindex="-1" href="#subsec-implicit-diff-10-2" title="Copy heading and permalink for Solution 3.4.9.1" aria-label="Copy heading and permalink for Solution 3.4.9.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.4.14.1"><a tabindex="-1" href="#subsec-implicit-diff-10-2" title="Copy heading and permalink for Solution 3.4.14.1" aria-label="Copy heading and permalink for Solution 3.4.14.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.9"><a tabindex="-1" href="#subsec-implicit-diff-10" title="Copy heading and permalink for Example 3.4.9" aria-label="Copy heading and permalink for Example 3.4.9">🔗</a></div>
-</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 3.4.2: Implicit Differentiation"><a tabindex="-1" href="#subsec-implicit-diff" title="Copy heading and permalink for Subsection 3.4.2: Implicit Differentiation" aria-label="Copy heading and permalink for Subsection 3.4.2: Implicit Differentiation">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.4.14"><a tabindex="-1" href="#subsec-implicit-diff-10" title="Copy heading and permalink for Example 3.4.14" aria-label="Copy heading and permalink for Example 3.4.14">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 3.4.1: Implicit Differentiation"><a tabindex="-1" href="#subsec-implicit-diff" title="Copy heading and permalink for Subsection 3.4.1: Implicit Differentiation" aria-label="Copy heading and permalink for Subsection 3.4.1: Implicit Differentiation">🔗</a></div>
 </section><div class="autopermalink" aria-hidden="true" data-description="Section 3.4: Partial Differential Equations"><a tabindex="-1" href="#sec-III-pde" title="Copy heading and permalink for Section 3.4: Partial Differential Equations" aria-label="Copy heading and permalink for Section 3.4: Partial Differential Equations">🔗</a></div>
 </section>
 </div>
 <div id="ptx-content-footer" class="ptx-content-footer">
-<a class="previous-button button" href="sec-III_partial_deriv.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-III-grad.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+<a class="previous-button button" href="sec-III_partial_deriv.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="sec-III-tangnt_plane.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
 </div></main>
 </div>
 <div id="ptx-page-footer" class="ptx-page-footer">

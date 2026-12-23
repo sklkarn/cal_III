@@ -21,7 +21,8 @@
 <link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
 <style>
 @counter-style ptx-marker-1 { system: extends lower-alpha; prefix: ''; suffix: '. '; }
-@counter-style ptx-marker-2 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-2 { system: extends lower-roman; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-3 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
 </style>
 <script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
@@ -55,10 +56,10 @@ eBookConfig.email = '';
 eBookConfig.logLevel = 0;
 eBookConfig.username = '';
 eBookConfig.enableScratchAC = false;
-eBookConfig.runestone_version = '8.4.6';
+eBookConfig.runestone_version = '8.4.8';
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -158,7 +159,10 @@ eBookConfig.runestone_version = '8.4.6';
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#sec-skew_lines" class="internal"><span class="codenumber">1.3.1</span> <span class="title">Skew Lines</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#sec-planes" class="internal"><span class="codenumber">1.3.2</span> <span class="title">Planes</span></a></div>
-<ul id="ptx-toc-group-sec-planes" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#distance-from-point-to-plane" class="internal"><span class="codenumber">1.3.2.1</span> <span class="title">Distance from a Point to a Plane</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec-planes" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#distance-from-point-to-plane" class="internal"><span class="codenumber">1.3.2.1</span> <span class="title">Distance from a Point to a Plane</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#subsubsec-dist_bet_planes" class="internal"><span class="codenumber">1.3.2.2</span> <span class="title">Distance Between Parallel Planes</span></a></div></li>
+</ul>
 </li>
 </ul>
 </li>
@@ -198,27 +202,34 @@ eBookConfig.runestone_version = '8.4.6';
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-III-level_curves.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Level Curves</span></a></div></li>
 <li class="toc-item toc-section contains-active">
 <div class="toc-title-box"><a href="sec-III-limits_cont.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Limits and Continuity</span></a></div>
-<ul class="structural toc-item-list active" id="ptx-toc-group-sec-III-limits_cont"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-continuity" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Continuity</span></a></div></li></ul>
+<ul class="structural toc-item-list active" id="ptx-toc-group-sec-III-limits_cont">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-continuity" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Continuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-discontinuity" class="internal"><span class="codenumber">3.2.2</span> <span class="title">Discontinuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-differentiability" class="internal"><span class="codenumber">3.2.3</span> <span class="title">Differentiability</span></a></div></li>
+</ul>
 </li>
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-III_partial_deriv.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Partial Derivatives</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec-III-pde.html" class="internal"><span class="codenumber">3.4</span> <span class="title">Partial Differential Equations</span></a></div>
-<ul id="ptx-toc-group-sec-III-pde" class="structural toc-item-list">
-<li class="toc-item toc-subsection">
-<div class="toc-title-box"><a href="sec-III-pde.html#subsec-tangnt_plane" class="internal"><span class="codenumber">3.4.1</span> <span class="title">Tangent Planes and Linear Approximations</span></a></div>
-<ul id="ptx-toc-group-subsec-tangnt_plane" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-III-pde.html#subsec-tangnt_plane-12" class="internal"><span class="codenumber">3.4.1</span> <span class="title">Tangent Plane Quiz</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec-III-pde" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-pde.html#subsec-implicit-diff" class="internal"><span class="codenumber">3.4.1</span> <span class="title">Implicit Differentiation</span></a></div></li></ul>
 </li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-pde.html#subsec-implicit-diff" class="internal"><span class="codenumber">3.4.2</span> <span class="title">Implicit Differentiation</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-III-tangnt_plane.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Tangent Plane and Linear Approximations</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-III-grad.html" class="internal"><span class="codenumber">3.6</span> <span class="title">Gradient Vector</span></a></div>
+<ul id="ptx-toc-group-sec-III-grad" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-grad.html#subsec-Grad_level" class="internal"><span class="codenumber">3.6.1</span> <span class="title">Relationship Between Gradient and Level Curves</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-III-tngnt_level.html" class="internal"><span class="codenumber">3.7</span> <span class="title">Tangent Planes to Level Surfaces</span></a></div>
+<ul id="ptx-toc-group-sec-III-tngnt_level" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-tngnt_level.html#subsec-grad_normal" class="internal"><span class="codenumber">3.7.1</span> <span class="title">Gradient Vector and Normal Vector</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-tngnt_level.html#subsec-explict_surf" class="internal"><span class="codenumber">3.7.2</span> <span class="title">Tangent Plane to an Explicit Surface</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-section">
-<div class="toc-title-box"><a href="sec-III-grad.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Gradient Vector</span></a></div>
-<ul id="ptx-toc-group-sec-III-grad" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-grad.html#subsec-tangent-to-level" class="internal"><span class="codenumber">3.5.1</span> <span class="title">Tangent Planes to Level Surfaces</span></a></div></li></ul>
+<div class="toc-title-box"><a href="sec-III-maxima-lagrange.html" class="internal"><span class="codenumber">3.8</span> <span class="title">Maxima and Minima</span></a></div>
+<ul id="ptx-toc-group-sec-III-maxima-lagrange" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-maxima-lagrange.html#subsec-lagrange-mult" class="internal"><span class="codenumber">3.8.1</span> <span class="title">Lagrange Multipliers</span></a></div></li></ul>
 </li>
-<li class="toc-item toc-section">
-<div class="toc-title-box"><a href="sec-III-maxima-lagrange.html" class="internal"><span class="codenumber">3.6</span> <span class="title">Maxima and Minima</span></a></div>
-<ul id="ptx-toc-group-sec-III-maxima-lagrange" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-maxima-lagrange.html#subsec-lagrange-mult" class="internal"><span class="codenumber">3.6.1</span> <span class="title">Lagrange Multipliers</span></a></div></li></ul>
-</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_third.html" class="internal"><span class="codenumber">3.9</span> <span class="title">Exercise III</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-chapter">
@@ -281,268 +292,722 @@ eBookConfig.runestone_version = '8.4.6';
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="sidebyside">
-<div class="sbsrow" style="margin-left:2.5%;margin-right:2.5%;grid-template-columns:47.3684210526316% 47.3684210526316%;column-gap:5%;">
-<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/limit_cont.png" class="contained"></div></div>
-<div class="sbspanel sbspanel--top top" style=""><div class="image-box"><img src="external/discont_different.png" class="contained"></div></div>
-</div>
-</div>
-<details id="sec-III-limits_cont-2-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<details id="sec-III-limits_cont-2-3" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.1</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h2></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="sec-III-limits_cont-2-4-1-1">Find the limit of <span class="process-math">\(f(x, y) = \frac{x^2 + y^2}{x^2 + y^2 + 1}\)</span> as <span class="process-math">\((x, y)\)</span> approaches <span class="process-math">\((0, 0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-III-limits_cont-2-3-1-1">Find the limit of <span class="process-math">\(f(x, y) = \frac{x^2 + y^2}{x^2 + y^2 + 1}\)</span> as <span class="process-math">\((x, y)\)</span> approaches <span class="process-math">\((0, 0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="sec-III-limits_cont-2-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="sec-III-limits_cont-2-3-2-1">
+<div class="para">As <span class="process-math">\((x, y)\)</span> approaches <span class="process-math">\((0, 0)\text{,}\)</span> the numerator <span class="process-math">\(x^2 + y^2\)</span> approaches 0, and the denominator <span class="process-math">\(x^2 + y^2 + 1\)</span> approaches 1. Therefore,</div>
+<div class="displaymath process-math" id="sec-III-limits_cont-2-3-2-1-5">
+\begin{equation*}
+\lim_{(x, y) \to (0, 0)} f(x, y) = \lim_{(x, y) \to (0, 0)} \frac{x^2 + y^2}{x^2 + y^2 + 1} = \frac{0}{1} = 0
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.1.1"><a tabindex="-1" href="#sec-III-limits_cont-2-3-2" title="Copy heading and permalink for Solution 3.2.1.1" aria-label="Copy heading and permalink for Solution 3.2.1.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.1"><a tabindex="-1" href="#sec-III-limits_cont-2-3" title="Copy heading and permalink for Example 3.2.1" aria-label="Copy heading and permalink for Example 3.2.1">🔗</a></div>
+</article></details>
+<details id="sec-III-limits_cont-2-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-III-limits_cont-2-4-1-1">Determine if the function <span class="process-math">\(f(x, y) = \frac{xy}{x^2 + y^2}\)</span> has a limit as <span class="process-math">\((x, y)\)</span> approaches <span class="process-math">\((0, 0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
 <details id="sec-III-limits_cont-2-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
 <div class="para logical" id="sec-III-limits_cont-2-4-2-1">
-<div class="para">As <span class="process-math">\((x, y)\)</span> approaches <span class="process-math">\((0, 0)\text{,}\)</span> the numerator <span class="process-math">\(x^2 + y^2\)</span> approaches 0, and the denominator <span class="process-math">\(x^2 + y^2 + 1\)</span> approaches 1. Therefore,</div>
-<div class="displaymath process-math" id="sec-III-limits_cont-2-4-2-1-5">
+<div class="para">To check if the limit exists, we can approach <span class="process-math">\((0, 0)\)</span> along different paths. For example, along the line <span class="process-math">\(y = mx\text{,}\)</span> we have:</div>
+<div class="displaymath process-math" id="sec-III-limits_cont-2-4-2-1-3">
 \begin{equation*}
-\lim_{(x, y) \to (0, 0)} f(x, y) = \lim_{(x, y) \to (0, 0)} \frac{x^2 + y^2}{x^2 + y^2 + 1} = \frac{0}{1} = 0
+f(x, mx) = \frac{x(mx)}{x^2 + (mx)^2} = \frac{mx^2}{x^2(1 + m^2)} = \frac{m}{1 + m^2}
 \end{equation*}
 </div>
+<div class="para">As <span class="process-math">\(x\)</span> approaches 0, this expression approaches <span class="process-math">\(\frac{m}{1 + m^2}\text{,}\)</span> which depends on the slope <span class="process-math">\(m\text{.}\)</span> Since the limit depends on the path taken, the limit does not exist.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.1.1"><a tabindex="-1" href="#sec-III-limits_cont-2-4-2" title="Copy heading and permalink for Solution 3.2.1.1" aria-label="Copy heading and permalink for Solution 3.2.1.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.2.1"><a tabindex="-1" href="#sec-III-limits_cont-2-4-2" title="Copy heading and permalink for Solution 3.2.2.1" aria-label="Copy heading and permalink for Solution 3.2.2.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.1"><a tabindex="-1" href="#sec-III-limits_cont-2-4" title="Copy heading and permalink for Example 3.2.1" aria-label="Copy heading and permalink for Example 3.2.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.2"><a tabindex="-1" href="#sec-III-limits_cont-2-4" title="Copy heading and permalink for Example 3.2.2" aria-label="Copy heading and permalink for Example 3.2.2">🔗</a></div>
 </article></details>
 <details id="sec-III-limits_cont-2-5" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.2</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.3</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h2></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="sec-III-limits_cont-2-5-1-1">Determine if the function <span class="process-math">\(f(x, y) = \frac{xy}{x^2 + y^2}\)</span> has a limit as <span class="process-math">\((x, y)\)</span> approaches <span class="process-math">\((0, 0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-III-limits_cont-2-5-1-1">Show that <span class="process-math">\(\lim_{(x, y) \to (0, 0)} \frac{x^2 - y^2}{x^2 + y^2}\)</span> does not exist.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
 <details id="sec-III-limits_cont-2-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
 <div class="para logical" id="sec-III-limits_cont-2-5-2-1">
-<div class="para">To check if the limit exists, we can approach <span class="process-math">\((0, 0)\)</span> along different paths. For example, along the line <span class="process-math">\(y = mx\text{,}\)</span> we have:</div>
-<div class="displaymath process-math" id="sec-III-limits_cont-2-5-2-1-3">
-\begin{equation*}
-f(x, mx) = \frac{x(mx)}{x^2 + (mx)^2} = \frac{mx^2}{x^2(1 + m^2)} = \frac{m}{1 + m^2}
-\end{equation*}
-</div>
-<div class="para">As <span class="process-math">\(x\)</span> approaches 0, this expression approaches <span class="process-math">\(\frac{m}{1 + m^2}\text{,}\)</span> which depends on the slope <span class="process-math">\(m\text{.}\)</span> Since the limit depends on the path taken, the limit does not exist.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.2.1"><a tabindex="-1" href="#sec-III-limits_cont-2-5-2" title="Copy heading and permalink for Solution 3.2.2.1" aria-label="Copy heading and permalink for Solution 3.2.2.1">🔗</a></div>
-</div></details>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.2"><a tabindex="-1" href="#sec-III-limits_cont-2-5" title="Copy heading and permalink for Example 3.2.2" aria-label="Copy heading and permalink for Example 3.2.2">🔗</a></div>
-</article></details>
-<details id="sec-III-limits_cont-2-6" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.3</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
-</h2></summary>
-<article class="example example-like knowl__content">
-<div class="para" id="sec-III-limits_cont-2-6-1-1">Show that <span class="process-math">\(\lim_{(x, y) \to (0, 0)} \frac{x^2 - y^2}{x^2 + y^2}\)</span> does not exist.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="solutions">
-<details id="sec-III-limits_cont-2-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="sec-III-limits_cont-2-6-2-1">
 <div class="para">We can approach <span class="process-math">\((0, 0)\)</span> along the line <span class="process-math">\(y = x\)</span> and the line <span class="process-math">\(y = -x\text{.}\)</span> Along <span class="process-math">\(y = x\text{,}\)</span> we have:</div>
-<div class="displaymath process-math" id="sec-III-limits_cont-2-6-2-1-5">
+<div class="displaymath process-math" id="sec-III-limits_cont-2-5-2-1-5">
 \begin{equation*}
 f(x, x) = \frac{x^2 - x^2}{x^2 + x^2} = \frac{0}{2x^2} = 0
 \end{equation*}
 </div>
 <div class="para">Along <span class="process-math">\(y = -x\text{,}\)</span> we have:</div>
-<div class="displaymath process-math" id="sec-III-limits_cont-2-6-2-1-7">
+<div class="displaymath process-math" id="sec-III-limits_cont-2-5-2-1-7">
 \begin{equation*}
 f(x, -x) = \frac{x^2 - (-x)^2}{x^2 + (-x)^2} = \frac{x^2 - x^2}{x^2 + x^2} = \frac{0}{2x^2} = 0
 \end{equation*}
 </div>
 <div class="para">However, if we approach along the line <span class="process-math">\(y = 0\text{,}\)</span> we have:</div>
-<div class="displaymath process-math" id="sec-III-limits_cont-2-6-2-1-9">
+<div class="displaymath process-math" id="sec-III-limits_cont-2-5-2-1-9">
 \begin{equation*}
 f(x, 0) = \frac{x^2 - 0}{x^2 + 0} = 1
 \end{equation*}
 </div>
 <div class="para">Since the limit depends on the path taken, the limit does not exist.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.3.1"><a tabindex="-1" href="#sec-III-limits_cont-2-6-2" title="Copy heading and permalink for Solution 3.2.3.1" aria-label="Copy heading and permalink for Solution 3.2.3.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.3.1"><a tabindex="-1" href="#sec-III-limits_cont-2-5-2" title="Copy heading and permalink for Solution 3.2.3.1" aria-label="Copy heading and permalink for Solution 3.2.3.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.3"><a tabindex="-1" href="#sec-III-limits_cont-2-6" title="Copy heading and permalink for Example 3.2.3" aria-label="Copy heading and permalink for Example 3.2.3">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.3"><a tabindex="-1" href="#sec-III-limits_cont-2-5" title="Copy heading and permalink for Example 3.2.3" aria-label="Copy heading and permalink for Example 3.2.3">🔗</a></div>
 </article></details>
-<details id="sec-III-limits_cont-2-7" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<details id="sec-III-limits_cont-2-6" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.4</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h2></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="sec-III-limits_cont-2-7-1-1">If <span class="process-math">\(f(x, y) = \frac{xy}{x^2 + y^2}\text{,}\)</span> does <span class="process-math">\(\lim_{(x, y) \to (0, 0)} f(x, y)\)</span> exist?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-III-limits_cont-2-6-1-1">If <span class="process-math">\(f(x, y) = \frac{xy}{x^2 + y^2}\text{,}\)</span> does <span class="process-math">\(\lim_{(x, y) \to (0, 0)} f(x, y)\)</span> exist?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
-<details id="sec-III-limits_cont-2-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<details id="sec-III-limits_cont-2-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para logical" id="sec-III-limits_cont-2-7-2-1">
+<div class="para logical" id="sec-III-limits_cont-2-6-2-1">
 <div class="para">To determine if the limit exists, we can approach <span class="process-math">\((0, 0)\)</span> along different paths. For example, along the line <span class="process-math">\(y = mx\text{,}\)</span> we have:</div>
-<div class="displaymath process-math" id="sec-III-limits_cont-2-7-2-1-3">
+<div class="displaymath process-math" id="sec-III-limits_cont-2-6-2-1-3">
 \begin{equation*}
 f(x, mx) = \frac{x(mx)}{x^2 + (mx)^2} = \frac{mx^2}{x^2(1 + m^2)} = \frac{m}{1 + m^2}
 \end{equation*}
 </div>
 <div class="para">As <span class="process-math">\(x\)</span> approaches 0, this expression approaches <span class="process-math">\(\frac{m}{1 + m^2}\text{,}\)</span> which depends on the slope <span class="process-math">\(m\text{.}\)</span> Since the limit depends on the path taken, the limit does not exist.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.4.1"><a tabindex="-1" href="#sec-III-limits_cont-2-7-2" title="Copy heading and permalink for Solution 3.2.4.1" aria-label="Copy heading and permalink for Solution 3.2.4.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.4.1"><a tabindex="-1" href="#sec-III-limits_cont-2-6-2" title="Copy heading and permalink for Solution 3.2.4.1" aria-label="Copy heading and permalink for Solution 3.2.4.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.4"><a tabindex="-1" href="#sec-III-limits_cont-2-7" title="Copy heading and permalink for Example 3.2.4" aria-label="Copy heading and permalink for Example 3.2.4">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.4"><a tabindex="-1" href="#sec-III-limits_cont-2-6" title="Copy heading and permalink for Example 3.2.4" aria-label="Copy heading and permalink for Example 3.2.4">🔗</a></div>
 </article></details>
-<details id="sec-III-limits_cont-2-8" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<details id="sec-III-limits_cont-2-7" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.5</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h2></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="sec-III-limits_cont-2-8-1-1">Find the limit of <span class="process-math">\(f(x, y) = \frac{3x^2 y}{x^2 + y^2}\)</span> as <span class="process-math">\((x, y) \to (0, 0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-III-limits_cont-2-7-1-1">Find the limit of <span class="process-math">\(f(x, y) = \frac{3x^2 y}{x^2 + y^2}\)</span> as <span class="process-math">\((x, y) \to (0, 0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
-<details id="sec-III-limits_cont-2-8-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<details id="sec-III-limits_cont-2-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para logical" id="sec-III-limits_cont-2-8-2-1">
+<div class="para logical" id="sec-III-limits_cont-2-7-2-1">
 <div class="para">To find the limit, we can approach <span class="process-math">\((0, 0)\)</span> along different paths. For example, along the line <span class="process-math">\(y = mx\text{,}\)</span> we have:</div>
-<div class="displaymath process-math" id="sec-III-limits_cont-2-8-2-1-3">
+<div class="displaymath process-math" id="sec-III-limits_cont-2-7-2-1-3">
 \begin{equation*}
 f(x, mx) = \frac{3x^2(mx)}{x^2 + (mx)^2} = \frac{3mx^3}{x^2(1 + m^2)} = \frac{3mx}{1 + m^2}
 \end{equation*}
 </div>
 <div class="para">As <span class="process-math">\(x\)</span> approaches 0, this expression approaches 0. Since the limit is the same regardless of the path taken, the limit exists and equals 0.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-III-limits_cont-2-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.5.1"><a tabindex="-1" href="#sec-III-limits_cont-2-8-2" title="Copy heading and permalink for Solution 3.2.5.1" aria-label="Copy heading and permalink for Solution 3.2.5.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.5.1"><a tabindex="-1" href="#sec-III-limits_cont-2-7-2" title="Copy heading and permalink for Solution 3.2.5.1" aria-label="Copy heading and permalink for Solution 3.2.5.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.5"><a tabindex="-1" href="#sec-III-limits_cont-2-8" title="Copy heading and permalink for Example 3.2.5" aria-label="Copy heading and permalink for Example 3.2.5">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.5"><a tabindex="-1" href="#sec-III-limits_cont-2-7" title="Copy heading and permalink for Example 3.2.5" aria-label="Copy heading and permalink for Example 3.2.5">🔗</a></div>
 </article></details></section>
 <section class="subsection" id="subsec-continuity">
 <h2 class="heading hide-type">
 <span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Continuity</span>
 </h2>
-<div class="para logical" id="subsec-continuity-2">
-<div class="para">A function <span class="process-math">\(f\)</span> of two variables is called continuous at <span class="process-math">\((a, b)\)</span> if</div>
-<div class="displaymath process-math" id="subsec-continuity-2-3">
+<div class="para" id="subsec-continuity-2">In calculus continuity, discontinuity, and differentiability describe how a function behaves near a particular point.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/limit_cont.png" class="contained"></div>
+<div class="para logical" id="subsec-continuity-4">
+<div class="para">A function <span class="process-math">\(f(x,y)\)</span> is continuous at a point <span class="process-math">\((a,b)\)</span> if</div>
+<div class="displaymath process-math" id="subsec-continuity-4-3">
 \begin{equation*}
-\lim_{(x, y) \to (a, b)} f(x, y) = f(a, b)  
+\boxed{\lim_{(x,y)\to(a,b)}f(x,y)=f(a,b)}
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para">Three conditions must be satisfied:</div>
+<ol class="lower-roman" style="list-style: ptx-marker-2;" id="subsec-continuity-4-4">
+<li id="subsec-continuity-4-4-1">
+<div class="para" id="subsec-continuity-4-4-1-1">
+<span class="process-math">\(f(a,b)\)</span> must exist.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-4-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="subsec-continuity-3" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<div class="autopermalink" aria-hidden="true" data-description="Item i"><a tabindex="-1" href="#subsec-continuity-4-4-1" title="Copy heading and permalink for Item i" aria-label="Copy heading and permalink for Item i">🔗</a></div>
+</li>
+<li id="subsec-continuity-4-4-2">
+<div class="para" id="subsec-continuity-4-4-2-1">
+<span class="process-math">\(\displaystyle\lim_{(x,y)\to(a,b)}f(x,y)\)</span> must exist.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-4-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item ii"><a tabindex="-1" href="#subsec-continuity-4-4-2" title="Copy heading and permalink for Item ii" aria-label="Copy heading and permalink for Item ii">🔗</a></div>
+</li>
+<li id="subsec-continuity-4-4-3">
+<div class="para" id="subsec-continuity-4-4-3-1">The limit must equal the function value.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-4-4-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item iii"><a tabindex="-1" href="#subsec-continuity-4-4-3" title="Copy heading and permalink for Item iii" aria-label="Copy heading and permalink for Item iii">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-continuity-5" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.6</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-continuity-3-1-1">Determine if the function <span class="process-math">\(f(x, y) = \frac{x^2 + y^2}{\sqrt{x^2 + y^2 + 1}}\)</span> is continuous at <span class="process-math">\((0, 0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="solutions">
-<details id="subsec-continuity-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="subsec-continuity-3-2-1">
-<div class="para">To check continuity at <span class="process-math">\((0, 0)\text{,}\)</span> we need to verify that:</div>
-<div class="displaymath process-math" id="subsec-continuity-3-2-1-2">
+<div class="para logical" id="subsec-continuity-5-1-1">
+<div class="para">Consider</div>
+<div class="displaymath process-math" id="subsec-continuity-5-1-1-1">
 \begin{equation*}
-\lim_{(x, y) \to (0, 0)} f(x, y) = f(0, 0)
+f(x,y)=x^{2}+y^{2}.
 \end{equation*}
 </div>
-<div class="para">We have:</div>
-<div class="displaymath process-math" id="subsec-continuity-3-2-1-3">
-\begin{equation*}
-f(0, 0) = \frac{0 + 0}{\sqrt{0 + 0 + 1}} = 0
-\end{equation*}
+<div class="para">Determine whether it is continuous at <span class="process-math">\((1,2)\text{.}\)</span>
 </div>
-<div class="para">Now, we compute the limit:</div>
-<div class="displaymath process-math" id="subsec-continuity-3-2-1-4">
-\begin{equation*}
-\lim_{(x, y) \to (0, 0)} f(x, y) = \lim_{(x, y) \to (0, 0)} \frac{x^2 + y^2}{\sqrt{x^2 + y^2 + 1}} = 0
-\end{equation*}
-</div>
-<div class="para">Since the limit equals the function value at <span class="process-math">\((0, 0)\text{,}\)</span> the function is continuous at that point.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.6.1"><a tabindex="-1" href="#subsec-continuity-3-2" title="Copy heading and permalink for Solution 3.2.6.1" aria-label="Copy heading and permalink for Solution 3.2.6.1">🔗</a></div>
-</div></details>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.6"><a tabindex="-1" href="#subsec-continuity-3" title="Copy heading and permalink for Example 3.2.6" aria-label="Copy heading and permalink for Example 3.2.6">🔗</a></div>
-</article></details>
-<details id="subsec-continuity-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.7</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
-</h3></summary>
-<article class="example example-like knowl__content">
-<div class="para logical" id="subsec-continuity-4-1-1">
-<div class="para">Evaluate</div>
-<div class="displaymath process-math" id="subsec-continuity-4-1-1-1">
-\begin{equation*}
-\lim_{(x, y) \to (1, 2)} (x^2y^3 - x^3y^2 + 3x + 2y)  
-\end{equation*}
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="solutions">
-<details id="subsec-continuity-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
-<div class="solution solution-like knowl__content">
-<div class="para logical" id="subsec-continuity-4-2-1">
-<div class="para">Since the function is a polynomial in <span class="process-math">\(x\)</span> and <span class="process-math">\(y\text{,}\)</span> it is continuous everywhere. Therefore, we can directly substitute <span class="process-math">\((1, 2)\)</span> into the function:</div>
-<div class="displaymath process-math" id="subsec-continuity-4-2-1-4">
-\begin{equation*}
-f(1, 2) = (1^2)(2^3) - (1^3)(2^2) + 3(1) + 2(2) = 8 - 4 + 3 + 4 = 11
-\end{equation*}
-</div>
-<div class="para">Thus, the limit is:</div>
-<div class="displaymath process-math" id="subsec-continuity-4-2-1-5">
-\begin{equation*}
-\lim_{(x, y) \to (1, 2)} (x^2y^3 - x^3y^2 + 3x + 2y) = 11
-\end{equation*}
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.7.1"><a tabindex="-1" href="#subsec-continuity-4-2" title="Copy heading and permalink for Solution 3.2.7.1" aria-label="Copy heading and permalink for Solution 3.2.7.1">🔗</a></div>
-</div></details>
-</div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.7"><a tabindex="-1" href="#subsec-continuity-4" title="Copy heading and permalink for Example 3.2.7" aria-label="Copy heading and permalink for Example 3.2.7">🔗</a></div>
-</article></details>
-<details id="subsec-continuity-5" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.8</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
-</h3></summary>
-<article class="example example-like knowl__content">
-<div class="para" id="subsec-continuity-5-1-1">Determine if the function <span class="process-math">\(f(x, y) = \frac{xy}{x^2 + y^2}\)</span> is continuous at <span class="process-math">\((0, 0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
 <details id="subsec-continuity-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
 <div class="para logical" id="subsec-continuity-5-2-1">
-<div class="para">To check continuity at <span class="process-math">\((0, 0)\text{,}\)</span> we need to verify that:</div>
+<div class="para">First, calculate the function value:</div>
+<div class="displaymath process-math" id="subsec-continuity-5-2-1-1">
+\begin{equation*}
+f(1,2)=1^{2}+2^{2}=5.
+\end{equation*}
+</div>
+<div class="para">Now calculate the limit:</div>
 <div class="displaymath process-math" id="subsec-continuity-5-2-1-2">
+\begin{equation*}
+\lim_{(x,y)\to(1,2)}(x^{2}+y^{2})
+\end{equation*}
+</div>
+<div class="para">Using direct substitution,</div>
+<div class="displaymath process-math" id="subsec-continuity-5-2-1-3">
+\begin{equation*}
+=1^{2}+2^{2}=5.
+\end{equation*}
+</div>
+<div class="para">Therefore,</div>
+<div class="displaymath process-math" id="subsec-continuity-5-2-1-4">
+\begin{equation*}
+\lim_{(x,y)\to(1,2)}f(x,y)=f(1,2).
+\end{equation*}
+</div>
+<div class="para">Hence, the function is continuous at <span class="process-math">\((1,2)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.6.1"><a tabindex="-1" href="#subsec-continuity-5-2" title="Copy heading and permalink for Solution 3.2.6.1" aria-label="Copy heading and permalink for Solution 3.2.6.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.6"><a tabindex="-1" href="#subsec-continuity-5" title="Copy heading and permalink for Example 3.2.6" aria-label="Copy heading and permalink for Example 3.2.6">🔗</a></div>
+</article></details>
+<details id="subsec-continuity-6" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.7</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="subsec-continuity-6-1-1">Determine if the function <span class="process-math">\(f(x, y) = \frac{x^2 + y^2}{\sqrt{x^2 + y^2 + 1}}\)</span> is continuous at <span class="process-math">\((0, 0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="subsec-continuity-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="subsec-continuity-6-2-1">
+<div class="para">To check continuity at <span class="process-math">\((0, 0)\text{,}\)</span> we need to verify that:</div>
+<div class="displaymath process-math" id="subsec-continuity-6-2-1-2">
+\begin{equation*}
+\lim_{(x, y) \to (0, 0)} f(x, y) = f(0, 0)
+\end{equation*}
+</div>
+<div class="para">We have:</div>
+<div class="displaymath process-math" id="subsec-continuity-6-2-1-3">
+\begin{equation*}
+f(0, 0) = \frac{0 + 0}{\sqrt{0 + 0 + 1}} = 0
+\end{equation*}
+</div>
+<div class="para">Now, we compute the limit:</div>
+<div class="displaymath process-math" id="subsec-continuity-6-2-1-4">
+\begin{equation*}
+\lim_{(x, y) \to (0, 0)} f(x, y) = \lim_{(x, y) \to (0, 0)} \frac{x^2 + y^2}{\sqrt{x^2 + y^2 + 1}} = 0
+\end{equation*}
+</div>
+<div class="para">Since the limit equals the function value at <span class="process-math">\((0, 0)\text{,}\)</span> the function is continuous at that point.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.7.1"><a tabindex="-1" href="#subsec-continuity-6-2" title="Copy heading and permalink for Solution 3.2.7.1" aria-label="Copy heading and permalink for Solution 3.2.7.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.7"><a tabindex="-1" href="#subsec-continuity-6" title="Copy heading and permalink for Example 3.2.7" aria-label="Copy heading and permalink for Example 3.2.7">🔗</a></div>
+</article></details>
+<details id="subsec-continuity-7" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.8</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="subsec-continuity-7-1-1">
+<div class="para">Evaluate</div>
+<div class="displaymath process-math" id="subsec-continuity-7-1-1-1">
+\begin{equation*}
+\lim_{(x, y) \to (1, 2)} (x^2y^3 - x^3y^2 + 3x + 2y)  
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="subsec-continuity-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="subsec-continuity-7-2-1">
+<div class="para">Since the function is a polynomial in <span class="process-math">\(x\)</span> and <span class="process-math">\(y\text{,}\)</span> it is continuous everywhere. Therefore, we can directly substitute <span class="process-math">\((1, 2)\)</span> into the function:</div>
+<div class="displaymath process-math" id="subsec-continuity-7-2-1-4">
+\begin{equation*}
+f(1, 2) = (1^2)(2^3) - (1^3)(2^2) + 3(1) + 2(2) = 8 - 4 + 3 + 4 = 11
+\end{equation*}
+</div>
+<div class="para">Thus, the limit is:</div>
+<div class="displaymath process-math" id="subsec-continuity-7-2-1-5">
+\begin{equation*}
+\lim_{(x, y) \to (1, 2)} (x^2y^3 - x^3y^2 + 3x + 2y) = 11
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.8.1"><a tabindex="-1" href="#subsec-continuity-7-2" title="Copy heading and permalink for Solution 3.2.8.1" aria-label="Copy heading and permalink for Solution 3.2.8.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.8"><a tabindex="-1" href="#subsec-continuity-7" title="Copy heading and permalink for Example 3.2.8" aria-label="Copy heading and permalink for Example 3.2.8">🔗</a></div>
+</article></details>
+<details id="subsec-continuity-8" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.9</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="subsec-continuity-8-1-1">Determine if the function <span class="process-math">\(f(x, y) = \frac{xy}{x^2 + y^2}\)</span> is continuous at <span class="process-math">\((0, 0)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="subsec-continuity-8-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="subsec-continuity-8-2-1">
+<div class="para">To check continuity at <span class="process-math">\((0, 0)\text{,}\)</span> we need to verify that:</div>
+<div class="displaymath process-math" id="subsec-continuity-8-2-1-2">
 \begin{equation*}
 \lim_{(x, y) \to (0, 0)} f(x, y) = f(0, 0)
 \end{equation*}
 </div>
 <div class="para">However, the function is not defined at <span class="process-math">\((0, 0)\)</span> since the denominator becomes zero. Therefore, the function is not continuous at that point.</div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.8.1"><a tabindex="-1" href="#subsec-continuity-5-2" title="Copy heading and permalink for Solution 3.2.8.1" aria-label="Copy heading and permalink for Solution 3.2.8.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.9.1"><a tabindex="-1" href="#subsec-continuity-8-2" title="Copy heading and permalink for Solution 3.2.9.1" aria-label="Copy heading and permalink for Solution 3.2.9.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.8"><a tabindex="-1" href="#subsec-continuity-5" title="Copy heading and permalink for Example 3.2.8" aria-label="Copy heading and permalink for Example 3.2.8">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.9"><a tabindex="-1" href="#subsec-continuity-8" title="Copy heading and permalink for Example 3.2.9" aria-label="Copy heading and permalink for Example 3.2.9">🔗</a></div>
 </article></details>
-<details id="subsec-continuity-6" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
-<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.9</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+<details id="subsec-continuity-9" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.10</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="subsec-continuity-6-1-1">Where is the function <span class="process-math">\(f(x, y) = \frac{x^2 - y^2}{x^2 + y^2}\)</span> continuous?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-continuity-9-1-1">Where is the function <span class="process-math">\(f(x, y) = \frac{x^2 - y^2}{x^2 + y^2}\)</span> continuous?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-9-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
-<details id="subsec-continuity-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<details id="subsec-continuity-9-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para" id="subsec-continuity-6-2-1">The function <span class="process-math">\(f(x, y) = \frac{x^2 - y^2}{x^2 + y^2}\)</span> is continuous everywhere except at the origin <span class="process-math">\((0, 0)\text{,}\)</span> where it is not defined.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsec-continuity-9-2-1">The function <span class="process-math">\(f(x, y) = \frac{x^2 - y^2}{x^2 + y^2}\)</span> is continuous everywhere except at the origin <span class="process-math">\((0, 0)\text{,}\)</span> where it is not defined.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-continuity-9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.9.1"><a tabindex="-1" href="#subsec-continuity-6-2" title="Copy heading and permalink for Solution 3.2.9.1" aria-label="Copy heading and permalink for Solution 3.2.9.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.10.1"><a tabindex="-1" href="#subsec-continuity-9-2" title="Copy heading and permalink for Solution 3.2.10.1" aria-label="Copy heading and permalink for Solution 3.2.10.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.9"><a tabindex="-1" href="#subsec-continuity-6" title="Copy heading and permalink for Example 3.2.9" aria-label="Copy heading and permalink for Example 3.2.9">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.10"><a tabindex="-1" href="#subsec-continuity-9" title="Copy heading and permalink for Example 3.2.10" aria-label="Copy heading and permalink for Example 3.2.10">🔗</a></div>
 </article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 3.2.1: Continuity"><a tabindex="-1" href="#subsec-continuity" title="Copy heading and permalink for Subsection 3.2.1: Continuity" aria-label="Copy heading and permalink for Subsection 3.2.1: Continuity">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-discontinuity">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Discontinuity</span>
+</h2>
+<div class="para" id="subsec-discontinuity-2">A function is discontinuous at a point if at least one of the three continuity conditions is not satisfied. The most important situation occurs when the limit does not exist.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-discontinuity-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/discont_different.png" class="contained"></div>
+<details id="subsec-discontinuity-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.11</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="subsec-discontinuity-4-1-1">
+<div class="para">Consider</div>
+<div class="displaymath process-math" id="subsec-discontinuity-4-1-1-1">
+\begin{equation*}
+f(x,y)=\frac{xy}{x^{2}+y^{2}}
+\end{equation*}
+</div>
+<div class="para">Determine whether the function is continuous at <span class="process-math">\((0,0)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-discontinuity-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="subsec-discontinuity-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="subsec-discontinuity-4-2-1">
+<div class="para">At <span class="process-math">\((0,0)\text{,}\)</span>
+</div>
+<div class="displaymath process-math" id="subsec-discontinuity-4-2-1-2">
+\begin{equation*}
+f(0,0)=\frac{0}{0}
+\end{equation*}
+</div>
+<div class="para">The function is undefined at the origin.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-discontinuity-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-discontinuity-4-2-2">
+<div class="para">Let’s investigate the limit:</div>
+<div class="displaymath process-math" id="subsec-discontinuity-4-2-2-1">
+\begin{equation*}
+\lim_{(x,y)\to(0,0)}\frac{xy}{x^{2}+y^{2}}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-discontinuity-4-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-discontinuity-4-2-3">Approach 1: Along the x-axis<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-discontinuity-4-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-discontinuity-4-2-4">
+<div class="para">Put <span class="process-math">\(y=0\text{.}\)</span>
+</div>
+<div class="displaymath process-math" id="subsec-discontinuity-4-2-4-2">
+\begin{equation*}
+\lim_{x\to0}\frac{x(0)}{x^{2}+0}=0.
+\end{equation*}
+</div>
+<div class="para">Approach 2: Along the line <span class="process-math">\(y=x\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-discontinuity-4-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-discontinuity-4-2-5">
+<div class="para">Substitute <span class="process-math">\(y=x\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="subsec-discontinuity-4-2-5-2">
+\begin{equation*}
+\lim_{x\to0}\frac{x^{2}}{x^{2}+x^{2}}
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsec-discontinuity-4-2-5-3">
+\begin{equation*}
+=\lim_{x\to0}\frac{1}{2} =\frac{1}{2}.
+\end{equation*}
+</div>
+<div class="para">Since the two paths give different answers,</div>
+<div class="displaymath process-math" id="subsec-discontinuity-4-2-5-4">
+\begin{equation*}
+0\neq\frac{1}{2}.
+\end{equation*}
+</div>
+<div class="para">Therefore,</div>
+<div class="displaymath process-math" id="subsec-discontinuity-4-2-5-5">
+\begin{equation*}
+\boxed{\lim_{(x,y)\to(0,0)}f(x,y) \text{ does not exist}.}
+\end{equation*}
+</div>
+<div class="para">Hence, the function is discontinuous at the origin.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-discontinuity-4-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-discontinuity-4-2-6">Note: For a limit to exist in calculus, it must approach the same value along every possible path.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-discontinuity-4-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.11.1"><a tabindex="-1" href="#subsec-discontinuity-4-2" title="Copy heading and permalink for Solution 3.2.11.1" aria-label="Copy heading and permalink for Solution 3.2.11.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.11"><a tabindex="-1" href="#subsec-discontinuity-4" title="Copy heading and permalink for Example 3.2.11" aria-label="Copy heading and permalink for Example 3.2.11">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 3.2.2: Discontinuity"><a tabindex="-1" href="#subsec-discontinuity" title="Copy heading and permalink for Subsection 3.2.2: Discontinuity" aria-label="Copy heading and permalink for Subsection 3.2.2: Discontinuity">🔗</a></div>
+</section>
+<section class="subsection" id="subsec-differentiability">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Differentiability</span>
+</h2>
+<div class="para" id="subsec-differentiability-2">Differentiability is a stronger condition than continuity.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-differentiability-3">A function <span class="process-math">\(z=f(x,y)\)</span> is differentiable at <span class="process-math">\((a,b)\)</span> if it can be approximated by a linear function near that point, with an error that becomes negligible compared with the distance from the point.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-differentiability-4">
+<div class="para">Mathematically,</div>
+<div class="displaymath process-math" id="subsec-differentiability-4-1">
+\begin{equation*}
+\boxed{ f(a+h,b+k)=f(a,b)+f_x(a,b)h +f_y(a,b)k+o(\sqrt{h^{2}+k^{2}}) }
+\end{equation*}
+</div>
+<div class="para">Here:</div>
+<ul class="disc" id="subsec-differentiability-4-2">
+<li id="subsec-differentiability-4-2-1">
+<div class="para" id="subsec-differentiability-4-2-1-1">
+<span class="process-math">\(f_{x}(a,b)\)</span> is the partial derivative with respect to <span class="process-math">\(x\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-4-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-differentiability-4-2-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-differentiability-4-2-2">
+<div class="para" id="subsec-differentiability-4-2-2-1">
+<span class="process-math">\(f_{y}(a,b)\)</span> is the partial derivative with respect to <span class="process-math">\(y\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-4-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-differentiability-4-2-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-differentiability-4-2-3">
+<div class="para" id="subsec-differentiability-4-2-3-1">
+<span class="process-math">\(h\)</span> and <span class="process-math">\(k\)</span> are small changes in <span class="process-math">\(x\)</span> and <span class="process-math">\(y\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-4-2-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-differentiability-4-2-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-differentiability-4-2-4">
+<div class="para" id="subsec-differentiability-4-2-4-1">
+<span class="process-math">\(o(\sqrt{h^{2}+k^{2}})\)</span> represents an error that becomes negligible relative to the distance.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-4-2-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-differentiability-4-2-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-differentiability-5">
+<dfn class="terminology">Geometrical interpretation:</dfn> If a function is differentiable at a point, its surface can be approximated by a tangent plane near that point.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-differentiability-6">
+<div class="para">The equation of the tangent plane is</div>
+<div class="displaymath process-math" id="subsec-differentiability-6-1">
+\begin{equation*}
+\boxed{ z-f(a,b)=f_x(a,b)(x-a)+f_y(a,b)(y-b) }
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsec-differentiability-7" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.12</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="subsec-differentiability-7-1-1">
+<div class="para">Consider</div>
+<div class="displaymath process-math" id="subsec-differentiability-7-1-1-1">
+\begin{equation*}
+f(x,y)=x^{2}+y^{2}.
+\end{equation*}
+</div>
+<div class="para">Determine whether the function is differentiable at <span class="process-math">\((1,1)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="subsec-differentiability-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="subsec-differentiability-7-2-1">
+<div class="para"><em class="emphasis">Step 1: Find the partial derivatives.</em></div>
+<div class="displaymath process-math" id="subsec-differentiability-7-2-1-2">
+\begin{equation*}
+f_{x}=2x
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsec-differentiability-7-2-1-3">
+\begin{equation*}
+f_{y}=2y
+\end{equation*}
+</div>
+<div class="para"><em class="emphasis">Step 2: Evaluate at <span class="process-math">\((1,1)\text{.}\)</span></em></div>
+<div class="displaymath process-math" id="subsec-differentiability-7-2-1-5">
+\begin{equation*}
+f_{x}(1,1)=2
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsec-differentiability-7-2-1-6">
+\begin{equation*}
+f_{y}(1,1)=2
+\end{equation*}
+</div>
+<div class="para">Both partial derivatives are continuous everywhere.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-differentiability-7-2-2">Therefore, the function is differentiable at <span class="process-math">\((1,1)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-7-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-differentiability-7-2-3">
+<div class="para">The tangent plane is</div>
+<div class="displaymath process-math" id="subsec-differentiability-7-2-3-1">
+\begin{equation*}
+z-2=2(x-1)+2(y-1).
+\end{equation*}
+</div>
+<div class="para">Simplifying,</div>
+<div class="displaymath process-math" id="subsec-differentiability-7-2-3-2">
+\begin{equation*}
+\boxed{z=2x+2y-2}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-7-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.12.1"><a tabindex="-1" href="#subsec-differentiability-7-2" title="Copy heading and permalink for Solution 3.2.12.1" aria-label="Copy heading and permalink for Solution 3.2.12.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.12"><a tabindex="-1" href="#subsec-differentiability-7" title="Copy heading and permalink for Example 3.2.12" aria-label="Copy heading and permalink for Example 3.2.12">🔗</a></div>
+</article></details>
+<article class="note remark-like" id="subsec-differentiability-8"><h3 class="heading">
+<span class="type">Note</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.13</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para logical" id="subsec-differentiability-8-1">
+<ul class="disc" id="subsec-differentiability-8-1-1">
+<li id="subsec-differentiability-8-1-1-1">
+<div class="para" id="subsec-differentiability-8-1-1-1-1">Every differentiable function is continuous.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-8-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-differentiability-8-1-1-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="subsec-differentiability-8-1-1-2">
+<div class="para" id="subsec-differentiability-8-1-1-2-1">Every continuous function is not necessarily differentiable.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-8-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#subsec-differentiability-8-1-1-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-8-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Note 3.2.13"><a tabindex="-1" href="#subsec-differentiability-8" title="Copy heading and permalink for Note 3.2.13" aria-label="Copy heading and permalink for Note 3.2.13">🔗</a></div>
+</article>
+<details id="subsec-differentiability-9" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.14</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="subsec-differentiability-9-1-1">
+<div class="para">
+<dfn class="terminology">Continuous but not differentiable</dfn> Consider</div>
+<div class="displaymath process-math" id="subsec-differentiability-9-1-1-2">
+\begin{equation*}
+f(x,y)=\sqrt{x^{2}+y^{2}}.
+\end{equation*}
+</div>
+<div class="para">Determine whether the function is continuous and differentiable at <span class="process-math">\((0,0)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-9-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="solutions">
+<details id="subsec-differentiability-9-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<div class="solution solution-like knowl__content">
+<div class="para logical" id="subsec-differentiability-9-2-1">
+<div class="para"><dfn class="terminology">Step 1: Check continuity.</dfn></div>
+<div class="displaymath process-math" id="subsec-differentiability-9-2-1-2">
+\begin{equation*}
+f(0,0)=0.
+\end{equation*}
+</div>
+<div class="para">Now,</div>
+<div class="displaymath process-math" id="subsec-differentiability-9-2-1-3">
+\begin{equation*}
+\lim_{(x,y)\to(0,0)}\sqrt{x^{2}+y^{2}}=0.
+\end{equation*}
+</div>
+<div class="para">Therefore, the function is continuous at the origin.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-9-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-differentiability-9-2-2">
+<dfn class="terminology">Step 2: Check differentiability.</dfn><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-9-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-differentiability-9-2-3">
+<div class="para">Calculate the partial derivatives:</div>
+<div class="displaymath process-math" id="subsec-differentiability-9-2-3-1">
+\begin{equation*}
+f_{x}=\frac{x}{\sqrt{x^{2}+y^{2}}}
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsec-differentiability-9-2-3-2">
+\begin{equation*}
+f_{y}=\frac{y}{\sqrt{x^{2}+y^{2}}}.
+\end{equation*}
+</div>
+<div class="para">At the origin, these expressions are undefined.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-9-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-differentiability-9-2-4">
+<div class="para">However, we can calculate the partial derivatives directly using their definitions:</div>
+<div class="displaymath process-math" id="subsec-differentiability-9-2-4-1">
+\begin{equation*}
+f_{x}(0,0)= \lim_{h\to0}\frac{f(h,0)-f(0,0)}{h}
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsec-differentiability-9-2-4-2">
+\begin{equation*}
+=\lim_{h\to0}\frac{|h|}{h}.
+\end{equation*}
+</div>
+<div class="para">The left-hand and right-hand limits are different.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-9-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-differentiability-9-2-5">Thus, <span class="process-math">\(f_{x}(0,0)\)</span> does not exist.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-9-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-differentiability-9-2-6">Therefore, the function is not differentiable at the origin.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-9-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsec-differentiability-9-2-7">
+<div class="para">Hence,</div>
+<div class="displaymath process-math" id="subsec-differentiability-9-2-7-1">
+\begin{equation*}
+\boxed{\text{Continuous but not differentiable at }(0,0).}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-9-2-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 3.2.14.1"><a tabindex="-1" href="#subsec-differentiability-9-2" title="Copy heading and permalink for Solution 3.2.14.1" aria-label="Copy heading and permalink for Solution 3.2.14.1">🔗</a></div>
+</div></details>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 3.2.14"><a tabindex="-1" href="#subsec-differentiability-9" title="Copy heading and permalink for Example 3.2.14" aria-label="Copy heading and permalink for Example 3.2.14">🔗</a></div>
+</article></details>
+<article class="theorem theorem-like" id="thm-cont_differn"><h3 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.15</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="thm-cont_differn-1-1">If the first-order partial derivatives <span class="process-math">\(f_{x}\)</span> and <span class="process-math">\(f_{y}\)</span> exist in a neighborhood of <span class="process-math">\((a,b)\)</span> and are continuous at <span class="process-math">\((a,b)\text{,}\)</span> then <span class="process-math">\(f\)</span> is differentiable at <span class="process-math">\((a,b)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-cont_differn-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="thm-cont_differn-1-2">This is a sufficient condition, not a necessary one.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-cont_differn-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 3.2.15"><a tabindex="-1" href="#thm-cont_differn" title="Copy heading and permalink for Theorem 3.2.15" aria-label="Copy heading and permalink for Theorem 3.2.15">🔗</a></div>
+</article>
+<details id="subsec-differentiability-11" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.16</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="para logical" id="subsec-differentiability-11-1">
+<div class="para">Determine whether the following function is continuous at <span class="process-math">\((0,0)\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="subsec-differentiability-11-1-2">
+\begin{equation*}
+f(x,y)= \begin{cases}\dfrac{x^2y}{x^2+y^2},&amp;(x,y)\neq(0,0)\\[6pt] 0,&amp;(x,y)=(0,0)\end{cases}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-11-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 3.2.16"><a tabindex="-1" href="#subsec-differentiability-11" title="Copy heading and permalink for Checkpoint 3.2.16" aria-label="Copy heading and permalink for Checkpoint 3.2.16">🔗</a></div>
+</article></details>
+<details id="subsec-differentiability-12" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.17</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="para logical" id="subsec-differentiability-12-1">
+<div class="para">Show that the following function is discontinuous at the origin:</div>
+<div class="displaymath process-math" id="subsec-differentiability-12-1-1">
+\begin{equation*}
+f(x,y)= \begin{cases}\dfrac{x^2-y^2}{x^2+y^2},&amp;(x,y)\neq(0,0)\\[6pt] 0,&amp;(x,y)=(0,0)\end{cases}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-12-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 3.2.17"><a tabindex="-1" href="#subsec-differentiability-12" title="Copy heading and permalink for Checkpoint 3.2.17" aria-label="Copy heading and permalink for Checkpoint 3.2.17">🔗</a></div>
+</article></details>
+<details id="subsec-differentiability-13" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">3.2.18</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="para logical" id="subsec-differentiability-13-1">
+<div class="para">Determine whether the following function is differentiable at <span class="process-math">\((0,0)\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="subsec-differentiability-13-1-2">
+\begin{equation*}
+f(x,y)= \begin{cases}\dfrac{x^2y^2}{x^2+y^2},&amp;(x,y)\neq(0,0)\\[6pt] 0,&amp;(x,y)=(0,0)\end{cases}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-13-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 3.2.18"><a tabindex="-1" href="#subsec-differentiability-13" title="Copy heading and permalink for Checkpoint 3.2.18" aria-label="Copy heading and permalink for Checkpoint 3.2.18">🔗</a></div>
+</article></details>
+<div class="para" id="subsec-differentiability-14">Can a function have both partial derivatives at a point but still be discontinuous there? Explain with an example.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsec-differentiability-15">Is every continuous function differentiable? Justify your answer with an example.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsec-differentiability-15" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 3.2.3: Differentiability"><a tabindex="-1" href="#subsec-differentiability" title="Copy heading and permalink for Subsection 3.2.3: Differentiability" aria-label="Copy heading and permalink for Subsection 3.2.3: Differentiability">🔗</a></div>
 </section><div class="autopermalink" aria-hidden="true" data-description="Section 3.2: Limits and Continuity"><a tabindex="-1" href="#sec-III-limits_cont" title="Copy heading and permalink for Section 3.2: Limits and Continuity" aria-label="Copy heading and permalink for Section 3.2: Limits and Continuity">🔗</a></div>
 </section>
 </div>

@@ -18,7 +18,7 @@
       \mathbf{a(t)} = \mathbf{r''(t)} = \lim_{h \to 0} \frac{\mathbf{r'(t + h)} - \mathbf{r'(t)}}{h}
     </md>   
   </p>
-   <image source="vel_vect.png" width="30%"/>
+   <image source="vel_vect.png" width="50%"/>
 
    <example>
     <statement>

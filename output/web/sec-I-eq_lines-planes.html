@@ -21,7 +21,8 @@
 <link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
 <style>
 @counter-style ptx-marker-1 { system: extends lower-alpha; prefix: ''; suffix: '. '; }
-@counter-style ptx-marker-2 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-2 { system: extends lower-roman; prefix: ''; suffix: '. '; }
+@counter-style ptx-marker-3 { system: extends upper-alpha; prefix: ''; suffix: '. '; }
 </style>
 <script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
@@ -55,10 +56,10 @@ eBookConfig.email = '';
 eBookConfig.logLevel = 0;
 eBookConfig.username = '';
 eBookConfig.enableScratchAC = false;
-eBookConfig.runestone_version = '8.4.6';
+eBookConfig.runestone_version = '8.4.8';
 </script>
 <!--*** Runestone Services ***-->
-<script src="_static/prefix-runtime.1efc9cb8a1f8a2d7.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.aca9c30d77eb9bbd.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.52ceae47a9e6e8ed.css">
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
 <script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -158,7 +159,10 @@ eBookConfig.runestone_version = '8.4.6';
 <li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#sec-skew_lines" class="internal"><span class="codenumber">1.3.1</span> <span class="title">Skew Lines</span></a></div></li>
 <li class="toc-item toc-subsection">
 <div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#sec-planes" class="internal"><span class="codenumber">1.3.2</span> <span class="title">Planes</span></a></div>
-<ul id="ptx-toc-group-sec-planes" class="structural toc-item-list"><li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#distance-from-point-to-plane" class="internal"><span class="codenumber">1.3.2.1</span> <span class="title">Distance from a Point to a Plane</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec-planes" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#distance-from-point-to-plane" class="internal"><span class="codenumber">1.3.2.1</span> <span class="title">Distance from a Point to a Plane</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="sec-I-eq_lines-planes.html#subsubsec-dist_bet_planes" class="internal"><span class="codenumber">1.3.2.2</span> <span class="title">Distance Between Parallel Planes</span></a></div></li>
+</ul>
 </li>
 </ul>
 </li>
@@ -198,27 +202,34 @@ eBookConfig.runestone_version = '8.4.6';
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-III-level_curves.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Level Curves</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec-III-limits_cont.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Limits and Continuity</span></a></div>
-<ul id="ptx-toc-group-sec-III-limits_cont" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-continuity" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Continuity</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec-III-limits_cont" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-continuity" class="internal"><span class="codenumber">3.2.1</span> <span class="title">Continuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-discontinuity" class="internal"><span class="codenumber">3.2.2</span> <span class="title">Discontinuity</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-limits_cont.html#subsec-differentiability" class="internal"><span class="codenumber">3.2.3</span> <span class="title">Differentiability</span></a></div></li>
+</ul>
 </li>
 <li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-III_partial_deriv.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Partial Derivatives</span></a></div></li>
 <li class="toc-item toc-section">
 <div class="toc-title-box"><a href="sec-III-pde.html" class="internal"><span class="codenumber">3.4</span> <span class="title">Partial Differential Equations</span></a></div>
-<ul id="ptx-toc-group-sec-III-pde" class="structural toc-item-list">
-<li class="toc-item toc-subsection">
-<div class="toc-title-box"><a href="sec-III-pde.html#subsec-tangnt_plane" class="internal"><span class="codenumber">3.4.1</span> <span class="title">Tangent Planes and Linear Approximations</span></a></div>
-<ul id="ptx-toc-group-subsec-tangnt_plane" class="structural toc-item-list"><li class="toc-item toc-exercises"><div class="toc-title-box"><a href="sec-III-pde.html#subsec-tangnt_plane-12" class="internal"><span class="codenumber">3.4.1</span> <span class="title">Tangent Plane Quiz</span></a></div></li></ul>
+<ul id="ptx-toc-group-sec-III-pde" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-pde.html#subsec-implicit-diff" class="internal"><span class="codenumber">3.4.1</span> <span class="title">Implicit Differentiation</span></a></div></li></ul>
 </li>
-<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-pde.html#subsec-implicit-diff" class="internal"><span class="codenumber">3.4.2</span> <span class="title">Implicit Differentiation</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="sec-III-tangnt_plane.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Tangent Plane and Linear Approximations</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-III-grad.html" class="internal"><span class="codenumber">3.6</span> <span class="title">Gradient Vector</span></a></div>
+<ul id="ptx-toc-group-sec-III-grad" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-grad.html#subsec-Grad_level" class="internal"><span class="codenumber">3.6.1</span> <span class="title">Relationship Between Gradient and Level Curves</span></a></div></li></ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="sec-III-tngnt_level.html" class="internal"><span class="codenumber">3.7</span> <span class="title">Tangent Planes to Level Surfaces</span></a></div>
+<ul id="ptx-toc-group-sec-III-tngnt_level" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-tngnt_level.html#subsec-grad_normal" class="internal"><span class="codenumber">3.7.1</span> <span class="title">Gradient Vector and Normal Vector</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-tngnt_level.html#subsec-explict_surf" class="internal"><span class="codenumber">3.7.2</span> <span class="title">Tangent Plane to an Explicit Surface</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-section">
-<div class="toc-title-box"><a href="sec-III-grad.html" class="internal"><span class="codenumber">3.5</span> <span class="title">Gradient Vector</span></a></div>
-<ul id="ptx-toc-group-sec-III-grad" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-grad.html#subsec-tangent-to-level" class="internal"><span class="codenumber">3.5.1</span> <span class="title">Tangent Planes to Level Surfaces</span></a></div></li></ul>
+<div class="toc-title-box"><a href="sec-III-maxima-lagrange.html" class="internal"><span class="codenumber">3.8</span> <span class="title">Maxima and Minima</span></a></div>
+<ul id="ptx-toc-group-sec-III-maxima-lagrange" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-maxima-lagrange.html#subsec-lagrange-mult" class="internal"><span class="codenumber">3.8.1</span> <span class="title">Lagrange Multipliers</span></a></div></li></ul>
 </li>
-<li class="toc-item toc-section">
-<div class="toc-title-box"><a href="sec-III-maxima-lagrange.html" class="internal"><span class="codenumber">3.6</span> <span class="title">Maxima and Minima</span></a></div>
-<ul id="ptx-toc-group-sec-III-maxima-lagrange" class="structural toc-item-list"><li class="toc-item toc-subsection"><div class="toc-title-box"><a href="sec-III-maxima-lagrange.html#subsec-lagrange-mult" class="internal"><span class="codenumber">3.6.1</span> <span class="title">Lagrange Multipliers</span></a></div></li></ul>
-</li>
+<li class="toc-item toc-exercises"><div class="toc-title-box"><a href="ex_third.html" class="internal"><span class="codenumber">3.9</span> <span class="title">Exercise III</span></a></div></li>
 </ul>
 </li>
 <li class="toc-item toc-chapter">
@@ -264,7 +275,7 @@ eBookConfig.runestone_version = '8.4.6';
 <section class="introduction" id="sec-I-eq_lines-planes-2">
 <div class="para" id="sec-I-eq_lines-planes-2-1">The line in xy-plane is determined by a point <span class="process-math">\(P_1(x_o, y_o, z_o)\)</span> and its direction vector <span class="process-math">\(\vec{v}\text{.}\)</span> Let <span class="process-math">\(\vec{v}\)</span> be a vector parallel to the line: <span class="process-math">\(L\text{,}\)</span> and <span class="process-math">\(P(x, y, z)\)</span> be an arbitrary point on the line. Let <span class="process-math">\(\vec{r}_0\)</span> and <span class="process-math">\(\vec{r}\)</span> be the position vectors of <span class="process-math">\(P_o\)</span> and <span class="process-math">\(P\text{,}\)</span> respectively, as shown in the figure below.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-I-eq_lines-planes-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/eq_line-1.png" class="contained"></div>
+<div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/eq_line-1.png" class="contained"></div>
 <div class="para logical" id="sec-I-eq_lines-planes-2-3">
 <div class="para">From the figure, we can see that the vector <span class="process-math">\(\vec{a} = \vec{P_oP} = \vec{r} - \vec{r}_0\)</span> is parallel to the direction vector <span class="process-math">\(\vec{v}\text{.}\)</span> Therefore, there exists a scalar <span class="process-math">\(t\)</span> such that: <span class="process-math">\(\vec{r} - \vec{r}_0 = t \vec{v}\text{.}\)</span> This gives the vector equation of the line:</div>
 <div class="displaymath process-math" id="sec-I-eq_lines-planes-2-3-5">
@@ -381,7 +392,31 @@ L_2: \vec{r}_2(s) = \vec{r}_{2o} + s\vec{v}_2
 <div class="para">are skew if their direction vectors <span class="process-math">\(\vec{v}_1\)</span> and <span class="process-math">\(\vec{v}_2\)</span> are not parallel and the lines do not intersect.</div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-skew_lines-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/skew_lines.png" class="contained"></div>
+<div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/skew_lines.png" class="contained"></div>
+<div class="para" id="sec-skew_lines-4">
+<em class="emphasis">Important</em> formula to remember for examinations:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-skew_lines-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-skew_lines-5">
+<div class="para">For two skew lines,</div>
+<div class="displaymath process-math" id="sec-skew_lines-5-1">
+\begin{equation*}
+\vec r_{1}=\vec a_{1}+t\vec b_{1}
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="sec-skew_lines-5-2">
+\begin{equation*}
+\vec r_{2}=\vec a_{2}+s\vec b_{2}
+\end{equation*}
+</div>
+<div class="para">The shortest distance is:</div>
+<div class="displaymath process-math" id="sec-skew_lines-5-3">
+\begin{equation*}
+\boxed{ D=\frac{|(\vec a_{2}-\vec a_{1})\cdot (\vec b_{1}\times\vec b_{2})|}{|\vec b_{1}\times\vec b_{2}|} }
+\end{equation*}
+</div>
+<div class="para">This formula is particularly useful for solving skew-line distance problems quickly.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-skew_lines-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
 <div class="autopermalink" aria-hidden="true" data-description="Subsection 1.3.1: Skew Lines"><a tabindex="-1" href="#sec-skew_lines" title="Copy heading and permalink for Subsection 1.3.1: Skew Lines" aria-label="Copy heading and permalink for Subsection 1.3.1: Skew Lines">🔗</a></div>
 </section>
 <section class="subsection" id="sec-planes">
@@ -398,7 +433,7 @@ L_2: \vec{r}_2(s) = \vec{r}_{2o} + s\vec{v}_2
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-planes-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/plane_1.png" class="contained"></div>
+<div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/plane_1.png" class="contained"></div>
 <div class="para logical" id="sec-planes-2-3">
 <div class="para">If <span class="process-math">\(\vec{n} = \langle a,b,c \rangle\text{,}\)</span> <span class="process-math">\(\vec{r} = \langle x,y,z \rangle\text{,}\)</span> and <span class="process-math">\(\vec{r_o} = \langle x_0,y_0,z_0 \rangle\text{,}\)</span> then</div>
 <div class="displaymath process-math" id="sec-planes-2-3-4">
@@ -543,58 +578,59 @@ ax + by + cz = d\text{,}
 <div class="solutions">
 <details id="sec-planes-2-8-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para logical" id="sec-planes-2-8-2-1">
+<div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/plane_intersect.png" class="contained"></div>
+<div class="para logical" id="sec-planes-2-8-2-2">
 <div class="para">The normal vectors to the planes are <span class="process-math">\(\vec{n}_1 = \langle 2, -1, 4 \rangle\)</span> and <span class="process-math">\(\vec{n}_2 = \langle 1, 2, -2 \rangle\text{.}\)</span> Therefore, the angle between the planes is</div>
-<div class="displaymath process-math" id="sec-planes-2-8-2-1-3">
+<div class="displaymath process-math" id="sec-planes-2-8-2-2-3">
 \begin{align*}
 \theta \amp  = \arccos\left(\frac{\vec{n}_1 \cdot \vec{n}_2}{|\vec{n}_1 | |\vec{n}_2|}\right)\\
 \amp = \arccos\left(\frac{2 - 2 - 8}{\sqrt{21}\sqrt{9}}\right)\\
 \amp = \arccos\left(\frac{8}{3\sqrt{21}}\right) \approx 0.835 \text{ radians}
 \end{align*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-planes-2-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-planes-2-8-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="para logical" id="sec-planes-2-8-2-2">
+<div class="para logical" id="sec-planes-2-8-2-3">
 <div class="para">A direction vector for the line of intersection is</div>
-<div class="displaymath process-math" id="sec-planes-2-8-2-2-1">
+<div class="displaymath process-math" id="sec-planes-2-8-2-3-1">
 \begin{equation*}
 \vec{n}_1 \times \vec{n}_2 = \langle -6, 8, 5 \rangle\text{.}
 \end{equation*}
 </div>
-<div class="displaymath process-math" id="sec-planes-2-8-2-2-2">
+<div class="displaymath process-math" id="sec-planes-2-8-2-3-2">
 \begin{equation*}
 \vec{n}_1 \times \vec{n}_2 = \begin{vmatrix} \mathbf{i} &amp; \mathbf{j} &amp; \mathbf{k} \\ 2 &amp; -1 &amp; 4 \\ 1 &amp; 2 &amp; -2 \end{vmatrix} = \langle -6, 8, 5 \rangle
 \end{equation*}
 </div>
 <div class="para">Setting <span class="process-math">\(z = 0\)</span> and solving the plane equations gives the point <span class="process-math">\((5, 0, 0)\)</span> on the line. Therefore, symmetric equations for the line are</div>
-<div class="displaymath process-math" id="sec-planes-2-8-2-2-5">
+<div class="displaymath process-math" id="sec-planes-2-8-2-3-5">
 \begin{equation*}
 \frac{x - 5}{-6} = \frac{y}{8} = \frac{z}{5}\text{.}
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-planes-2-8-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-planes-2-8-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.7.1"><a tabindex="-1" href="#sec-planes-2-8-2" title="Copy heading and permalink for Solution 1.3.7.1" aria-label="Copy heading and permalink for Solution 1.3.7.1">🔗</a></div>
 </div></details>
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Example 1.3.7"><a tabindex="-1" href="#sec-planes-2-8" title="Copy heading and permalink for Example 1.3.7" aria-label="Copy heading and permalink for Example 1.3.7">🔗</a></div>
-</article></details><div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/plane_intersect.png" class="contained"></div>
-<article class="note remark-like" id="sec-planes-2-10"><h3 class="heading">
+</article></details>
+<article class="note remark-like" id="sec-planes-2-9"><h3 class="heading">
 <span class="type">Note</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.8</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h3>
-<div class="para" id="sec-planes-2-10-1">In three-dimensional space, a single linear equation in <span class="process-math">\(x\text{,}\)</span> <span class="process-math">\(y\text{,}\)</span> and <span class="process-math">\(z\)</span> defines a plane. Because two non-parallel planes intersect along a shared path, a system of two linear equations can be used to describe a line. Any coordinate point <span class="process-math">\((x, y, z)\)</span> that satisfy both <span class="process-math">\(a_1x + b_1y + c_1z + d_1 = 0\)</span> and <span class="process-math">\(a_2x + b_2y + c_2z + d_2 = 0\)</span> lie on both of these planes at once, and so the pair of linear equations represents the line of intersection of the planes (if they are not parallel).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-planes-2-10-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="sec-planes-2-9-1">In three-dimensional space, a single linear equation in <span class="process-math">\(x\text{,}\)</span> <span class="process-math">\(y\text{,}\)</span> and <span class="process-math">\(z\)</span> defines a plane. Because two non-parallel planes intersect along a shared path, a system of two linear equations can be used to describe a line. Any coordinate point <span class="process-math">\((x, y, z)\)</span> that satisfy both <span class="process-math">\(a_1x + b_1y + c_1z + d_1 = 0\)</span> and <span class="process-math">\(a_2x + b_2y + c_2z + d_2 = 0\)</span> lie on both of these planes at once, and so the pair of linear equations represents the line of intersection of the planes (if they are not parallel).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-planes-2-9-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Note 1.3.8"><a tabindex="-1" href="#sec-planes-2-10" title="Copy heading and permalink for Note 1.3.8" aria-label="Copy heading and permalink for Note 1.3.8">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Note 1.3.8"><a tabindex="-1" href="#sec-planes-2-9" title="Copy heading and permalink for Note 1.3.8" aria-label="Copy heading and permalink for Note 1.3.8">🔗</a></div>
 </article></section>
 <section class="subsubsection" id="distance-from-point-to-plane">
 <h3 class="heading hide-type">
 <span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.2.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Distance from a Point to a Plane</span>
 </h3>
-<div class="image-box" style="width: 30%; margin-left: 35%; margin-right: 35%;"><img src="external/dist_plane.png" class="contained"></div>
-<div class="para" id="distance-from-point-to-plane-3">A formula for measuring the distance <span class="process-math">\(d\)</span> from a point <span class="process-math">\(P_1(x_1, y_1, z_1)\)</span> to the plane <span class="process-math">\(ax + by + cz + d = 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#distance-from-point-to-plane-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="image-box" style="width: 50%; margin-left: 25%; margin-right: 25%;"><img src="external/dist_plane.png" class="contained"></div>
+<div class="para" id="distance-from-point-to-plane-3">A formula for measuring the distance <span class="process-math">\(D\)</span> from a point <span class="process-math">\(P_1(x_1, y_1, z_1)\)</span> to the plane <span class="process-math">\(ax + by + cz + d = 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#distance-from-point-to-plane-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="para logical" id="distance-from-point-to-plane-4">
-<div class="para">Let <span class="process-math">\(d\)</span> be the distance from <span class="process-math">\(P_1\)</span> to the plane. Consider any arbitrary point <span class="process-math">\(P_o (x_o, y_o, z_o)\)</span> on the plane, so that direction vector</div>
+<div class="para">Let <span class="process-math">\(D\)</span> be the distance from <span class="process-math">\(P_1\)</span> to the plane. Consider any arbitrary point <span class="process-math">\(P_o (x_o, y_o, z_o)\)</span> on the plane, so that direction vector</div>
 <div class="displaymath process-math" id="distance-from-point-to-plane-4-4">
 \begin{equation*}
 \overrightarrow{P_oP_1}=\vec{v} =(x_1-x_o, y_1-y_o, z_1-z_o)\text{.}
@@ -603,141 +639,466 @@ ax + by + cz = d\text{,}
 <div class="para">The scalar projection of <span class="process-math">\(\vec{v}\)</span> onto the normal vector <span class="process-math">\(\vec{n}=\langle a,b,c\rangle\)</span> is</div>
 <div class="displaymath process-math" id="distance-from-point-to-plane-4-7">
 \begin{equation*}
-d  = \left|\vec{v}\cdot \hat{n} \right|  = \left|\vec{v}\cdot\frac{\vec{n}}{\|\vec{n}\|}\right| 
-\end{equation*}
-</div>
-<div class="displaymath process-math" id="distance-from-point-to-plane-4-8">
-\begin{equation*}
-= \frac{\left|a(x_1-x_o)+b(y_1-y_o)+c(z_1-z_o)\right|}{\sqrt{a^2+b^2+c^2}} 
-\end{equation*}
-</div>
-<div class="displaymath process-math" id="distance-from-point-to-plane-4-9">
-\begin{equation*}
-= \frac{\left|ax_1+by_1+cz_1-(ax_o+by_o+cz_o)\right|}{\sqrt{a^2+b^2+c^2}}
-\end{equation*}
-</div>
-<div class="displaymath process-math" id="distance-from-point-to-plane-4-10">
-\begin{equation*}
-\therefore \quad d = \frac{\left|ax_1 + by_1 + cz_1 + d\right|}{\sqrt{a^2 + b^2 + c^2}}
+D  = \left|\vec{v}\cdot \hat{n} \right|  = \left|\vec{v}\cdot\frac{\vec{n}}{\|\vec{n}\|}\right| \\
+= \frac{\left|a(x_1-x_o)+b(y_1-y_o)+c(z_1-z_o)\right|}{\sqrt{a^2+b^2+c^2}} \\
+= \frac{\left|ax_1+by_1+cz_1-(ax_o+by_o+cz_o)\right|}{\sqrt{a^2+b^2+c^2}} \\
+\therefore \quad D = \frac{\left|ax_1 + by_1 + cz_1 + d\right|}{\sqrt{a^2 + b^2 + c^2}}
 \end{equation*}
 </div>
 <div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#distance-from-point-to-plane-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<details id="distance-from-point-to-plane-5" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<div class="autopermalink" aria-hidden="true" data-description="Subsubsection 1.3.2.1: Distance from a Point to a Plane"><a tabindex="-1" href="#distance-from-point-to-plane" title="Copy heading and permalink for Subsubsection 1.3.2.1: Distance from a Point to a Plane" aria-label="Copy heading and permalink for Subsubsection 1.3.2.1: Distance from a Point to a Plane">🔗</a></div>
+</section>
+<section class="subsubsection" id="subsubsec-dist_bet_planes">
+<h3 class="heading hide-type">
+<span class="type">Subsubsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.2.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Distance Between Parallel Planes</span>
+</h3>
+<div class="para logical" id="subsubsec-dist_bet_planes-2">
+<div class="para">The distance between two parallel planes</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-2-1">
+\begin{equation*}
+ax+by+cz+d_{1}=0
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-2-2">
+\begin{equation*}
+ax+by+cz+d_{2}=0
+\end{equation*}
+</div>
+<div class="para">is given by:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-2-3">
+\begin{equation*}
+\boxed{D=\frac{|d_{1}-d_{2}|}{\sqrt{a^{2}+b^{2}+c^{2}}}}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="subsubsec-dist_bet_planes-3" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.9</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h4></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="distance-from-point-to-plane-5-1-1">Find the distance from the point <span class="process-math">\(P_1(1, 2, 3)\)</span> to the plane <span class="process-math">\(2x + 3y + 4z - 5 = 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#distance-from-point-to-plane-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsubsec-dist_bet_planes-3-1-1">Find the distance from the point <span class="process-math">\(P_1(1, 2, 3)\)</span> to the plane <span class="process-math">\(2x + 3y + 4z - 5 = 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
-<details id="distance-from-point-to-plane-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<details id="subsubsec-dist_bet_planes-3-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para logical" id="distance-from-point-to-plane-5-2-1">
-<div class="para">Using the distance formula,</div>
-<div class="displaymath process-math" id="distance-from-point-to-plane-5-2-1-1">
+<div class="para" id="subsubsec-dist_bet_planes-3-2-1">We are given:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-dist_bet_planes-3-2-2">
+<div class="para">Point:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-3-2-2-1">
 \begin{equation*}
-d  = \frac{\left|2(1)+3(2)+4(3)-5\right|}{\sqrt{2^2+3^2+4^2}} 
-= \frac{15}{\sqrt{29}} 
+P_{1}(1,2,3)
 \end{equation*}
 </div>
-<div class="para">Therefore, the distance is <span class="process-math">\(d = \frac{15}{\sqrt{29}}\text{.}\)</span>
+<div class="para">Plane:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-3-2-2-2">
+\begin{equation*}
+2x+3y+4z-5=0
+\end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#distance-from-point-to-plane-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.9.1"><a tabindex="-1" href="#distance-from-point-to-plane-5-2" title="Copy heading and permalink for Solution 1.3.9.1" aria-label="Copy heading and permalink for Solution 1.3.9.1">🔗</a></div>
+<div class="para logical" id="subsubsec-dist_bet_planes-3-2-3">
+<div class="para">Step 1: Write the distance formula The perpendicular distance from a point <span class="process-math">\((x_{1},y_{1},z_{1})\)</span> to a plane</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-3-2-3-2">
+\begin{equation*}
+ax+by+cz+d=0
+\end{equation*}
+</div>
+<div class="para">is given by:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-3-2-3-3">
+\begin{equation*}
+\boxed{D=\frac{|ax_{1}+by_{1}+cz_{1}+d|}{\sqrt{a^{2}+b^{2}+c^{2}}}}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-3-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-dist_bet_planes-3-2-4">
+<div class="para">Step 2: Identify the values Comparing with the given plane:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-3-2-4-1">
+\begin{equation*}
+a=2,\quad b=3,\quad c=4,\quad d=-5
+\end{equation*}
+</div>
+<div class="para">And the point:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-3-2-4-2">
+\begin{equation*}
+x_{1}=1,\quad y_{1}=2,\quad z_{1}=3
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-3-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-dist_bet_planes-3-2-5">
+<div class="para">Step 3: Substitute the values</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-3-2-5-1">
+\begin{equation*}
+D=\frac{|2(1)+3(2)+4(3)-5|}{\sqrt{2^{2}+3^{2}+4^{2}}}
+\end{equation*}
+</div>
+<div class="para">Simplifying the numerator:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-3-2-5-2">
+\begin{equation*}
+D=\frac{|2+6+12-5|}{\sqrt{4+9+16}}
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-3-2-5-3">
+\begin{equation*}
+D=\frac{|15|}{\sqrt{29}}
+\end{equation*}
+</div>
+<div class="para">Therefore,</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-3-2-5-4">
+\begin{equation*}
+\boxed{D=\frac{15}{\sqrt{29}}}
+\end{equation*}
+</div>
+<div class="para">Rationalizing:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-3-2-5-5">
+\begin{equation*}
+\boxed{D=\frac{15\sqrt{29}}{29}}
+\end{equation*}
+</div>
+<div class="para">Final Answer</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-3-2-5-6">
+\begin{equation*}
+\boxed{D\approx 2.79\text{ units}}
+\end{equation*}
+</div>
+<div class="para">Remember: The distance from a point to a plane is always measured along the perpendicular (normal) direction to the plane.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-3-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.9.1"><a tabindex="-1" href="#subsubsec-dist_bet_planes-3-2" title="Copy heading and permalink for Solution 1.3.9.1" aria-label="Copy heading and permalink for Solution 1.3.9.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.9"><a tabindex="-1" href="#distance-from-point-to-plane-5" title="Copy heading and permalink for Example 1.3.9" aria-label="Copy heading and permalink for Example 1.3.9">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.9"><a tabindex="-1" href="#subsubsec-dist_bet_planes-3" title="Copy heading and permalink for Example 1.3.9" aria-label="Copy heading and permalink for Example 1.3.9">🔗</a></div>
 </article></details>
-<details id="distance-from-point-to-plane-6" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<details id="subsubsec-dist_bet_planes-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.10</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h4></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="distance-from-point-to-plane-6-1-1">Find the distance from the plane <span class="process-math">\(2x + 4y + 6z + 3 = 0\)</span> to the plane <span class="process-math">\(x + 2y + 3z - 7 = 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#distance-from-point-to-plane-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsubsec-dist_bet_planes-4-1-1">Find the distance from the plane <span class="process-math">\(2x + 4y + 6z + 3 = 0\)</span> to the plane <span class="process-math">\(x + 2y + 3z - 7 = 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
-<details id="distance-from-point-to-plane-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<details id="subsubsec-dist_bet_planes-4-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para logical" id="distance-from-point-to-plane-6-2-1">
-<div class="para">To calculate the distance between the planes, first note that their normal vectors are parallel. Therefore, the planes are parallel. Choose a point on the first plane, such as <span class="process-math">\((0, 0, -\frac{1}{2})\text{.}\)</span> Then calculate the distance from this point to the second plane, using the distance formula,</div>
-<div class="displaymath process-math" id="distance-from-point-to-plane-6-2-1-2">
+<div class="para logical" id="subsubsec-dist_bet_planes-4-2-1">
+<div class="para">We are given two planes:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-1-1">
 \begin{equation*}
-d = \frac{\left|3+7\right|}{\sqrt{1^2+2^2+3^2}} 
-= \frac{10}{\sqrt{14}} 
+P_{1}: 2x+4y+6z+3=0
 \end{equation*}
 </div>
-<div class="para">Therefore, the distance is <span class="process-math">\(d = \frac{10}{\sqrt{14}}\text{.}\)</span>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-1-2">
+\begin{equation*}
+P_{2}: x+2y+3z-7=0
+\end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#distance-from-point-to-plane-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.10.1"><a tabindex="-1" href="#distance-from-point-to-plane-6-2" title="Copy heading and permalink for Solution 1.3.10.1" aria-label="Copy heading and permalink for Solution 1.3.10.1">🔗</a></div>
+<div class="para logical" id="subsubsec-dist_bet_planes-4-2-2">
+<div class="para">Step 1: Check whether the planes are parallel: The normal vectors are:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-2-1">
+\begin{equation*}
+\vec n_{1}=(2,4,6)
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-2-2">
+\begin{equation*}
+\vec n_{2}=(1,2,3)
+\end{equation*}
+</div>
+<div class="para">Since</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-2-3">
+\begin{equation*}
+\frac{2}{1}=\frac{4}{2}=\frac{6}{3}=2
+\end{equation*}
+</div>
+<div class="para">the two planes are parallel.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-4-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-dist_bet_planes-4-2-3">
+<div class="para">Step 2: Make the coefficients of <span class="process-math">\(x,y,z\)</span> equal: Divide the first plane by 2:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-3-2">
+\begin{equation*}
+x+2y+3z+\frac{3}{2}=0
+\end{equation*}
+</div>
+<div class="para">The second plane is:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-3-3">
+\begin{equation*}
+x+2y+3z-7=0
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-4-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-dist_bet_planes-4-2-4">
+<div class="para">Step 3: Apply the distance formula: The distance between two parallel planes</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-4-1">
+\begin{equation*}
+ax+by+cz+d_{1}=0
+\end{equation*}
+</div>
+<div class="para">and</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-4-2">
+\begin{equation*}
+ax+by+cz+d_{2}=0
+\end{equation*}
+</div>
+<div class="para">is given by:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-4-3">
+\begin{equation*}
+\boxed{D=\frac{|d_{1}-d_{2}|}{\sqrt{a^{2}+b^{2}+c^{2}}}}
+\end{equation*}
+</div>
+<div class="para">Substituting the values:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-4-4">
+\begin{equation*}
+D=\frac{\left|\frac{3}{2}-(-7)\right|}{\sqrt{1^{2}+2^{2}+3^{2}}}
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-4-5">
+\begin{equation*}
+=\frac{\left|\frac{3}{2}+7\right|}{\sqrt{1+4+9}}
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-4-6">
+\begin{equation*}
+=\frac{\frac{17}{2}}{\sqrt{14}}
+\end{equation*}
+</div>
+<div class="para">Therefore,</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-4-7">
+\begin{equation*}
+\boxed{D=\frac{17}{2\sqrt{14}}}
+\end{equation*}
+</div>
+<div class="para">Or, rationalizing:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-4-8">
+\begin{equation*}
+\boxed{D=\frac{17\sqrt{14}}{28}\text{ units}}
+\end{equation*}
+</div>
+<div class="para">Final Answer:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-4-2-4-9">
+\begin{equation*}
+\boxed{D\approx 2.27\text{ units}}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-4-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="subsubsec-dist_bet_planes-4-2-5">
+<em class="emphasis">Important:</em> Always check whether two planes are parallel before applying the distance formula. If they are not parallel, they intersect, and their minimum distance is zero.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-4-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.10.1"><a tabindex="-1" href="#subsubsec-dist_bet_planes-4-2" title="Copy heading and permalink for Solution 1.3.10.1" aria-label="Copy heading and permalink for Solution 1.3.10.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.10"><a tabindex="-1" href="#distance-from-point-to-plane-6" title="Copy heading and permalink for Example 1.3.10" aria-label="Copy heading and permalink for Example 1.3.10">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.10"><a tabindex="-1" href="#subsubsec-dist_bet_planes-4" title="Copy heading and permalink for Example 1.3.10" aria-label="Copy heading and permalink for Example 1.3.10">🔗</a></div>
 </article></details>
-<details id="distance-from-point-to-plane-7" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<details id="subsubsec-dist_bet_planes-5" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.11</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h4></summary>
 <article class="example example-like knowl__content">
-<div class="para" id="distance-from-point-to-plane-7-1-1">Find the distance between the skew lines <span class="process-math">\(L_1: x=1+t, y=2+3t, z=3+4t \)</span> and <span class="process-math">\(L_2: x=4+5s, y=5+6s, z=6+7s\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#distance-from-point-to-plane-7-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para" id="subsubsec-dist_bet_planes-5-1-1">Find the distance between the skew lines <span class="process-math">\(L_1: x=1+t, y=2+3t, z=3+4t \)</span> and <span class="process-math">\(L_2: x=4+5s, y=5+6s, z=6+7s\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-5-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
-<details id="distance-from-point-to-plane-7-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<details id="subsubsec-dist_bet_planes-5-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para logical" id="distance-from-point-to-plane-7-2-1">
-<div class="para">The direction vectors of the lines are <span class="process-math">\(\vec{v}_1 = \langle 1, 3, 4\rangle\)</span> and <span class="process-math">\(\vec{v}_2 = \langle 5, 6, 7\rangle\text{.}\)</span> A vector perpendicular to both lines is</div>
-<div class="displaymath process-math" id="distance-from-point-to-plane-7-2-1-3">
+<div class="para logical" id="subsubsec-dist_bet_planes-5-2-1">
+<div class="para">We are given two skew lines:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-1-1">
 \begin{equation*}
-\vec{v}_1 \times \vec{v}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 1 &amp; 3 &amp; 4 \\ 5 &amp; 6 &amp; 7 \end{vmatrix} = \langle -3, 13, -9\rangle 
+L_{1}:\quad x=1+t,\quad y=2+3t,\quad z=3+4t
 \end{equation*}
 </div>
-<div class="para">The distance between the lines is the distance from <span class="process-math">\(P_1(1, 2, 3)\)</span> to the plane through <span class="process-math">\(P_2(4, 5, 6)\)</span> with normal vector <span class="process-math">\(\vec{v}_1 \times \vec{v}_2\text{.}\)</span> Using the distance formula,</div>
-<div class="displaymath process-math" id="distance-from-point-to-plane-7-2-1-7">
-\begin{gather*}
-d = \frac{\left|\langle 3, 3, 3\rangle \cdot \langle -3, 13, -9\rangle\right|}{\sqrt{(-3)^2+13^2+(-9)^2}} \\
-= \frac{3}{\sqrt{259}} 
-\end{gather*}
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-1-2">
+\begin{equation*}
+L_{2}:\quad x=4+5s,\quad y=5+6s,\quad z=6+7s
+\end{equation*}
 </div>
-<div class="para">Therefore, the distance is <span class="process-math">\(d = \frac{3}{\sqrt{259}}\text{.}\)</span>
+<div class="para">We need to find the shortest distance between the two skew lines.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-5-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#distance-from-point-to-plane-7-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="para logical" id="subsubsec-dist_bet_planes-5-2-2">
+<div class="para">Step 1: Identify position vectors From the first line:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-2-1">
+\begin{equation*}
+\vec r_{1}=(1,2,3)+t(1,3,4)
+\end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.11.1"><a tabindex="-1" href="#distance-from-point-to-plane-7-2" title="Copy heading and permalink for Solution 1.3.11.1" aria-label="Copy heading and permalink for Solution 1.3.11.1">🔗</a></div>
+<div class="para">Therefore,  A point on <span class="process-math">\(L_{1}\text{:}\)</span> <span class="process-math">\(A=(1,2,3)\text{;}\)</span>  Direction vector: <span class="process-math">\(\vec a=(1,3,4)\)</span> From the second line:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-2-5">
+\begin{equation*}
+\vec r_{2}=(4,5,6)+s(5,6,7)
+\end{equation*}
+</div>
+<div class="para">Therefore, A point on <span class="process-math">\(L_{2}\text{:}\)</span> <span class="process-math">\(B=(4,5,6)\)</span> Direction vector: <span class="process-math">\(\vec b=(5,6,7)\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-5-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-dist_bet_planes-5-2-3">
+<div class="para">Step 2: Write the distance formula The shortest distance between two skew lines is:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-3-1">
+\begin{equation*}
+\boxed{D=\frac{|(\vec{AB})\cdot(\vec a\times\vec b)|}{|\vec a\times\vec b|}}
+\end{equation*}
+</div>
+<div class="para">where</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-3-2">
+\begin{equation*}
+\vec{AB}=\vec B-\vec A
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-5-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-dist_bet_planes-5-2-4">
+<div class="para">Step 3: Calculate <span class="process-math">\(\vec{AB}\)</span>
+</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-4-2">
+\begin{equation*}
+\vec{AB}=(4-1,5-2,6-3)
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-4-3">
+\begin{equation*}
+\boxed{\vec{AB}=(3,3,3)}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-5-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-dist_bet_planes-5-2-5">
+<div class="para">Step 4: Calculate the cross product</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-5-1">
+\begin{equation*}
+\vec a\times\vec b= \begin{vmatrix}\hat i&amp;\hat j&amp;\hat k\\ 1&amp;3&amp;4\\ 5&amp;6&amp;7\end{vmatrix}
+\end{equation*}
+</div>
+<div class="para">Expanding:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-5-2">
+\begin{equation*}
+=\hat i(21-24)-\hat j(7-20)+\hat k(6-15)
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-5-3">
+\begin{equation*}
+=-3\hat i+13\hat j-9\hat k
+\end{equation*}
+</div>
+<div class="para">Therefore,</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-5-4">
+\begin{equation*}
+\boxed{\vec a\times\vec b=(-3,13,-9)}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-5-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-dist_bet_planes-5-2-6">
+<div class="para">Step 5: Calculate the dot product</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-6-1">
+\begin{equation*}
+\vec{AB}\cdot(\vec a\times\vec b)
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-6-2">
+\begin{equation*}
+=(3,3,3)\cdot(-3,13,-9)
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-6-3">
+\begin{equation*}
+=-9+39-27
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-6-4">
+\begin{equation*}
+=3
+\end{equation*}
+</div>
+<div class="para">Thus,</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-6-5">
+\begin{equation*}
+|(\vec{AB})\cdot(\vec a\times\vec b)|=3
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-5-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-dist_bet_planes-5-2-7">
+<div class="para">Step 6: Calculate the magnitude of the cross product</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-7-1">
+\begin{equation*}
+|\vec a\times\vec b| =\sqrt{(-3)^{2}+13^{2}+(-9)^{2}}
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-7-2">
+\begin{equation*}
+=\sqrt{9+169+81}
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-7-3">
+\begin{equation*}
+=\sqrt{259}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-5-2-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="subsubsec-dist_bet_planes-5-2-8">
+<div class="para">Step 7: Calculate the shortest distance Using the formula:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-8-1">
+\begin{equation*}
+D=\frac{3}{\sqrt{259}}
+\end{equation*}
+</div>
+<div class="para">Rationalizing:</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-8-2">
+\begin{equation*}
+\boxed{D=\frac{3\sqrt{259}}{259}}
+\end{equation*}
+</div>
+<div class="para">Final Answer</div>
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-5-2-8-3">
+\begin{equation*}
+\boxed{D=\frac{3}{\sqrt{259}}\approx 0.1864\text{ units}}
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-5-2-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.11.1"><a tabindex="-1" href="#subsubsec-dist_bet_planes-5-2" title="Copy heading and permalink for Solution 1.3.11.1" aria-label="Copy heading and permalink for Solution 1.3.11.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.11"><a tabindex="-1" href="#distance-from-point-to-plane-7" title="Copy heading and permalink for Example 1.3.11" aria-label="Copy heading and permalink for Example 1.3.11">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.11"><a tabindex="-1" href="#subsubsec-dist_bet_planes-5" title="Copy heading and permalink for Example 1.3.11" aria-label="Copy heading and permalink for Example 1.3.11">🔗</a></div>
 </article></details>
-<details id="distance-from-point-to-plane-8" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
+<details id="subsubsec-dist_bet_planes-6" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h4 class="heading">
 <span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">1.3.12</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
 </h4></summary>
 <article class="example example-like knowl__content">
-<div class="para logical" id="distance-from-point-to-plane-8-1-1">
+<div class="para logical" id="subsubsec-dist_bet_planes-6-1-1">
 <div class="para">Find the distance between the skew lines</div>
-<div class="displaymath process-math" id="distance-from-point-to-plane-8-1-1-1">
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-6-1-1-1">
 \begin{equation*}
 L_1: \frac{x-1}{2} = \frac{y-2}{3} = \frac{z-3}{4}
 \end{equation*}
 </div>
 <div class="para">and</div>
-<div class="displaymath process-math" id="distance-from-point-to-plane-8-1-1-2">
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-6-1-1-2">
 \begin{equation*}
 L_2: \frac{x-4}{5} = \frac{y-5}{6} = \frac{z-6}{7}\text{.}
 \end{equation*}
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#distance-from-point-to-plane-8-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
 <div class="solutions">
-<details id="distance-from-point-to-plane-8-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
+<details id="subsubsec-dist_bet_planes-6-2" class="solution solution-like born-hidden-knowl"><summary class="knowl__link"><span class="type">Solution</span><span class="period heading-divison-mark heading-divison-mark__period">.</span></summary>
 <div class="solution solution-like knowl__content">
-<div class="para logical" id="distance-from-point-to-plane-8-2-1">
+<div class="para logical" id="subsubsec-dist_bet_planes-6-2-1">
 <div class="para">The direction vectors of the lines are <span class="process-math">\(\vec{v}_1 = \langle 2, 3, 4\rangle\)</span> and <span class="process-math">\(\vec{v}_2 = \langle 5, 6, 7\rangle\text{.}\)</span> A vector perpendicular to both lines is</div>
-<div class="displaymath process-math" id="distance-from-point-to-plane-8-2-1-3">
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-6-2-1-3">
 \begin{equation*}
 \vec{v}_1 \times \vec{v}_2 = \begin{vmatrix} \hat{i} &amp; \hat{j} &amp; \hat{k} \\ 2 &amp; 3 &amp; 4 \\ 5 &amp; 6 &amp; 7 \end{vmatrix} = \langle -3, 6, -3\rangle 
 \end{equation*}
 </div>
 <div class="para">The distance between the lines is the distance from <span class="process-math">\(P_1(1, 2, 3)\)</span> to the plane through <span class="process-math">\(P_2(4, 5, 6)\)</span> with normal vector <span class="process-math">\(\vec{v}_1 \times \vec{v}_2\text{.}\)</span> Using the distance formula,</div>
-<div class="displaymath process-math" id="distance-from-point-to-plane-8-2-1-7">
+<div class="displaymath process-math" id="subsubsec-dist_bet_planes-6-2-1-7">
 \begin{equation*}
 d = \frac{\left|\langle 3, 3, 3\rangle \cdot \langle -3, 6, -3\rangle\right|}{\sqrt{(-3)^2+6^2+(-3)^2}} 
 = \frac{9}{\sqrt{54}} = \frac{\sqrt{6}}{2} 
@@ -745,13 +1106,13 @@ d = \frac{\left|\langle 3, 3, 3\rangle \cdot \langle -3, 6, -3\rangle\right|}{\s
 </div>
 <div class="para">Therefore, the distance is <span class="process-math">\(d = \frac{\sqrt{6}}{2}\text{.}\)</span>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#distance-from-point-to-plane-8-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#subsubsec-dist_bet_planes-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.12.1"><a tabindex="-1" href="#distance-from-point-to-plane-8-2" title="Copy heading and permalink for Solution 1.3.12.1" aria-label="Copy heading and permalink for Solution 1.3.12.1">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Solution 1.3.12.1"><a tabindex="-1" href="#subsubsec-dist_bet_planes-6-2" title="Copy heading and permalink for Solution 1.3.12.1" aria-label="Copy heading and permalink for Solution 1.3.12.1">🔗</a></div>
 </div></details>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.12"><a tabindex="-1" href="#distance-from-point-to-plane-8" title="Copy heading and permalink for Example 1.3.12" aria-label="Copy heading and permalink for Example 1.3.12">🔗</a></div>
-</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsubsection 1.3.2.1: Distance from a Point to a Plane"><a tabindex="-1" href="#distance-from-point-to-plane" title="Copy heading and permalink for Subsubsection 1.3.2.1: Distance from a Point to a Plane" aria-label="Copy heading and permalink for Subsubsection 1.3.2.1: Distance from a Point to a Plane">🔗</a></div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 1.3.12"><a tabindex="-1" href="#subsubsec-dist_bet_planes-6" title="Copy heading and permalink for Example 1.3.12" aria-label="Copy heading and permalink for Example 1.3.12">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsubsection 1.3.2.2: Distance Between Parallel Planes"><a tabindex="-1" href="#subsubsec-dist_bet_planes" title="Copy heading and permalink for Subsubsection 1.3.2.2: Distance Between Parallel Planes" aria-label="Copy heading and permalink for Subsubsection 1.3.2.2: Distance Between Parallel Planes">🔗</a></div>
 </section><div class="autopermalink" aria-hidden="true" data-description="Subsection 1.3.2: Planes"><a tabindex="-1" href="#sec-planes" title="Copy heading and permalink for Subsection 1.3.2: Planes" aria-label="Copy heading and permalink for Subsection 1.3.2: Planes">🔗</a></div>
 </section><div class="autopermalink" aria-hidden="true" data-description="Section 1.3: Equations of Lines and Planes"><a tabindex="-1" href="#sec-I-eq_lines-planes" title="Copy heading and permalink for Section 1.3: Equations of Lines and Planes" aria-label="Copy heading and permalink for Section 1.3: Equations of Lines and Planes">🔗</a></div>
 </section>

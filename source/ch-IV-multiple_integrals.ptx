@@ -57,7 +57,7 @@
             <m>dA</m> = small area element.
             <m>x,y</m> = independent variables.
         </p>
-        <image source="di_1.png" width="40%"/>
+        <image source="di_1.png" width="50%"/>
           
           <p>
             For rectangular coordinates:
@@ -105,7 +105,7 @@
                                                 \boxed{V=\iiint_V 1\,dV}
                                             </md>
                     </p>
-                            <image source="ti_1.png" width="40%"/>
+                            <image source="ti_1.png" width="50%"/>
                     <p>
                       A triple integral divides a three-dimensional object into many small volume elements and adds their contributions.
                     </p>

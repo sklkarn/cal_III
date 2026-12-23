@@ -60,15 +60,15 @@
     <statement>
              <p>
                     If
-                    <md>
+                    <m>
                         \vec A(t)=t\hat i+t^{2}\hat j
-                    </md>
+                    </m>
                     and
-                    <md>
+                    <m>
                         \vec B(t)=\sin t\hat i+\cos t\hat j,
-                    </md>
+                    </m>
                     find:
-                    <ol>
+                    <ol marker="a.">
                       <li>
                         <p>
                           <m>\frac{d}{dt}(\vec A\cdot\vec B)</m>
@@ -93,13 +93,13 @@
      
            <p>
                Given
-               <md>
+               <m>
                    \vec A(t)=t^{2}\hat i+3t\hat j+\hat k
-               </md>
+               </m>
                and
-               <md>
+               <m>
                    \vec B(t)=\hat i+t\hat j+t^{2}\hat k,
-               </md>
+               </m>
                calculate:
                <md>
                    \frac{d}{dt}(\vec A\cdot\vec B)
@@ -117,13 +117,13 @@
      
            <p>
                If
-               <md>
+               <m>
                    \vec A(t)=t\hat i+t^{2}\hat j
-               </md>
+               </m>
                and
-               <md>
+               <m>
                    \vec B(t)=t^{2}\hat i+t\hat k,
-               </md>
+               </m>
                find:
                <md>
                    \frac{d}{dt}(\vec A\times\vec B)
@@ -153,7 +153,7 @@
   <statement>
    <p>
            Evaluate the following integrals:
-           <ol>
+           <ol marker="a.">
             <li>
               <p>
                  <md>
@@ -196,12 +196,12 @@
    <p>
            A particle has velocity:
            <md>
-               \vec v(t)=6t\hat i+4t^{2}\hat j+3\hat k
+               \vec v(t)=6t\hat i+4t^{2}\hat j+3\hat k.
            </md>
            If its initial position is:
-           <md>
+           <m>
                \vec r(0)=2\hat i+\hat j+3\hat k,
-           </md>
+           </m>
            find its position vector at any time <m>t</m>.
        </p>
   </statement>
@@ -212,26 +212,31 @@
   <p>
           The acceleration of a particle is given by:
           <md>
-              \vec a(t)=2\hat i+6t\hat j+12t^{2}\hat k
+              \vec a(t)=2\hat i+6t\hat j+12t^{2}\hat k.
           </md>
           If its initial velocity is:
-          <md>
+          <m>
               \vec v(0)=\hat i+2\hat j+3\hat k,
-          </md>
+          </m>
           and initial position is:
-          <md>
+          <m>
               \vec r(0)=\hat i+\hat j+\hat k,
-          </md>
+          </m>
           find:
+          <ol marker="a.">
+            <li>
+                <p>
+                    Velocity vector.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Position vector.
+                </p>
+            </li>
+          </ol>
       </p>
-  
-      <p>
-          (a) Velocity vector.
-      </p>
-  
-      <p>
-          (b) Position vector.
-      </p>
+
   </statement>
 </exercise>
 
@@ -243,24 +248,30 @@
             \vec r(t)=t^{2}\hat i+t^{3}\hat j
         </md>
         Find:
+          <ol marker="a.">
+            <li>
+                <p>
+                    Velocity vector.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Acceleration vector.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Speed at <m>t=2</m>.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Magnitude of acceleration at <m>t=2</m>.
+                </p>
+            </li>
+          </ol>
     </p>
-  
-    <p>
-        (a) Velocity vector.
-    </p>
-  
-    <p>
-        (b) Acceleration vector.
-    </p>
-  
-    <p>
-        (c) Speed at <m>t=2</m>.
-    </p>
-  
-    <p>
-        (d) Magnitude of acceleration at <m>t=2</m>.
-    </p>
-</exercise>
+ </exercise>
 
 
 <exercise>
@@ -292,24 +303,30 @@
             \vec r(t)=a\cos(\omega t)\hat i+ a\sin(\omega t)\hat j
         </md>
         Find:
+        <ol marker="a.">
+            <li>
+                <p>
+                    Velocity vector.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Acceleration vector.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Show that acceleration is proportional to the position vector.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Show that the speed is constant.
+                </p>
+            </li>
+        </ol>
     </p>
-  
-    <p>
-        (a) Velocity vector.
-    </p>
-  
-    <p>
-        (b) Acceleration vector.
-    </p>
-  
-    <p>
-        (c) Show that acceleration is proportional to the position vector.
-    </p>
-  
-    <p>
-        (d) Show that the speed is constant.
-    </p>
-</exercise>
+    </exercise>
 
 </exercisegroup>
 
@@ -336,9 +353,9 @@
       <exercise>
         <p>
           Find the tangent vector to the curve:
-                    <md>
+                    <m>
                         \vec r(t)=t^{2}\hat i+3t\hat j+2t^{3}\hat k
-                    </md>
+                    </m>
                     at <m>t=1</m>.
                     </p> 
       </exercise>
@@ -346,7 +363,7 @@
 
       <exercise>
         <p>
-          ind the unit tangent vector to the curve:
+          Find the unit tangent vector to the curve:
                     <md>
                         \vec r(t)=3t\hat i+4t\hat j+12t\hat k
                     </md>
@@ -357,9 +374,9 @@
       <exercise>
         <p>
           Find the equation of the tangent line to the curve:
-                    <md>
+                    <m>
                         \vec r(t)=t\hat i+t^{2}\hat j+t^{3}\hat k
-                    </md>
+                    </m>
                     at <m>t=1</m>.
         </p>
       </exercise>
@@ -368,9 +385,9 @@
       <exercise>
         <p>
           Find the acceleration vector and the principal normal direction for:
-                    <md>
+                    <m>
                         \vec r(t)=t^{2}\hat i+t^{3}\hat j
-                    </md>
+                    </m>
                     at <m>t=1</m>.
         </p>
       </exercise>
@@ -378,9 +395,9 @@
       <exercise>
        <p>
                    Find the unit normal vector for:
-                   <md>
+                   <m>
                        \vec r(t)=2\cos t\hat i+2\sin t\hat j+3t\hat k
-                   </md>
+                   </m>
                    at <m>t=0</m>.
                </p>
       </exercise>
@@ -388,24 +405,28 @@
       <exercise>
         <p>
                     Given:
-                    <md>
+                    <m>
                         \vec r(t)=t\hat i+t^{2}\hat j+2t^{3}\hat k,
-                    </md>
+                    </m>
                     find:
-                </p>
-        
-                <p>
-                    (a) Velocity vector.
-                </p>
-        
-                <p>
-                    (b) Unit tangent vector.
-                </p>
-        
-                <p>
-                    (c) Principal unit normal vector.
-                </p>
-        
+                    <ol marker="a.">
+                        <li>
+                            <p>
+                                Velocity vector.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                Unit tangent vector.
+                            </p>
+                        </li>
+                        <li>
+                            <p>
+                                Principal unit normal vector.
+                            </p>
+                        </li>
+                    </ol>
+                </p>       
                 <p>
                     at <m>t=1</m>.
                 </p>
@@ -413,7 +434,7 @@
 
       <exercise>
         <p>
-         Find parametric equations for the line of intersection of the planes <m>x + 2y + 3z = 1</m> and <m>x - y + z = 1</m>.
+         Find parametric equations for the line of intersection of the planes <md>x + 2y + 3z = 1</md> and <md>x - y + z = 1</md>.
         </p>
       </exercise>
 
@@ -430,9 +451,9 @@
   <exercise>
    <p>
            Find the arc length of:
-           <md>
+           <m>
                \vec r(t)=3t\hat i+4t\hat j
-           </md>
+           </m>
            from <m>t=0</m> to <m>t=2</m>.
        </p>
   </exercise>
@@ -440,9 +461,9 @@
   <exercise>
    <p>
            Calculate the arc length of:
-           <md>
+           <m>
                \vec r(t)=t\hat i+t^{2}\hat j
-           </md>
+           </m>
            from <m>t=0</m> to <m>t=1</m>.
        </p>
   </exercise>
@@ -450,9 +471,9 @@
   <exercise>
    <p>
            Find the arc length of:
-           <md>
+           <m>
                \vec r(t)=2\cos t\hat i+2\sin t\hat j+3t\hat k
-           </md>
+           </m>
            from <m>t=0</m> to <m>t=2\pi</m>.
        </p>
   </exercise>
@@ -460,9 +481,9 @@
   <exercise>
    <p>
            Calculate the arc length of:
-           <md>
+           <m>
                \vec r(t)=t\hat i+\frac{2}{3}t^{3/2}\hat j + \frac{1}{2}t^{2}\hat k
-           </md>
+           </m>
            from <m>t=0</m> to <m>t=2</m>.
        </p>
   </exercise>
@@ -470,55 +491,74 @@
   <exercise>
   <p>
           For the curve:
-          <md>
+          <m>
               \vec r(t)=t^{2}\hat i+2t\hat j+t^{3}\hat k,
-          </md>
+          </m>
            find:
-           </p>
-           <p>
-             1.   Velocity vector.
-                </p>
+           <ol marker="a.">
+            <li>
                 <p>
-                    2.    Unit tangent vector.
-                    </p>
-                    <p>
-                       3.   Acceleration vector.
-                             </p>
-                             <p>
-                               4.    Unit principal normal vector.
-                                     </p>
-                                     <p>
-                                       5. Tangent and principal normal lines at <m>t=1</m>.
-                                     </p>
+                    Velocity vector.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Unit tangent vector.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Acceleration vector.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Unit principal normal vector.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Tangent and principal normal lines at <m>t=1</m>.
+                </p>
+            </li>
+           </ol>
+           </p>
   </exercise>
 
   <exercise>
    <p>
            A particle moves along the curve:
-           <md>
+           <m>
                \vec r(t)=a\cos t\hat i+a\sin t\hat j+ct\hat k.
-           </md>
+           </m>
            Determine:
-       </p>
-   
-       <p>
-           (a) The speed.
-       </p>
-   
-       <p>
-           (b) The unit tangent vector.
-       </p>
-   
-       <p>
-           (c) The unit principal normal vector.
-       </p>
-   
-       <p>
-           (d) The curvature of the curve.
-       </p>
-   
-       <p>
-           (e) The arc length for one complete revolution.
+           <ol marker="a.">
+            <li>
+                <p>
+                    The speed.
+                </p>
+            </li>
+            <li>
+                <p>
+                    The unit tangent vector.
+                </p>
+            </li>
+            <li>
+                <p>
+                    The unit principal normal vector.
+                </p>
+            </li>
+            <li>
+                <p>
+                    The curvature of the curve.
+                </p>
+            </li>
+            <li>
+                <p>
+                    The arc length for one complete revolution.
+                </p>
+            </li>
+           </ol>
        </p>
   </exercise>
 

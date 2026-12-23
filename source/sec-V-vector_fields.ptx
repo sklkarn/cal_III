@@ -7,7 +7,7 @@
         A field describes a physical quantity or mathematical function that exists throughout space. 
         Depending on what is assigned to each point, fields fall into two main categories: 
           </p>
-           <image source = "field.jpeg" width="30%"/>
+           <image source = "field.jpeg" width="50%"/>
           <p>
             Scalar field: 
         Assigns a single number (a scalar) to each point in space. Examples include temperature <m>T(x, y, z)</m> 
@@ -20,7 +20,7 @@
                  </p>
                 
                  
-                   <image source = "field_2.jpeg" width="30%"/>
+                   <image source = "field_2.jpeg" width="50%"/>
                  <p>
                   The color and contour map above illustrates a 2D scalar field: each grid point has a single numerical value 
                   (elevation) shown by color and contour spacing, with tighter contours indicating steeper slopes.

@@ -211,7 +211,7 @@
         In <m>\mathbb{R}^{3}</m>, the equation <m>y =x</m> represents a plane 
         containing the <m>z</m>-axis and the line <m>y =x</m> in the <m>xy</m>-plane.
          </p>
-          <image source="y_x-plane.png" width="30%"/>
+          <image source="y_x-plane.png" width="50%"/>
           </solution>
   </example>
 
@@ -226,7 +226,7 @@
         d(P_1, P_2) = \vert P_1P_2\vert = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}.
       </md>
     </p>
-     <image source="cube_1.png" width="30%"/>
+     <image source="cube_1.png" width="50%"/>
   </subsection>
 
 
@@ -239,7 +239,7 @@
         (x - h)^2 + (y - k)^2 + (z - l)^2 = r^2.
       </md>
     </p>
-     <image source="sphere_1.png" width="30%"/>
+     <image source="sphere_1.png" width="50%"/>
 
      <example>
        <statement>

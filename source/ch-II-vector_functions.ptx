@@ -19,7 +19,7 @@
                         the component functions of <m>\mathbf{r}</m>.
        </p>
 
-          <image source="vvf.jpeg" width="30%"/>
+          <image source="vvf.jpeg" width="50%"/>
 
           <p>
             The limit of a vector function <m>r</m> is defined by taking the limits of its component functions as follows.
@@ -47,47 +47,119 @@
       <statement>
         <p>
           Describe the curve defined by the vector function 
-          <md>\mathbf{r}(t) = \sin(t)\mathbf{i}+\cos(t)\mathbf{j}+t\mathbf{k}</md>.
+          <m>\mathbf{r}(t) = \sin(t)\mathbf{i}+\cos(t)\mathbf{j}+t\mathbf{k}</m>.
         </p>
       </statement>
       <solution>
+         <image source="helix_1.png" width="50%"/>
         <p>
-          The parametric equations are <m>x = \sin(t)</m>, <m>y = \cos(t)</m>, and <m>z = t</m>.
-          Since <m>x^2+y^2=\sin^2(t)+\cos^2(t)=1</m>, the curve lies on the cylinder <m>x^2+y^2=1</m>. 
-          This means every point on the curve lies directly on the surface of a right circular cylinder of radius <m>1</m> centered along the <m>z</m>-axis. 
-          Because <m>z(t) = t</m>, the height increases linearly and steadily as <m>t</m> increases.
-          The curve is a helix that winds around the <m>z</m>-axis while rising at a constant rate.
-        </p>
-        <p>
-          <ul>
-            <li>
-              <p>
-                  At <m>t=0</m>, the point is <m>(0,1,0)</m>. As <m>t</m> increases, the curve spirals upward around the cylinder.
-              </p>
-            </li>
-            <li>
-              <p>
-                  At <m>t=\pi/2</m>, the point is <m>(1,0,\pi/2)</m>. The curve has completed a quarter turn around the cylinder.
-              </p>
-            </li>
-            <li>
-              <p>
-                  At <m>t=\pi</m>, the point is <m>(0,-1,\pi)</m>. The curve has completed a half turn around the cylinder.
-              </p>
-            </li>
-            <li>
-              <p>
-                  At <m>t=3\pi/2</m>, the point is <m>(-1,0,3\pi/2)</m>. The curve has completed three-quarters of a turn around the cylinder.
-              </p>
-            </li>
-            <li>
-              <p>
-                  At <m>t=2\pi</m>, the point is <m>(0,1,2\pi)</m>. The curve has completed a full turn around the cylinder and is now directly above the starting point.
-              </p>
-            </li>
-          </ul>
-        Hence, the curve is a helix that spirals upward around the <m>z</m>-axis clockwise, maintaining a constant distance from it, and rising at a constant rate as <m>t</m> increases.
-        </p>
+                    We are given the vector function:
+                    <md>
+                        \mathbf{r}(t)=\sin t\,\mathbf{i}+\cos t\,\mathbf{j}+t\,\mathbf{k}
+                    </md>
+                    We need to describe the curve represented by this vector function.
+                </p>
+               <p>
+                                   Step 1: Write the parametric equations: 
+                                   Comparing the vector function with
+                                   <md>
+                                       \mathbf{r}(t)=x(t)\mathbf{i}+y(t)\mathbf{j}+z(t)\mathbf{k}
+                                   </md>
+                                   we obtain:
+                                   <md>
+                                       \boxed{ \begin{aligned}x&amp;=\sin t\\ y&amp;=\cos t\\ z&amp;=t\end{aligned} }
+                                   </md>
+                               </p>
+           <p>
+                                              Step 2: Eliminate the parameter: Squaring the first two equations and adding:
+                                              <md>
+                                                  x^{2}+y^{2}=\sin^{2}t+\cos^{2}t
+                                              </md>
+                                              Using the trigonometric identity:
+                                              <md>
+                                                  \sin^{2}t+\cos^{2}t=1
+                                              </md>
+                                              Therefore,
+                                              <md>
+                                                  \boxed{x^2+y^2=1}
+                                              </md>
+                                              This represents a circular cylinder of radius 1 along the <m>z</m>-axis.
+                                          </p>                    
+                         <p>
+                                                            Step 3: Understand the motion: Since
+                                                            <md>
+                                                                z=t
+                                                            </md>
+                                                            the <m>z</m>-coordinate increases uniformly as <m>t</m> increases.
+                                                        </p>
+                         
+                                                        <p>
+                                                            Meanwhile,
+                                                            <md>
+                                                                x=\sin t,\qquad y=\cos t
+                                                            </md>
+                                                            represent circular motion in the <m>xy</m>-plane.
+                                                        </p>
+                         
+                                                        <p>
+                                                            Thus, the point moves around the <m>z</m>-axis while simultaneously moving
+                                                            upward.
+                                                        </p>
+                                                        
+                   <p>
+                                                                               Step 4: Describe the curve: The curve is a circular helix (or spiral).
+                                                                           </p>
+                   
+                                                                           <p>
+                                                                               Its properties are: 
+                                                                               <ol>
+                                                                                <li>
+                                                                                  <p>
+                                                                                    Shape: Circular helix.
+                                                                                  </p>
+                                                                                </li>
+                                                                                <li>
+                                                                                  <p>
+                                                                                    Axis: <m>z</m>-axis.
+                                                                                  </p>
+                                                                                </li>
+                                                                                <li>
+                                                                                  <p>
+                                                                                    Radius: <m>1</m> unit.
+                                                                                  </p>
+                                                                                </li>
+                                                                                <li>
+                                                                                  <p>
+                                                                                     Direction: clockwise when viewed from above (looking down the
+                                                                               positive <m>z</m>-axis).
+                                                                                  </p>
+                                                                                </li>
+                                                                                <li>
+                                                                                  <p>
+                                                                                    Pitch: <m>2\pi</m> units (vertical distance covered in one complete
+                                                                               revolution).
+                                                                                  </p>
+                                                                                </li>
+                                                                               </ol>
+                                                                               Final Answer
+                                                                               <md>
+                                                                                   \boxed{\text{The curve is a circular helix of radius 1 around the }z\text{-axis.}}
+                                                                               </md>
+                                                                               It lies on the circular cylinder:
+                                                                               <md>
+                                                                                   \boxed{x^2+y^2=1}
+                                                                               </md>
+                                                                               and rises upward as <m>t</m> increases.
+                                                                           </p>
+   <p>
+    Check the first two positions, at <m>t=0</m> and <m>t=\pi/2</m>.
+        This is often enough to determine the direction of rotation. 
+        The point moves through the following positions:
+                <md>
+                    (0,1)\rightarrow(1,0)\rightarrow(0,-1)
+                </md>
+   </p>                                                                                                
+       
       </solution>
     </example>
 
@@ -99,13 +171,22 @@
         </p>
       </statement>
       <solution>
+        <image source="helix_2.jpeg" width="50%"/>
+         
         <p>
           The parametric equations are <m>x = \cos(t)</m>, <m>y = \sin(t)</m>, and <m>z = t</m>.
           Since <m>x^2+y^2=\cos^2(t)+\sin^2(t)=1</m>, the curve lies on the cylinder <m>x^2+y^2=1</m>.
-          The curve is a helix that winds around the <m>z</m>-axis while rising at a constant rate.
+          The curve is a helix that winds around the <m>z</m>-axis while rising at a constant rate. 
+          The point moves:
+                    <md>
+                        (1,0)\rightarrow(0,1)\rightarrow(-1,0)
+                    </md>
+                    Therefore, it rotates counterclockwise when viewed from the positive
+                    <m>z</m>-axis.
         </p>
         <p>
-          The corkscrew shape of the helix in three-dimensional space is DNA-like.
+          It moves upward as <m>t</m> increases and rotates counterclockwise when viewed
+                    from the positive <m>z</m>-axis.
         </p>
       </solution>
     </example>
@@ -223,8 +304,8 @@
 <example>
   <statement>
     <p>
-      Find the limit of the vector function as <m>t \to 1^+</m>.
-      <md>\mathbf{r}(t) = \langle \sqrt{t}, \ln(t), \frac{1}{t-1} \rangle</md>.
+      Find the limit of the vector function as <m>t \to 1^+</m> for 
+      <m>\mathbf{r}(t) = \langle \sqrt{t}, \ln(t), \frac{1}{t-1} \rangle</m>.
     </p>
   </statement>
   <solution>
@@ -238,7 +319,7 @@
   <statement>
     <p>
       Find the limit of the vector function 
-      <md>\lim_{t \to 0} \left(e^{-3t} \mathbf{i}+ \frac{\sin(t)}{t} \mathbf{j}+ \frac{\tan(t)}{t} \mathbf{k}\right)</md>.
+      <m>\lim_{t \to 0} \left(e^{-3t} \mathbf{i}+ \frac{\sin(t)}{t} \mathbf{j}+ \frac{\tan(t)}{t} \mathbf{k}\right)</m>.
     </p>
   </statement>
   <solution>

@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<section xml:id="sec-III-tngnt_level" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Tangent Planes to Level Surfaces</title>
+<introduction>
+ 
+   <image source="tangent_level.png" width="50%"/> 
+
+    <p>
+            A level surface is a surface defined by an equation of the form
+            <md>
+                F(x,y,z)=c
+            </md>
+            where <m>c</m> is a constant.
+        </p>
+    
+        <p>
+            A tangent plane is a plane that touches the surface at a particular point
+            and has the same orientation as the surface locally at that point.
+        </p>
+    
+        <p>
+            The gradient vector plays an important role in finding tangent planes
+            because it is perpendicular (normal) to the level surface.
+        </p>
+ 
+</introduction>
+
+        <subsection xml:id="subsec-grad_normal">
+          <title> Gradient Vector and Normal Vector</title>
+          
+       
+<p>
+    Suppose a level surface is defined by
+    <md>
+        F(x,y,z)=c
+    </md>
+    The gradient vector is
+    <md>
+        \boxed{ \nabla F= \left\langle F_x,F_y,F_z \right\rangle }
+    </md>
+    The gradient vector is perpendicular to the level surface at a point where
+    <m>\nabla F\neq \mathbf{0}</m>.
+</p>
+
+<p>
+    Therefore, the gradient vector acts as a normal vector to the tangent plane.
+</p>
+
+<p>
+    If the point is
+    <md>
+        P(x_{0},y_{0},z_{0})
+    </md>
+    then the normal vector is
+    <md>
+        \boxed{ \mathbf{n}=\nabla F(x_0,y_0,z_0) }
+    </md>
+    This is the key idea behind finding tangent planes to level surfaces.
+</p>
+
+<p>
+    <term>Equation of the Tangent Plane: </term> The general equation of a plane passing
+    through
+    <md>
+        P(x_{0},y_{0},z_{0})
+    </md>
+    with normal vector
+    <md>
+        \mathbf{n}=\langle a,b,c\rangle
+    </md>
+    is
+    <md>
+        a(x-x_{0})+b(y-y_{0})+c(z-z_{0})=0
+    </md>
+    Since the gradient vector is the normal vector, we obtain:
+    <md>
+        \boxed{ F_x(x_0,y_0,z_0)(x-x_0) + F_y(x_0,y_0,z_0)(y-y_0) + F_z(x_0,y_0,z_0)(z-z_0)=0 }
+    </md>
+    This is the equation of the tangent plane to a level surface.
+</p>
+
+<example>
+  <statement>
+    <p>
+            Find the equation of the tangent plane to the sphere
+            <md>
+                x^{2}+y^{2}+z^{2}=25
+            </md>
+            at the point <m>P(3,4,0)</m>.
+        </p>
+  </statement>
+  <solution>
+   <p>
+           Step 1: Define the function.
+           <md>
+               F(x,y,z)=x^{2}+y^{2}+z^{2}
+           </md>
+           Step 2: Calculate the gradient vector.
+           <md>
+               \nabla F= \left\langle 2x,2y,2z \right\rangle
+           </md>
+           Step 3: Evaluate the gradient at <m>P(3,4,0)</m>.
+           <md>
+               \nabla F(3,4,0) = \langle6,8,0\rangle
+           </md>
+           Thus, the normal vector is
+           <md>
+               \mathbf{n}=\langle6,8,0\rangle
+           </md>
+           Step 4: Apply the tangent plane formula.
+           <md>
+               6(x-3)+8(y-4)+0(z-0)=0
+           </md>
+           Expanding:
+           <md>
+               6x-18+8y-32=0
+           </md>
+           Therefore,
+           <md>
+               6x+8y-50=0
+           </md>
+           Dividing by 2:
+           <md>
+               \boxed{3x+4y=25}
+           </md>
+           This is the required tangent plane.
+       </p>
+  </solution>
+</example>
+
+  <example>
+    <statement>
+    <p>
+              Find the equation of the tangent plane to the surface
+              <md>
+                  z=x^{2}+y^{2}
+              </md>
+              at the point <m>P(1,2,5)</m>.
+          </p>
+    </statement>
+    <solution>
+     <p>
+               Step 1: Express the equation in implicit form.
+               <md>
+                   F(x,y,z)=x^{2}+y^{2}-z=0
+               </md>
+               Step 2: Calculate the gradient.
+               <md>
+                   \nabla F= \left\langle 2x,2y,-1 \right\rangle
+               </md>
+               Step 3: Evaluate at <m>P(1,2,5)</m>.
+               <md>
+                   \nabla F(1,2,5)=\langle2,4,-1\rangle
+               </md>
+               Step 4: Apply the tangent plane formula.
+               <md>
+                   2(x-1)+4(y-2)-(z-5)=0
+               </md>
+               Expanding:
+               <md>
+                   2x-2+4y-8-z+5=0
+               </md>
+               Therefore,
+               <md>
+                   \boxed{2x+4y-z=5}
+               </md>
+           </p>
+    </solution>
+  </example>
+
+
+  <example>
+    <statement>
+     <p>
+               Find the tangent plane to the surface
+               <md>
+                   x^{2}y+yz+z^{2}=12
+               </md>
+               at the point <m>P(1,2,2)</m>.
+           </p>
+    </statement>
+    <solution>
+      <p>
+                Step 1: Define the function.
+                <md>
+                    F(x,y,z)=x^{2}y+yz+z^{2}
+                </md>
+                Step 2: Find the partial derivatives.
+                <md>
+                    F_{x}=2xy
+                </md>
+                <md>
+                    F_{y}=x^{2}+z
+                </md>
+                <md>
+                    F_{z}=y+2z
+                </md>
+                Step 3: Evaluate at <m>P(1,2,2)</m>.
+                <md>
+                    F_{x}(1,2,2)=4
+                </md>
+                <md>
+                    F_{y}(1,2,2)=3
+                </md>
+                <md>
+                    F_{z}(1,2,2)=6
+                </md>
+                Therefore,
+                <md>
+                    \nabla F(1,2,2)=\langle4,3,6\rangle
+                </md>
+                Step 4: Apply the tangent plane formula.
+                <md>
+                    4(x-1)+3(y-2)+6(z-2)=0
+                </md>
+                Expanding:
+                <md>
+                    4x-4+3y-6+6z-12=0
+                </md>
+                Hence,
+                <md>
+                    \boxed{4x+3y+6z=22}
+                </md>
+            </p>
+    </solution>
+  </example>
+
+
+
+
+  <example>
+    <statement>
+      <p>
+        Find the equation of the tangent plane and symmetric equations of the normal
+                line to the ellipsoid <m>x^{2} + 2y^{2} + 3z^{2} = 21</m> at the point
+                <m>(1, 2, -2)</m>.
+      </p>
+    </statement>
+    <solution>
+      <p>
+        <ul>
+          <li>
+            <p>
+               Identify <m>F(x, y, z)</m> and verify the point:
+                <md>
+                    F(x, y, z) = x^{2} + 2y^{2} + 3z^{2}
+                </md>
+                At <m>(1, 2, -2)</m>: <m>1^{2} + 2(2)^{2} + 3(-2)^{2} = 1 + 8 + 12 = 21</m>.
+            </p>
+          </li>
+          <li>
+            <p>
+              Compute <m>\nabla F(1, 2, -2)</m>:
+                            <md>
+                                F_{x} = 2x \implies F_{x}(1, 2, -2) = 2
+                            </md>
+                            <md>
+                                F_{y} = 4y \implies F_{y}(1, 2, -2) = 8
+                            </md>
+                            <md>
+                                F_{z} = 6z \implies F_{z}(1, 2, -2) = -12
+                            </md>
+                            <md>
+                                \nabla F(1, 2, -2) = \langle 2, 8, -12 \rangle
+                            </md>
+            </p>
+          </li>
+          <li>
+            <p>
+              Write the tangent plane:
+                            <md>
+                                2(x - 1) + 8(y - 2) - 12(z + 2) = 0
+                            </md>
+                            Dividing through by <m>2</m> gives:
+                            <md>
+                                (x - 1) + 4(y - 2) - 6(z + 2) = 0 \implies x + 4y - 6z = 21
+                            </md>
+            </p>
+          </li>
+          <li>
+            <p>
+              Write the normal line:
+                            <md>
+                                \frac{x - 1}{2}= \frac{y - 2}{8}= \frac{z + 2}{-12}
+                            </md>
+            </p>
+          </li>
+        </ul>
+         </p>
+    </solution>
+  </example>
+
+
+ </subsection>
+
+ <subsection xml:id="subsec-explict_surf">
+  <title>Tangent Plane to an Explicit Surface</title>
+  <p>
+        Sometimes the surface is given in the form
+        <md>
+            z=f(x,y)
+        </md>
+        In this case, the tangent plane at <m>P(x_{0},y_{0},z_{0})</m> is
+        <md>
+            \boxed{ z-z_0= f_x(x_0,y_0)(x-x_0) + f_y(x_0,y_0)(y-y_0) }
+        </md>
+    </p>
+
+    <example>
+      <statement>
+        <p>
+                    Find the tangent plane to
+                    <md>
+                        z=x^{2}+3y^{2}
+                    </md>
+                    at <m>P(1,1,4)</m>.
+                </p>
+      </statement>
+      <solution>
+       <p>
+                   First, calculate the partial derivatives:
+                   <md>
+                       f_{x}=2x
+                   </md>
+                   <md>
+                       f_{y}=6y
+                   </md>
+                   At <m>(1,1)</m>:
+                   <md>
+                       f_{x}(1,1)=2
+                   </md>
+                   <md>
+                       f_{y}(1,1)=6
+                   </md>
+                   Using the tangent plane formula:
+                   <md>
+                       z-4=2(x-1)+6(y-1)
+                   </md>
+                   Expanding:
+                   <md>
+                       z-4=2x-2+6y-6
+                   </md>
+                   Therefore,
+                   <md>
+                       \boxed{z=2x+6y-4}
+                   </md>
+               </p>
+      </solution>
+    </example>
+ </subsection>
+
+</section>

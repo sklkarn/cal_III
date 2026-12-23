@@ -9,7 +9,7 @@
     in the domain of <m>f</m> such that <md>f(x, y) = k</md> for some constant <m>k</m>. 
     Level curves are useful for visualizing the behavior of a function in two dimensions.
   </p>
-      <image source="level_curve.png" width="30%"/>
+      <image source="level_curve.png" width="50%"/>
 
 <example>
   <statement>
@@ -62,7 +62,7 @@
     </p>
   </statement>
   <solution>
-     <image source="level_curve_2.png" width="30%"/>
+     <image source="level_curve_2.png" width="50%"/>
     <p>
       For a given constant <m>k</m>, the level curve is defined by:
       <md>

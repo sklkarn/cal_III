@@ -6,9 +6,10 @@
 <introduction>
 
       <p>
-        A partial differential equation (PDE) is an equation involving an unknown multivariable function and 
-        its partial derivatives with respect to two or more independent variables. 
+        A Partial Differential Equation (PDE) is an equation that involves an unknown function 
+        of two or more independent variables and its partial derivatives. 
          </p>
+        
          <p>
           Suppose <m>u = f(x, y)</m> is an unknown function of two independent variables
                 <m>x</m> and <m>y</m>.
@@ -21,34 +22,168 @@
                   \text { and } \quad 
                   \frac{\partial^{2} u}{\partial y^{2}} = u_{yy}.
                 </md>
-                The general form of PDE of a function <m>u=f(x,y)</m>, is
+                The general form of  PDE (linear homogeneous) of a function <m>u=f(x,y)</m>, is
             <md>
        \boxed{F\left(x,y,u,\frac{\partial u}{\partial x}, \frac{\partial u}{\partial y},\frac{\partial^2 u}{\partial x^2},\frac{\partial^2 u}{\partial x \partial y},\frac{\partial^2 u}{\partial y^2}, \cdots \right) =0}
       </md>
               </p>
       <p>
         The first order linear partial differential equation is given as  
-        <md>\dfrac{\partial u}{\partial x}+ \dfrac{\partial u}{\partial y}= 0</md> 
-        The first order linear PDE in transport mechanism is given as 
-         <md>\dfrac{\partial u}{\partial t}+ c\dfrac{\partial u}{\partial x}= 0</md> 
+        <md>
+          \boxed{ \dfrac{\partial u}{\partial x}+ \dfrac{\partial u}{\partial y}= 0 }
+        </md> 
+        Second-order PDE
+                <md>
+                    \boxed{\frac{\partial^{2} u}{\partial x^{2}}+ \frac{\partial^{2} u}{\partial y^{2}}=0}
+                </md>
+
+        The first order PDE in transport mechanism: 
+         <md>
+          \boxed{\dfrac{\partial u}{\partial t}+ c\dfrac{\partial u}{\partial x}= 0 }
+        </md> 
          For example 
         when quantity <m>u</m> moves along the <m>x</m>-axis at constant speed <m>c</m> without changing shape.
       </p>
       <p>
-       The second order linear PDE for heat equation is given as 
-        <md>\dfrac{\partial u}{\partial t}= \alpha \dfrac{\partial^2 u}{\partial x^2}</md>. 
+       The second order PDE of heat equation:  
+        <md>
+           \boxed{ \dfrac{\partial u}{\partial t}= \alpha \dfrac{\partial^2 u}{\partial x^2} } 
+          </md>. 
         For example, temperature or diffusion <m>u(x, t)</m> spreading over time with thermal diffusivity <m>\alpha \gt 0</m>.
       </p>
       <p>
-        The second-order linear PDE of a wave equation is given as
-        <md>\dfrac{\partial^2 u}{\partial t^2}= c^{2} \dfrac{\partial^2 u}{\partial x^2}</md>. 
+        The second-order PDE of wave equation:
+        <md>
+           \boxed{ \dfrac{\partial^2 u}{\partial t^2}= c^{2} \dfrac{\partial^2 u}{\partial x^2} } 
+          </md>. 
         Vibrations or wave propagation (e.g., a string or acoustic wave) with wave speed <m>c</m>
       </p>
       <p>
-        The second-order linear PDE of Laplace's equation is given as 
-        <md>\dfrac{\partial^2 u}{\partial x^2}+ \dfrac{\partial^2 u}{\partial y^2}= 0</md> 
+        The second-order PDE of Laplace's equation:
+        <md>
+           \boxed{ \dfrac{\partial^2 u}{\partial x^2}+ \dfrac{\partial^2 u}{\partial y^2}= 0 } 
+          </md> 
         Steady-state temperature, electrostatic potential, or incompressible irrotational flow.
       </p>
+
+
+      <p>
+          Linear PDE is of two types: Homogeneous and Non-Homogeneous linear PDE.
+      </p>
+ <p>
+      A linear PDE is called homogeneous if the right-hand side of the equation is
+                      zero.
+                      General form (second-order PDE)
+                      <md>
+                          A\frac{\partial^{2}u}{\partial x^{2}}+B\frac{\partial^{2}u}{\partial x\partial y}+C\frac{\partial^{2}u}{\partial y^{2}}+D\frac{\partial u}{\partial x}+E\frac{\partial u}{\partial y}+Fu=0
+                      </md>
+                      Here, the right-hand side is zero.
+                  </p>
+<p>
+    Example 1:
+    <md>
+        \boxed{\frac{\partial u}{\partial x}+ \frac{\partial u}{\partial y}=0}
+    </md>
+    Example 2:
+    <md>
+        \boxed{\frac{\partial^{2}u}{\partial x^{2}}+ \frac{\partial^{2}u}{\partial y^{2}}=0}
+    </md>
+    Example 3:
+    <md>
+        \boxed{\frac{\partial^{2}u}{\partial t^{2}} -c^2\frac{\partial^{2}u}{\partial x^{2}}=0}
+    </md>
+    All these are homogeneous linear PDEs.
+</p>
+
+<p>
+    A linear PDE is called non-homogeneous if the right-hand side contains a
+    nonzero function of the independent variables.
+    General form
+    <md>
+        A\frac{\partial^{2}u}{\partial x^{2}}+B\frac{\partial^{2}u}{\partial x\partial y}+C\frac{\partial^{2}u}{\partial y^{2}}+D\frac{\partial u}{\partial x}+E\frac{\partial u}{\partial y}+Fu=g(x,y)
+    </md>
+    where
+    <md>
+        g(x,y)\neq 0.
+    </md>
+</p>
+
+<p>
+    Example 1:
+    <md>
+        \boxed{\frac{\partial u}{\partial x}+ \frac{\partial u}{\partial y}=x+y}
+    </md>
+    Example 2:
+    <md>
+        \boxed{\frac{\partial^{2}u}{\partial x^{2}}+ \frac{\partial^{2}u}{\partial y^{2}}=x^2+y^2}
+    </md>
+    Example 3:
+    <md>
+        \boxed{\frac{\partial^{2}u}{\partial t^{2}} -c^2\frac{\partial^{2}u}{\partial x^{2}}=\sin x}
+    </md>
+    These are non-homogeneous linear PDEs.
+</p>
+
+
+<example>
+  <statement>
+    <p>
+      Solve:
+            <md>
+                \frac{\partial z}{\partial x}+2\frac{\partial z}{\partial y}=0.
+            </md>
+    </p>
+  </statement>
+  <solution>
+  <p>
+          Assume that
+          <md>
+              z=f(y-2x).
+          </md>
+          Let
+          <md>
+              u=y-2x.
+          </md>
+          Using the chain rule,
+          <md>
+              \frac{\partial z}{\partial x}=\frac{df}{du}\frac{\partial u}{\partial x}   =-2f'(u).
+          </md>
+         
+          Similarly,
+          <md>
+              \frac{\partial z}{\partial y}=f'(u).
+          </md>
+          Substituting into the original equation,
+          <md>
+              -2f'(u)+2f'(u)=0.
+          </md>
+          Therefore, the general solution is
+          <md>
+              \boxed{z=f(y-2x)}
+          </md>
+          where <m>f</m> is an arbitrary function.
+      </p>
+  </solution>
+</example>
+
+
+<example>
+  <p>
+     Solve:
+        <md>
+            \frac{\partial u}{\partial x}-3\frac{\partial u}{\partial y}=0.
+        </md>
+    </p>
+</example>
+
+<example>
+  <p>
+       Solve:
+        <md>
+            2\frac{\partial u}{\partial x}+5\frac{\partial u}{\partial y}=0.
+        </md>
+    </p>
+</example>
 
       <example>
         <statement>
@@ -91,350 +226,141 @@
         </solution>
       </example>
 
+      <p>
+  The order of a PDE is determined by the highest-order partial derivative appearing in the equation.
+</p>
+<p>
+    First-order PDE
+    <md>
+        \frac{\partial u}{\partial x}+\frac{\partial u}{\partial y}=x+y
+    </md>
+    Highest derivative is first order.
+</p>
+<p>
+    Second-order PDE
+    <md>
+        \frac{\partial^{2}u}{\partial x^{2}}+\frac{\partial^{2}u}{\partial y^{2}}=0
+    </md>
+    Highest derivative is second order.
+</p>
+<p>
+    Third-order PDE
+    <md>
+        \frac{\partial^{3}u}{\partial x^{3}}+\frac{\partial^{3}u}{\partial y^{3}}=0
+    </md>
+    Highest derivative is third order.
+</p>
+
+<example>
+  <p>
+        Form a PDE by eliminating arbitrary constants:
+        <md>
+            u=ax^{2}+by^{2}
+        </md>
+    </p>
+</example>
+
+<example>
+ <p>
+       Form a PDE by eliminating arbitrary constants:
+       <md>
+           u=(x+a)(y+b)
+       </md>
+   </p> 
+</example>
+
+<example>
+  <p>
+        Form a PDE by eliminating the arbitrary function:
+        <md>
+            u=f(x^{2}+y^{2})
+        </md>
+    </p>
+</example>
+
+<example>
+  <p>
+        Find the order and degree of:
+        <md>
+            \left(\frac{\partial^{2}z}{\partial x^{2}}\right)^{2} +\left(\frac{\partial z}{\partial y}\right)^{3}=0
+        </md>
+    </p>
+</example>
+
+<example>
+  <p>
+        Classify the following PDE:
+        <md>
+            \frac{\partial^{2}u}{\partial x^{2}}-4\frac{\partial^{2}u}{\partial x\partial y}+3\frac{\partial^{2}u}{\partial y^{2}}=0
+        </md>
+    </p>
+</example>
+
+<example>
+  <statement>
+    <p>
+            Solve:
+            <md>
+                \frac{\partial^{2}u}{\partial x^{2}}-\frac{\partial^{2}u}{\partial y^{2}}=0.
+            </md>
+        </p>
+  </statement>
+  <solution>
+   <p>
+           Step 1: Write using operator notation.
+           <md>
+               (D^{2}-D'^{2})u=0.
+           </md>
+           Step 2: Factorize.
+           <md>
+               (D-D')(D+D')u=0.
+           </md>
+           Step 3: Find the auxiliary equation.
+       </p>
+   
+       <p>
+           Put <m>D=mD'</m>.
+           <md>
+               m^{2}-1=0
+           </md>
+           <md>
+               (m-1)(m+1)=0.
+           </md>
+           Therefore,
+           <md>
+               m=1,-1.
+           </md>
+           Step 4: Write the general solution.
+       </p>
+   
+       <p>
+           For <m>m=1</m>,
+           <md>
+               u_{1}=f(y+x).
+           </md>
+           For <m>m=-1</m>,
+           <md>
+               u_{2}=g(y-x).
+           </md>
+           Hence,
+           <md>
+               \boxed{u=f(x+y)+g(x-y)}
+           </md>
+       </p>
+  </solution>
+</example>
+
+<example>
+  <p>
+     Solve:
+        <md>
+            \frac{\partial^{2}u}{\partial x^{2}}-4\frac{\partial^{2}u}{\partial y^{2}}=0.
+        </md>
+    </p>
+</example>
+
 </introduction>
 
-
-<subsection xml:id="subsec-tangnt_plane">
-  <title>Tangent Planes and Linear Approximations</title>
-  <p>
-    In single-variable calculus, a differentiable function <m>y = f(x)</m> has a
-        tangent line at <m>x_{0}</m> that approximates the curve locally:
-        <md>
-            L(x) = f(x_{0}) + f'(x_{0})(x - x_{0})
-        </md>
-        In multivariable calculus, a differentiable function of two variables
-        <m>z = f(x, y)</m> defines a surface <m>S</m> in <m>\mathbb{R}^{3}</m>.
-        At a point <m>P_{0}(x_{0}, y_{0}, z_{0})</m> on <m>S</m>, the best flat
-        approximation to the surface is the tangent plane.
-  </p>
-  <image source="tangent-plane.jpeg" width="30%"/>
-    <p>
-      <term>Equation of the Tangent Plane:</term>  Using the normal vector
-            <m>\mathbf{n}= \langle a, b, c \rangle</m> and point
-            <m>P_{0}(x_{0}, y_{0}, z_{0})</m>, the general scalar equation of a plane is:
-            <md>
-                a(x - x_{0}) + b(y - y_{0}) + c(z - z_{0}) = 0
-            </md>
-            Substituting <m>a = f_{x}(x_{0}, y_{0})</m>, <m>b = f_{y}(x_{0}, y_{0})</m>, and
-            <m>c = -1</m>, and solving for <m>z</m>, yields the tangent plane equation for
-            <m>z = f(x, y)</m> at <m>(x_{0}, y_{0})</m>:
-            <md>
-                z - z_{0} = f_{x}(x_{0}, y_{0})(x - x_{0}) + f_{y}(x_{0}, y_{0})(y - y_{0})
-            </md>
-    </p>
-    <p>
-      <term>Linear Approximation and Differentials:</term>
-      Rewriting the right-hand side defines the linearization (tangent plane approximation) of 
-      <m>f</m> at <m>(x_{0}, y_{0})</m>:
-            <md>
-                L(x, y) = f(x_{0}, y_{0}) + f_{x}(x_{0}, y_{0})(x - x_{0}) + f_{y}(x_{0}, y_{0})(y - y_{0})
-            </md>
-            For <m>(x, y)</m> close to <m>(x_{0}, y_{0})</m>, we write
-            <m>f(x, y) \approx L(x, y)</m>.
-            Setting <m>\Delta x = x - x_{0}</m> and <m>\Delta y = y - y_{0}</m>, the total
-            differential is:
-            <md>
-                dz = f_{x}(x_{0}, y_{0})\,dx + f_{y}(x_{0}, y_{0})\,dy
-            </md>
-            which estimates the change
-            <m>\Delta z = f(x_{0} + \Delta x, y_{0} + \Delta y) - f(x_{0}, y_{0})</m> along
-            the tangent plane.
-    </p>
-    <p>
-      <term>Level Surfaces and the Gradient:</term> When a surface is defined implicitly as a level
-            surface <m>F(x, y, z) = k</m> rather than explicitly as <m>z = f(x, y)</m>, the
-            gradient vector
-            <m>\nabla F(x_{0}, y_{0}, z_{0}) = \langle F_{x}, F_{y}, F_{z} \rangle</m> is
-            normal to the surface at <m>P_{0}(x_{0}, y_{0}, z_{0})</m> (provided
-            <m>\nabla F \neq \mathbf{0}</m>).The tangent plane equation in implicit form is:
-            <md>
-                F_{x}(x_{0}, y_{0}, z_{0})(x - x_{0}) + F_{y}(x_{0}, y_{0}, z_{0})(y - y_{0}) + F_{z}(x_{0}, y_{0}, z_{0})(z - z_{0}) = 0
-            </md>
-            Setting <m>F(x, y, z) = f(x, y) - z = 0</m> recovers
-            <m>\nabla F = \langle f_{x}, f_{y}, -1 \rangle</m>, matching the explicit
-            formula above.
-    </p>
-
-
-
-
-
-    <example>
-      <statement>
-        <p>
-          Find the equation of the tangent plane to the paraboloid 
-                    <m>z = f(x, y) = x^{2} + 2y^{2}</m> at the point <m>(1, -1, 3)</m>, and use it
-                    to approximate <m>f(1.05, -0.96)</m>.
-        </p>
-      </statement>
-      <solution>
-        <p>
-          <ul>
-            <li>
-              <p>
-                Compute partial derivatives:
-                                <md>
-                                    f_{x}(x, y) = 2x, \qquad f_{y}(x, y) = 4y
-                                </md>
-              </p>
-            </li>
-            <li>
-              <p>
-                Evaluate at <m>(x_{0}, y_{0}) = (1, -1)</m>:
-                                <md>
-                                    f_{x}(1, -1) = 2(1) = 2, \qquad f_{y}(1, -1) = 4(-1) = -4
-                                </md>
-              </p>
-            </li>
-            <li>
-              <p>
-                Write the tangent plane equation:
-                                <md>
-                                    z - 3 = 2(x - 1) - 4(y + 1)
-                                </md>
-                                Simplifying gives <m>z = 2x - 4y - 2</m>.
-              </p>
-            </li>
-            <li>
-              <p>
-                Approximate <m>f(1.05, -0.96)</m>:
-                                <md>
-                                    L(1.05, -0.96) = 3 + 2(0.05) + (-4)(0.04) = 3 + 0.10 - 0.16 = 2.94
-                                </md>
-                                (Exact value: <m>(1.05)^{2} + 2(-0.96)^{2} = 1.1025 + 1.8432 = 2.9457</m>.)
-              </p>
-            </li>
-          </ul>
-        </p>
-      </solution>
-    </example>
-
-    <definition xml:id="def-linear-approx">
-      <statement>
-        <p>
-          If <m>z=f(x,y) </m> then <m>f</m> is differentiable at <m>(a,b) </m> if <m>|Delta z</m> can be expressed in the form 
-          <md>
-            \Delta z= f_x(a,b)\Delta x +  f_y(a,b)\Delta y +\epsilon_1 \Delta x + \epsilon_2 \Delta y  
-          </md>
-          Where <m>\epsilon_1</m> and <m>\epsilon_2</m> <m>\to 0 </m> as <m>(\Delta x, \Delta y) \to (0,0).</m>
-        </p>
-      </statement>
-    </definition>
-
-    <theorem xml:id="thm-diff-function">
-      <statement>
-        <p>
-          If the partial derivatives <m>fx</m> and <m>fy</m> exist near <m>(a,b)</m> and are continuous at 
-          <m>(a,b)</m>, then <m>f</m> is differentiable at <m>(a,b)</m>.
-        </p>
-      </statement>
-    </theorem>
-    
-   <exercise>
-    <statement>
-      <p>
-        <ol>
-          <li>
-            <p>
-              Find the equation of the tangent plane to the surface
-                <m>z = x^{2} + 2xy + y^{2}</m> at the point <m>(1, 1, 4)</m>
-            </p>
-          </li>
-          <li>
-            <p>
-              Let <m>L(x, y)</m> be the linear approximation of
-                            <m>f(x, y) = \sqrt{x^{2} + y^{2}}</m> at <m>(3, 4)</m>.
-                            What is <m>L(3.1, 3.8)</m>?
-            </p>
-          </li>
-          <li>
-            <p>
-              A surface is defined implicitly by <m>x^{2} y + yz^{3} + xz = 5</m>.
-                            What is a normal vector to the tangent plane at <m>(1, 1, 1)</m>?
-            </p>
-          </li>
-          <li>
-            <p>
-              If <m>f(x, y)</m> has continuous first partial derivatives with 
-              <m>f(2, -1) = 7</m>, <m>f_x(2, -1) = -3</m>, and <m>f_y(2, -1) = 5</m>, what is the differential <m>dz</m> at <m>(2, -1)</m>?
-            </p>
-          </li>
-          <li>
-            <p>
-              The radius <m>r</m> and height <m>h</m> of a right circular cylinder are
-                            measured as <m>r = 10\text{ cm}</m> and <m>h = 20\text{ cm}</m>, with possible
-                            errors of <m>\Delta r = 0.1\text{ cm}</m> and <m>\Delta h = -0.2\text{ cm}</m>.
-                            What is the differential estimate <m>dV</m> of the change in volume
-                            <m>V = \pi r^{2} h</m>?
-            </p>
-          </li>
-          <li>
-            <p>
-              At what point <m>(x_{0}, y_{0})</m> is the tangent plane to
-                            <m>z = x^{2} + 3y^{2} - 4x + 6y</m> horizontal (parallel to the
-                            <m>xy</m>-plane)?
-            </p>
-          </li>
-          <li>
-            <p>
-              Use the linear approximation of <m>f(x, y) = e^{x - 2y}</m> at <m>(2, 1)</m> to
-                            estimate <m>f(2.03, 0.99)</m>.
-            </p>
-          </li>
-          <li>
-            <p>
-              If the tangent plane to <m>z = f(x, y)</m> at <m>(1, 2)</m> has equation
-                            <m>z = 5 + 3(x - 1) - 4(y - 2)</m>, what is the directional derivative
-                            <m>D_{\mathbf{u}}f(1, 2)</m> in the direction of
-                            <m>\mathbf{u}= \langle \frac{3}{5}, \frac{4}{5}\rangle</m>?
-            </p>
-          </li>
-          <li>
-            <p>
-              Find the linearization <m>L(x, y)</m> of <m>f(x, y) = \ln(2x + y)</m> at <m>(1, 0)</m>.
-            </p>
-          </li>
-        </ol>
-         </p>
-    </statement>
-   </exercise>
-
-
-
-<exercise>
-  <statement>
-    <p>
-      What is the equation of the tangent plane to <m>z = f(x,y)</m> at
-      <m>(a, b)</m>?
-    </p>
-  </statement>
-  <choices>
-    <choice correct="yes">
-      <statement>
-        <p>
-          <m>z = f(a,b) + f_x(a,b)(x - a) + f_y(a,b)(y - b)</m>
-        </p>
-      </statement>
-      <feedback>
-        <p>
-          Correct! This uses the first partial derivatives at <m>(a,b)</m> to
-          build the linear approximation of the surface.
-        </p>
-      </feedback>
-    </choice>
-    <choice>
-      <statement>
-        <p>
-          <m>z = f(a,b) + f_x(a,b)(x + a) + f_y(a,b)(y + b)</m>
-        </p>
-      </statement>
-      <feedback>
-        <p>
-          Check the signs inside the parentheses: displacements from
-          <m>(a,b)</m> are <m>(x - a)</m> and <m>(y - b)</m>.
-        </p>
-      </feedback>
-    </choice>
-    <choice>
-      <statement>
-        <p>
-          <m>z = f_x(a,b)(x - a) + f_y(a,b)(y - b)</m>
-        </p>
-      </statement>
-      <feedback>
-        <p>
-          Don't forget to include the base height <m>f(a,b)</m> at the point
-          of tangency.
-        </p>
-      </feedback>
-    </choice>
-    <choice>
-      <statement>
-        <p>
-          <m>z = f(a,b) + f_{xx}(a,b)(x - a)^2 + f_{yy}(a,b)(y - b)^2</m>
-        </p>
-      </statement>
-      <feedback>
-        <p>
-          A tangent plane is a linear (first-degree) approximation, so it uses
-          first partial derivatives rather than second-order terms.
-        </p>
-      </feedback>
-    </choice>
-  </choices>
-</exercise>
-
-
-
-<exercises>
-  <title>Tangent Plane Quiz</title>
-  <exercise>
-  <statement>
-   <p>
-    Find the equation of the tangent plane to the surface
-                <m>z = x^{2} + 2xy + y^{2}</m> at the point <m>(1, 1, 4)</m>
-  </p>
-  </statement>
-   <choices>
-    <choice correct="yes">
-      <statement>
-        <p>
-          <m>z = 4x+4y-4</m>
-        </p>
-      </statement>
-       </choice>
-       <choice>
-      <statement>
-        <p>
-          <m>z = 4x+2y-2</m>
-        </p>
-      </statement>
-       </choice>
-        <choice>
-      <statement>
-        <p>
-          <m>z = 2x+2y</m>
-        </p>
-      </statement>
-       </choice>
-  </choices>
-  </exercise>
-  <exercise>
-  <statement>
-    <p>
-    Let <m>L(x, y)</m> be the linear approximation of
-                            <m>f(x, y) = \sqrt{x^{2} + y^{2}}</m> at <m>(3, 4)</m>.
-                            What is <m>L(3.1, 3.8)</m>?
-  </p>
-  </statement>
-   <choices>
-    <choice correct="yes">
-      <statement>
-        <p>
-          <m>4.90</m>
-        </p>
-      </statement>
-       </choice>
-       <choice>
-      <statement>
-        <p>
-          <m>5.22</m>
-        </p>
-      </statement>
-       </choice>
-        <choice>
-      <statement>
-        <p>
-          <m>4.7</m>
-        </p>
-      </statement>
-       </choice>
-  </choices>
-  </exercise>
-</exercises>
-
-
-</subsection>
 
 
 <subsection xml:id="subsec-implicit-diff">
@@ -445,7 +371,7 @@
         You treat <m>y</m> as an implicit function of <m>x</m> and apply the chain rule
         whenever you differentiate a term containing <m>y</m> with respect to <m>x</m>.
   </p>
-  <image source="impli-diff.jpeg" width="30%"/>
+  <image source="impli-diff.jpeg" width="50%"/>
     <p>
       <em>Why Use Implicit Differentiation?</em>
       Many curves fail the vertical line test for <m>y</m>, such as circles, ellipses, or mixed expressions
@@ -589,4 +515,8 @@
       </solution>
     </example>
 </subsection>
+
+
+
+
 </section>
